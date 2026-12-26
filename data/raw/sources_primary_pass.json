@@ -1,0 +1,89 @@
+{
+ "sources": [
+  {
+   "id": "canonB_s1_424b4",
+   "title": "Final prospectus (Form 424B4), Class A common stock",
+   "author_org": "Anthropic, PBC / SEC EDGAR",
+   "date_published": "2026-11-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "table_file",
+   "used_for": "Anthropic nine-month accounts to 2026-09-30 (US$ m, unaudited): revenue 33,242; compute and infrastructure 18,808; operating loss 1,260; by function, cost of revenue 4,812 and R&D 19,240; subscription revenue 6,936. Read from the table file of the same filing (canonB_s1_424b4_xls), because sec.gov refuses scripts. No gross-margin line is reported: 85.5% is our arithmetic.",
+   "key_quote": "The following table presents the Company's operating expenses grouped by function (in millions)"
+  },
+  {
+   "id": "canonB_s1a2",
+   "title": "Amendment No. 2 to Form S-1 (S-1/A), with notes to the financial statements",
+   "author_org": "Anthropic, PBC / SEC EDGAR",
+   "date_published": "2026-11-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "local_copy",
+   "used_for": "Note 8 (Supplemental Financial Information), operating expenses by function, and the statement of operations, nine months to 2026-09-30 (US$ m, unaudited): revenue 33,242; compute and infrastructure 18,808; cost of revenue 4,812; R&D 19,240; sales and marketing 6,619; operating loss 1,260; subscription revenue 6,936. Free-access compute is booked under sales and marketing, amount not given. Read from a copy saved in a browser, not kept in this repository; scripts/check_note8.py checks it.",
+   "key_quote": "Sales and marketing expenses primarily consist of channel partner costs, marketing and advertising, personnel-related costs, compute and infrastructure costs associated with providing free access to the Company’s intelligence service, and allocated overhead costs."
+  },
+  {
+   "id": "canonB_s1_424b4_xls",
+   "title": "Form 424B4, table file (EDGAR Online), linked from Anthropic's investor site",
+   "author_org": "Anthropic, PBC / EDGAR Online",
+   "date_published": "2026-11-19",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/e2258125-f356-4c8e-9794-94f6d90ea0d2.xls",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "TABLE8 (statement of operations), TABLE88 (revenue by type), TABLE111 (expenses by function). Listed at https://investor.anthropic.com/sec-filings/sec-filings-details/default.aspx?FilingId=19949014",
+   "key_quote": "Cost of revenue(1) | 26 | 752 | 2773 | 1796 | 4812"
+  },
+  {
+   "id": "canonB_s1_ukfwp",
+   "title": "Free writing prospectus, UK materials (Rule 433)",
+   "author_org": "Anthropic, PBC / SEC EDGAR",
+   "date_published": "2026-11-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "independent copy of the nine-month statement of operations: revenue, compute and infrastructure, operating loss agree with the 424B4 table file",
+   "key_quote": "Compute and infrastructure 4,381 18,808"
+  },
+  {
+   "id": "usage_oa_impact",
+   "title": "OpenAI Public Benefit Impact Report 2026",
+   "author_org": "OpenAI",
+   "date_published": "2026",
+   "url": "https://openai.com/index/pbc-impact-report-2026/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "1.2B weekly users (October 2026, all OpenAI products); more than nine in ten use them for free (September 2026), so payers are under 10%",
+   "key_quote": "And more than nine in 10 use our products for free"
+  },
+  {
+   "id": "usage_oa_wallet",
+   "title": "Introducing ChatGPT Wallet",
+   "author_org": "OpenAI",
+   "date_published": "2026-11-13",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "1.2B weekly users, ChatGPT alone",
+   "key_quote": "1.2B people use ChatGPT each week"
+  },
+  {
+   "id": "usage_tc_100m",
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "author_org": "TechCrunch (reporting OpenAI's statement)",
+   "date_published": "2026-12-02",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "OpenAI's 2 December 2026 disclosure of the payer count. No OpenAI page states it: the company's own post of that day, https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/, has no user or payer figure",
+   "key_quote": "OpenAI said ChatGPT now has 1.2 billion weekly active users and more than 100 million paying subscribers."
+  }
+ ],
+ "gaps": []
+}

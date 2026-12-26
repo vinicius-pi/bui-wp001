@@ -1,0 +1,21 @@
+fact,value,unit,date,status,source_id
+Global fund for AI: initial commitment range proposed (low),1000000000,USD,2025-07-02,proposed,canonA_unsg2025
+Global fund for AI: initial commitment range proposed (high),3000000000,USD,2025-07-02,proposed,canonA_unsg2025
+Global fund for AI: initial commitments over two to four years,3000000000,USD,2026-08-24,proposed,canonA_unsg
+Global fund for AI: amount funded or pledged found,NA,USD,2026-12-25,proposed,canonA_unsg
+"UN Global Dialogue on AI Governance, first session, countries represented",163,country delegations,2026-07-07,operational,canonA_cochair
+"UN Independent International Scientific Panel on AI, experts",40,experts,2026-07-07,operational,canonA_cochair
+EU AI Gigafactories: maximum number to be supported,7,facilities,2026-07-30,proposed,canonA_ehpc
+EU AI Gigafactories: expected total private investment (more than),20000000000,EUR,2026-07-30,proposed,canonA_ehpc
+EU AI Gigafactories: tender deadline Lot 1,2027-02-04,date,2026-11-05,proposed,canonA_ehpccall
+"IndiaAI Mission outlay (10,300+ crore)",103000000000,INR,2026-02,funded,canonA_india
+IndiaAI Mission GPUs made available (more than),38000,GPUs,2026-02,operational,canonA_india
+IndiaAI Mission subsidised GPU rate,65,INR per GPU-hour,2026-02,operational,canonA_india
+IndiaAI additional GPUs announced,20000,GPUs,2026-02-17,pledged,canonA_india
+"Brazil PBIA total investment 2024-2028 (credit, public funds, private counterpart)",23030000000,BRL,2025,pledged,canonA_pbia
+Brazil PBIA infrastructure and AI development line,5790000000,BRL,2025,pledged,canonA_pbia
+"OpenAI policy research grants, maximum",100000,USD,2026-06-09,pledged,canonA_oaipage
+"OpenAI policy research API credits, maximum",1000000,USD in API credits,2026-06-09,pledged,canonA_oaipage
+OpenAI Right to AI and Public Wealth Fund,NA,none stated,2026-04,proposed,canonA_openai
+"Anthropic AI levies / digital dividends / AI sovereign wealth funds (candidates, not advocated)",NA,none stated,2026-06,proposed,canonA_anthropic
+Universal compute budget (Altman),NA,none stated,2025-02,proposed,canonA_altman

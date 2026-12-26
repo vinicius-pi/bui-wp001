@@ -1,0 +1,254 @@
+{
+ "sources": [
+  {
+   "id": "usage_sc_ai",
+   "title": "AI Chatbot Market Share by country (CSV endpoint, statType_hidden=ai_chatbot)",
+   "author_org": "StatCounter",
+   "date_published": "2026-12",
+   "url": "https://gs.statcounter.com/chart.php?statType_hidden=ai_chatbot&region_hidden=<ISO2>&device_hidden=desktop%2Bmobile%2Btablet%2Bconsole&fromInt=202609&toInt=202612&csv=1",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "chatbot referral share by country",
+   "key_quote": "FAQ: \"It's the click to a website that we measure, not the actual search queries that were performed.\""
+  },
+  {
+   "id": "usage_sc_platform",
+   "title": "Platform Comparison by country (CSV endpoint, statType_hidden=comparison)",
+   "author_org": "StatCounter",
+   "date_published": "2026-12",
+   "url": "https://gs.statcounter.com/chart.php?statType_hidden=comparison&region_hidden=<ISO2>&device_hidden=desktop%2Bmobile%2Btablet%2Bconsole&csv=1",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "desktop baseline",
+   "key_quote": "FAQ: \"We use the browser useragent to determine the platform.\""
+  },
+  {
+   "id": "usage_techish_100m",
+   "title": "ChatGPT now has more than 100 million paying subscribers",
+   "author_org": "tech-ish (reporting OpenAI press briefing)",
+   "date_published": "2026-12-02",
+   "url": "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "OpenAI spokesperson: the 100M count includes business subscriptions",
+   "key_quote": "More than 100 million people and businesses now pay for ChatGPT."
+  },
+  {
+   "id": "usage_insider_s1",
+   "title": "Anthropic's S-1, Dissected, Part 3",
+   "author_org": "The AI Insider (summarizing Anthropic S-1/A)",
+   "date_published": "2026-11-26",
+   "url": "https://theaiinsider.tech/2026/11/26/anthropics-s-1-dissected-part-3-business-performance-so-far/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "Claude subscription revenue, US vs international; superseded in the paper by canonB_s1_424b4, kept as a cross-check",
+   "key_quote": "Nine months to Sept. 30, 2026: consumption $26.3 billion (79%), subscription $6.9 billion (21%)"
+  },
+  {
+   "id": "usage_ms_q2",
+   "title": "The continued state of global AI diffusion in 2026",
+   "author_org": "Microsoft",
+   "date_published": "2026-09-21",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "AI diffusion Q2 2026",
+   "key_quote": "UAE 73.3%, Singapore 64.3%, worldwide 18.8% (June 2026)"
+  },
+  {
+   "id": "usage_ms_q1",
+   "title": "Microsoft AI Diffusion Report 2026 Q1",
+   "author_org": "Microsoft AI Economy Institute",
+   "date_published": "2026-05",
+   "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/05/Microsoft-AI-Diffusion-Report-2026-Q1.pdf",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "country diffusion table H1 2025, H2 2025, Q1 2026",
+   "key_quote": "Region H1 2025 H2 2025 Q1 2026 Change"
+  },
+  {
+   "id": "usage_aei",
+   "title": "Anthropic Economic Index release_2026_06_26, aei_claude_ai csv",
+   "author_org": "Anthropic",
+   "date_published": "2026-06-26",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Claude.ai country usage share",
+   "key_quote": "metric_id=usage_pct / usage_per_capita_index, category_name=overall, geo_level=country"
+  },
+  {
+   "id": "usage_similarweb",
+   "title": "chatgpt.com traffic analytics",
+   "author_org": "Similarweb",
+   "date_published": "2026-12",
+   "url": "https://www.similarweb.com/website/chatgpt.com/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "country visit shares",
+   "key_quote": "United States: 21.77%; India: 9.04%; Brazil: 5.17%"
+  },
+  {
+   "id": "usage_reuters",
+   "title": "Generative AI and News Report 2026",
+   "author_org": "Reuters Institute",
+   "date_published": "2026-10",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-10/Simon%20et%20al%20-%20Generative%20AI%20and%20News%20Report%202026%20FINAL.pdf",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "paid access by country (Figure 10)",
+   "key_quote": "a minority (10%) across the nine countries ... are currently paying for access with their own money"
+  },
+  {
+   "id": "usage_bitkom",
+   "title": "Zahlungsbereitschaft fuer KI erhoeht",
+   "author_org": "Bitkom",
+   "date_published": "2026-05-18",
+   "url": "https://www.bitkom.org/Presse/Presseinformation/Zahlungsbereitschaft-fuer-KI-erhoeht",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Germany payers",
+   "key_quote": "13% of AI users pay for at least one AI application, up from 8%"
+  },
+  {
+   "id": "usage_menlo",
+   "title": "2026: The State of Consumer AI",
+   "author_org": "Menlo Ventures",
+   "date_published": "2026",
+   "url": "https://menlovc.com/perspective/2026-the-state-of-consumer-ai/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "US payers, global users and spend",
+   "key_quote": "55% pay for at least one AI product"
+  },
+  {
+   "id": "usage_nber_lds",
+   "title": "NBER paper finds 2.9% of US consumers pay for AI",
+   "author_org": "Let's Data Science (NBER w35953; nber.org returned 403)",
+   "date_published": "2026-12-07",
+   "url": "https://letsdatascience.com/news/nber-paper-finds-29-of-us-consumers-pay-for-ai-379c8f57",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "US card-data payer rate",
+   "key_quote": "about 2.9% of US consumers paid for at least one major generative AI service as of April 2026"
+  },
+  {
+   "id": "usage_cage",
+   "title": "Who Pays for AI? (working paper)",
+   "author_org": "Datta, Lambert, Schneider / Warwick",
+   "date_published": "2026-11-05",
+   "url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1640-datta-et-al.pdf",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "UK bank-data payer rate",
+   "key_quote": "roughly doubled every 12 months since early 2024, reaching 5.1 percent of UK"
+  },
+  {
+   "id": "usage_snip_india",
+   "title": "OpenAI India weekly users (search result)",
+   "author_org": "TechCrunch reporting",
+   "date_published": "2026-02",
+   "url": "https://techcrunch.com/?p=3094890",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "snippet",
+   "used_for": "India ChatGPT WAU",
+   "key_quote": "India had 100 million weekly active ChatGPT users"
+  },
+  {
+   "id": "usage_snip_gemini",
+   "title": "Gemini app passes 1bn (search result)",
+   "author_org": "ppc.land reporting Alphabet Q3 2026",
+   "date_published": "2026-10",
+   "url": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "snippet",
+   "used_for": "Gemini MAU",
+   "key_quote": "Gemini app had passed one billion monthly active users"
+  },
+  {
+   "id": "usage_snip_ads",
+   "title": "ChatGPT Ads $1B run rate (search result)",
+   "author_org": "explainx.ai",
+   "date_published": "2026-08",
+   "url": "https://explainx.ai/blog/chatgpt-ads-1-billion-revenue-run-rate-august-2026",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "snippet",
+   "used_for": "ad tier",
+   "key_quote": "$1 billion annualised run rate by August 31, 2026"
+  }
+ ],
+ "gaps": [
+  {
+   "item": "SEC S-1 text read directly",
+   "reason": "CLOSED 2026-12-25 for the accounts: read from the table file of the final prospectus (canonB_s1_424b4_xls). Note 8 and the statement of operations were then read in full in S-1/A No. 2 (canonB_s1a2). Earlier note: files exceed WebFetch 10MB limit; SEC returns 403 to generic-UA curl; not bypassed",
+   "tries": [
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+    "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+   ]
+  },
+  {
+   "item": "Premise: country-level paid conversion unpublished by vendors",
+   "reason": "No vendor country figure found for ChatGPT, Claude or Gemini in searches; not exhaustive, S-1 text and OpenAI Signals not read directly. Third-party surveys and bank-data studies DO publish country payer rates for some countries.",
+   "tries": []
+  },
+  {
+   "item": "OpenAI public S-1",
+   "reason": "search results report only a confidential filing (June 2026); EDGAR not checked directly",
+   "tries": [
+    "web search"
+   ]
+  },
+  {
+   "item": "Claude consumer MAU / subscriber count",
+   "reason": "secondary reports say the S-1 does not disclose them",
+   "tries": [
+    "web search"
+   ]
+  },
+  {
+   "item": "Microsoft Q2 2026 country table",
+   "reason": "Q2 PDF and report page return 403 to curl; only Q1 table obtained. An early text extraction gave Singapore 48.4% for Q1; that was a row-shift error. The Q1 table image shows 63.4%, consistent with 64.3% in the Q2 blog",
+   "tries": [
+    "http://aka.ms/AIDiffusionReport2026Q2",
+    "http://aka.ms/AIDiffusionGlobal"
+   ]
+  },
+  {
+   "item": "Paid % for IND BRA MEX IDN VNM PAK COL PER TUR NGA ZAF EGY MAR SAU KEN MDG NPL ETH SGP",
+   "reason": "no representative survey found",
+   "tries": [
+    "web search"
+   ]
+  },
+  {
+   "item": "Ofcom, Eurostat, Destatis, Pew paid-use figures",
+   "reason": "search surfaced no paid figure",
+   "tries": [
+    "web search"
+   ]
+  },
+  {
+   "item": "OpenAI Signals country/plan data; World Bank country traffic tables; app revenue by country; Cloudflare Radar; claude.ai Similarweb shares",
+   "reason": "not fetched within budget (openai.com/signals returns 200, worth a follow-up)",
+   "tries": [
+    "https://openai.com/signals/"
+   ]
+  }
+ ]
+}

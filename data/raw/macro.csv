@@ -1,0 +1,277 @@
+iso3,indicator,year,value,unit,source_id
+ARG,NY.GDP.PCAP.CD,2025,14944.0845080863,current US$,macro_wb_ny_gdp_pcap_cd
+BRA,NY.GDP.PCAP.CD,2025,10713.2856869511,current US$,macro_wb_ny_gdp_pcap_cd
+COL,NY.GDP.PCAP.CD,2025,8555.73289706839,current US$,macro_wb_ny_gdp_pcap_cd
+DEU,NY.GDP.PCAP.CD,2025,61283.111169914,current US$,macro_wb_ny_gdp_pcap_cd
+EGY,NY.GDP.PCAP.CD,2025,3085.80713059139,current US$,macro_wb_ny_gdp_pcap_cd
+ETH,NY.GDP.PCAP.CD,2025,932.729354571255,current US$,macro_wb_ny_gdp_pcap_cd
+GBR,NY.GDP.PCAP.CD,2025,57679.1960941668,current US$,macro_wb_ny_gdp_pcap_cd
+IDN,NY.GDP.PCAP.CD,2025,5059.62596404457,current US$,macro_wb_ny_gdp_pcap_cd
+IND,NY.GDP.PCAP.CD,2025,2670.30209540351,current US$,macro_wb_ny_gdp_pcap_cd
+KEN,NY.GDP.PCAP.CD,2025,2362.86091198611,current US$,macro_wb_ny_gdp_pcap_cd
+MAR,NY.GDP.PCAP.CD,2025,4713.423828125,current US$,macro_wb_ny_gdp_pcap_cd
+MDG,NY.GDP.PCAP.CD,2025,594.942184334952,current US$,macro_wb_ny_gdp_pcap_cd
+MEX,NY.GDP.PCAP.CD,2025,13907.4082015559,current US$,macro_wb_ny_gdp_pcap_cd
+NGA,NY.GDP.PCAP.CD,2025,1224.25410237743,current US$,macro_wb_ny_gdp_pcap_cd
+NPL,NY.GDP.PCAP.CD,2025,1535.87781246307,current US$,macro_wb_ny_gdp_pcap_cd
+PAK,NY.GDP.PCAP.CD,2025,1601.08832989048,current US$,macro_wb_ny_gdp_pcap_cd
+PER,NY.GDP.PCAP.CD,2025,9684.41170314988,current US$,macro_wb_ny_gdp_pcap_cd
+SAU,NY.GDP.PCAP.CD,2025,34445.0152728529,current US$,macro_wb_ny_gdp_pcap_cd
+SGP,NY.GDP.PCAP.CD,2025,98813.9788172877,current US$,macro_wb_ny_gdp_pcap_cd
+TUR,NY.GDP.PCAP.CD,2025,18664.2583349925,current US$,macro_wb_ny_gdp_pcap_cd
+USA,NY.GDP.PCAP.CD,2025,90026.5163005744,current US$,macro_wb_ny_gdp_pcap_cd
+VNM,NY.GDP.PCAP.CD,2025,5065.99091906064,current US$,macro_wb_ny_gdp_pcap_cd
+ZAF,NY.GDP.PCAP.CD,2025,6944.81717032243,current US$,macro_wb_ny_gdp_pcap_cd
+ARG,NY.GDP.PCAP.PP.CD,2025,32616.2596221245,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+BRA,NY.GDP.PCAP.PP.CD,2025,23433.2897595431,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+COL,NY.GDP.PCAP.PP.CD,2025,22624.8521289331,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+DEU,NY.GDP.PCAP.PP.CD,2025,76387.2530191675,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+EGY,NY.GDP.PCAP.PP.CD,2025,20204.0130500465,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+ETH,NY.GDP.PCAP.PP.CD,2025,3621.67487608257,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+GBR,NY.GDP.PCAP.PP.CD,2025,64693.1213125728,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+IDN,NY.GDP.PCAP.PP.CD,2025,17659.7921291587,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+IND,NY.GDP.PCAP.PP.CD,2025,11825.2492582842,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+KEN,NY.GDP.PCAP.PP.CD,2025,7015.93578839722,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+MAR,NY.GDP.PCAP.PP.CD,2025,11215.3251953125,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+MDG,NY.GDP.PCAP.PP.CD,2025,1952.4843382245,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+MEX,NY.GDP.PCAP.PP.CD,2025,25902.3279843904,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+NGA,NY.GDP.PCAP.PP.CD,2025,9531.61073275047,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+NPL,NY.GDP.PCAP.PP.CD,2025,6175.15897150243,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+PAK,NY.GDP.PCAP.PP.CD,2025,6577.42788125692,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+PER,NY.GDP.PCAP.PP.CD,2025,18816.1045522938,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+SAU,NY.GDP.PCAP.PP.CD,2025,73848.6157471889,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+SGP,NY.GDP.PCAP.PP.CD,2025,163353.990260152,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+TUR,NY.GDP.PCAP.PP.CD,2025,45446.2984020255,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+USA,NY.GDP.PCAP.PP.CD,2025,90026.5163005744,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+VNM,NY.GDP.PCAP.PP.CD,2025,18088.491587163,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+ZAF,NY.GDP.PCAP.PP.CD,2025,16539.5630557608,current international $ (PPP),macro_wb_ny_gdp_pcap_pp_cd
+ARG,PA.NUS.PPP,2025,568.531957888451,LCU per international $,macro_wb_pa_nus_ppp
+BRA,PA.NUS.PPP,2025,2.55440835439356,LCU per international $,macro_wb_pa_nus_ppp
+COL,PA.NUS.PPP,2025,1532.719303,LCU per international $,macro_wb_pa_nus_ppp
+DEU,PA.NUS.PPP,2025,0.709983,LCU per international $,macro_wb_pa_nus_ppp
+EGY,PA.NUS.PPP,2025,7.58370974795589,LCU per international $,macro_wb_pa_nus_ppp
+ETH,PA.NUS.PPP,2025,30.76502241269,LCU per international $,macro_wb_pa_nus_ppp
+GBR,PA.NUS.PPP,2025,0.677133,LCU per international $,macro_wb_pa_nus_ppp
+IDN,PA.NUS.PPP,2025,4720.99750025346,LCU per international $,macro_wb_pa_nus_ppp
+IND,PA.NUS.PPP,2025,19.9512703081711,LCU per international $,macro_wb_pa_nus_ppp
+KEN,PA.NUS.PPP,2025,43.5471478663385,LCU per international $,macro_wb_pa_nus_ppp
+MAR,PA.NUS.PPP,2025,3.92961623821709,LCU per international $,macro_wb_pa_nus_ppp
+MDG,PA.NUS.PPP,2025,1380.26208538478,LCU per international $,macro_wb_pa_nus_ppp
+MEX,PA.NUS.PPP,2025,10.328951,LCU per international $,macro_wb_pa_nus_ppp
+NGA,PA.NUS.PPP,2025,195.022548515709,LCU per international $,macro_wb_pa_nus_ppp
+NPL,PA.NUS.PPP,2025,33.8982001034302,LCU per international $,macro_wb_pa_nus_ppp
+PAK,PA.NUS.PPP,2025,68.0154526735422,LCU per international $,macro_wb_pa_nus_ppp
+PER,PA.NUS.PPP,2025,1.83592285276037,LCU per international $,macro_wb_pa_nus_ppp
+SAU,PA.NUS.PPP,2025,1.74910261981607,LCU per international $,macro_wb_pa_nus_ppp
+SGP,PA.NUS.PPP,2025,0.790885710223008,LCU per international $,macro_wb_pa_nus_ppp
+TUR,PA.NUS.PPP,2025,16.203626,LCU per international $,macro_wb_pa_nus_ppp
+USA,PA.NUS.PPP,2025,1,LCU per international $,macro_wb_pa_nus_ppp
+VNM,PA.NUS.PPP,2025,6990.87070514029,LCU per international $,macro_wb_pa_nus_ppp
+ZAF,PA.NUS.PPP,2025,7.5113284910823,LCU per international $,macro_wb_pa_nus_ppp
+ARG,PA.NUS.FCRF,2025,1240.85125,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+BRA,PA.NUS.FCRF,2025,5.58728623856661,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+COL,PA.NUS.FCRF,2025,4053.13583333333,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+DEU,PA.NUS.FCRF,2025,0.88496895841236,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+EGY,PA.NUS.FCRF,2025,49.2277558333333,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+ETH,PA.NUS.FCRF,2024,82.6013363504764,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+GBR,PA.NUS.FCRF,2025,0.759473957338607,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+IDN,PA.NUS.FCRF,2025,16477.8651797835,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+IND,PA.NUS.FCRF,2025,87.1584483507393,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+KEN,PA.NUS.FCRF,2025,129.302572099377,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+MAR,PA.NUS.FCRF,2025,9.35027697089946,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+MDG,PA.NUS.FCRF,2025,4529.75125196404,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+MEX,PA.NUS.FCRF,2025,19.2375083333333,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+NGA,PA.NUS.FCRF,2025,1518.38094813367,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+NPL,PA.NUS.FCRF,2025,139.115437592695,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+PAK,PA.NUS.FCRF,2025,281.143001173202,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+PER,PA.NUS.FCRF,2025,3.56706380329909,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+SAU,PA.NUS.FCRF,2025,3.75,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+SGP,PA.NUS.FCRF,2025,1.30745,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+TUR,PA.NUS.FCRF,2025,39.4548130977982,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+USA,PA.NUS.FCRF,2025,1,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+VNM,PA.NUS.FCRF,2024,24164.8858333333,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+ZAF,PA.NUS.FCRF,2025,17.8887489855833,"LCU per US$, period average",macro_wb_pa_nus_fcrf
+ARG,PA.NUS.GDP.PLI,2025,45.8178978252592,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+BRA,PA.NUS.GDP.PLI,2025,45.7182316135877,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+COL,PA.NUS.GDP.PLI,2025,37.8156411733058,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+DEU,PA.NUS.GDP.PLI,2025,80.2268817737646,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+EGY,PA.NUS.GDP.PLI,2025,15.2732386528739,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+ETH,PA.NUS.GDP.PLI,2025,25.7540885497749,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+GBR,PA.NUS.GDP.PLI,2025,89.1581592044116,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+IDN,PA.NUS.GDP.PLI,2025,28.6505408842862,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+IND,PA.NUS.GDP.PLI,2025,22.5813599111479,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+KEN,PA.NUS.GDP.PLI,2025,33.6784854259036,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+MAR,PA.NUS.GDP.PLI,2025,42.0266327092937,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+MDG,PA.NUS.GDP.PLI,2025,30.4710349111413,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+MEX,PA.NUS.GDP.PLI,2025,53.6917307584745,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+NGA,PA.NUS.GDP.PLI,2025,12.8441470880773,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+NPL,PA.NUS.GDP.PLI,2025,24.8718748707678,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+PAK,PA.NUS.GDP.PLI,2025,24.3421647305772,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+PER,PA.NUS.GDP.PLI,2025,51.4687387935952,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+SAU,PA.NUS.GDP.PLI,2025,46.6427365284285,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+SGP,PA.NUS.GDP.PLI,2025,60.4907040592763,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+TUR,PA.NUS.GDP.PLI,2025,41.068819664663,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+USA,PA.NUS.GDP.PLI,2025,100,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+VNM,PA.NUS.GDP.PLI,2025,28.00670743964,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+ZAF,PA.NUS.GDP.PLI,2025,41.9891211570038,"price level index, United States=100",macro_wb_pa_nus_gdp_pli
+ARG,SP.POP.TOTL,2025,45851378,persons,macro_wb_sp_pop_totl
+BRA,SP.POP.TOTL,2025,212812405,persons,macro_wb_sp_pop_totl
+COL,SP.POP.TOTL,2025,53425635,persons,macro_wb_sp_pop_totl
+DEU,SP.POP.TOTL,2025,83522129,persons,macro_wb_sp_pop_totl
+EGY,SP.POP.TOTL,2025,118365995,persons,macro_wb_sp_pop_totl
+ETH,SP.POP.TOTL,2025,135472051,persons,macro_wb_sp_pop_totl
+GBR,SP.POP.TOTL,2025,69502000,persons,macro_wb_sp_pop_totl
+IDN,SP.POP.TOTL,2025,285721236,persons,macro_wb_sp_pop_totl
+IND,SP.POP.TOTL,2025,1463865525,persons,macro_wb_sp_pop_totl
+KEN,SP.POP.TOTL,2025,57532493,persons,macro_wb_sp_pop_totl
+MAR,SP.POP.TOTL,2025,38430770,persons,macro_wb_sp_pop_totl
+MDG,SP.POP.TOTL,2025,32740678,persons,macro_wb_sp_pop_totl
+MEX,SP.POP.TOTL,2025,131946900,persons,macro_wb_sp_pop_totl
+NGA,SP.POP.TOTL,2025,237527782,persons,macro_wb_sp_pop_totl
+NPL,SP.POP.TOTL,2025,29618118,persons,macro_wb_sp_pop_totl
+PAK,SP.POP.TOTL,2025,255219554,persons,macro_wb_sp_pop_totl
+PER,SP.POP.TOTL,2025,34576665,persons,macro_wb_sp_pop_totl
+SAU,SP.POP.TOTL,2025,36973555,persons,macro_wb_sp_pop_totl
+SGP,SP.POP.TOTL,2025,6111175,persons,macro_wb_sp_pop_totl
+TUR,SP.POP.TOTL,2025,85878556,persons,macro_wb_sp_pop_totl
+USA,SP.POP.TOTL,2025,341784857,persons,macro_wb_sp_pop_totl
+VNM,SP.POP.TOTL,2025,101598527,persons,macro_wb_sp_pop_totl
+ZAF,SP.POP.TOTL,2025,64747319,persons,macro_wb_sp_pop_totl
+ARG,SP.POP.1564.TO,2025,30422322,persons,macro_wb_sp_pop_1564_to
+BRA,SP.POP.1564.TO,2025,147123684,persons,macro_wb_sp_pop_1564_to
+COL,SP.POP.1564.TO,2025,37294820,persons,macro_wb_sp_pop_1564_to
+DEU,SP.POP.1564.TO,2025,52126913,persons,macro_wb_sp_pop_1564_to
+EGY,SP.POP.1564.TO,2025,74774809,persons,macro_wb_sp_pop_1564_to
+ETH,SP.POP.1564.TO,2025,78471564,persons,macro_wb_sp_pop_1564_to
+GBR,SP.POP.1564.TO,2025,44017378,persons,macro_wb_sp_pop_1564_to
+IDN,SP.POP.1564.TO,2025,194890399,persons,macro_wb_sp_pop_1564_to
+IND,SP.POP.1564.TO,2025,1001696269,persons,macro_wb_sp_pop_1564_to
+KEN,SP.POP.1564.TO,2025,34934452,persons,macro_wb_sp_pop_1564_to
+MAR,SP.POP.1564.TO,2025,25498901,persons,macro_wb_sp_pop_1564_to
+MDG,SP.POP.1564.TO,2025,18855173,persons,macro_wb_sp_pop_1564_to
+MEX,SP.POP.1564.TO,2025,88915724,persons,macro_wb_sp_pop_1564_to
+NGA,SP.POP.1564.TO,2025,133991180,persons,macro_wb_sp_pop_1564_to
+NPL,SP.POP.1564.TO,2025,19347692,persons,macro_wb_sp_pop_1564_to
+PAK,SP.POP.1564.TO,2025,151585194,persons,macro_wb_sp_pop_1564_to
+PER,SP.POP.1564.TO,2025,23138487,persons,macro_wb_sp_pop_1564_to
+SAU,SP.POP.1564.TO,2025,27109801,persons,macro_wb_sp_pop_1564_to
+SGP,SP.POP.1564.TO,2025,4528368,persons,macro_wb_sp_pop_1564_to
+TUR,SP.POP.1564.TO,2025,58746219,persons,macro_wb_sp_pop_1564_to
+USA,SP.POP.1564.TO,2025,220498172,persons,macro_wb_sp_pop_1564_to
+VNM,SP.POP.1564.TO,2025,68730842,persons,macro_wb_sp_pop_1564_to
+ZAF,SP.POP.1564.TO,2025,43634244,persons,macro_wb_sp_pop_1564_to
+ARG,IT.NET.USER.ZS,2024,89.66715228,% of population,macro_wb_it_net_user_zs
+BRA,IT.NET.USER.ZS,2025,84.92315026,% of population,macro_wb_it_net_user_zs
+COL,IT.NET.USER.ZS,2024,79.34543299,% of population,macro_wb_it_net_user_zs
+DEU,IT.NET.USER.ZS,2025,94.58132765,% of population,macro_wb_it_net_user_zs
+EGY,IT.NET.USER.ZS,2024,74.64839935,% of population,macro_wb_it_net_user_zs
+ETH,IT.NET.USER.ZS,2024,21.94129944,% of population,macro_wb_it_net_user_zs
+GBR,IT.NET.USER.ZS,2024,95.4720993,% of population,macro_wb_it_net_user_zs
+IDN,IT.NET.USER.ZS,2025,77.63236222,% of population,macro_wb_it_net_user_zs
+IND,IT.NET.USER.ZS,2025,70,% of population,macro_wb_it_net_user_zs
+KEN,IT.NET.USER.ZS,2024,34.97622513,% of population,macro_wb_it_net_user_zs
+MAR,IT.NET.USER.ZS,2024,91.18130964,% of population,macro_wb_it_net_user_zs
+MDG,IT.NET.USER.ZS,2024,18.67790031,% of population,macro_wb_it_net_user_zs
+MEX,IT.NET.USER.ZS,2024,83.12233799,% of population,macro_wb_it_net_user_zs
+NGA,IT.NET.USER.ZS,2024,41.21139908,% of population,macro_wb_it_net_user_zs
+NPL,IT.NET.USER.ZS,2024,46.32189941,% of population,macro_wb_it_net_user_zs
+PAK,IT.NET.USER.ZS,2024,57.25275059,% of population,macro_wb_it_net_user_zs
+PER,IT.NET.USER.ZS,2024,81.95705992,% of population,macro_wb_it_net_user_zs
+SAU,IT.NET.USER.ZS,2024,100,% of population,macro_wb_it_net_user_zs
+SGP,IT.NET.USER.ZS,2025,97.36776388,% of population,macro_wb_it_net_user_zs
+TUR,IT.NET.USER.ZS,2025,89.77024003,% of population,macro_wb_it_net_user_zs
+USA,IT.NET.USER.ZS,2024,94.69380188,% of population,macro_wb_it_net_user_zs
+VNM,IT.NET.USER.ZS,2025,87.12,% of population,macro_wb_it_net_user_zs
+ZAF,IT.NET.USER.ZS,2024,78.35759735,% of population,macro_wb_it_net_user_zs
+ARG,IMF_NGDPDPC_estimate,2025,14399.307551,current US$ ; IMF estimate,macro_imf_weo
+ARG,IMF_NGDPDPC_projection,2026,16021.49102,current US$ ; IMF projection,macro_imf_weo
+ARG,IMF_PPPPC_estimate,2025,31497.47978,current international $ (PPP) ; IMF estimate,macro_imf_weo
+ARG,IMF_PPPPC_projection,2026,32899.046364,current international $ (PPP) ; IMF projection,macro_imf_weo
+BRA,IMF_NGDPDPC_estimate,2025,10682.737549,current US$ ; IMF estimate,macro_imf_weo
+BRA,IMF_NGDPDPC_projection,2026,12397.191235,current US$ ; IMF projection,macro_imf_weo
+BRA,IMF_PPPPC_estimate,2025,23363.389853,current international $ (PPP) ; IMF estimate,macro_imf_weo
+BRA,IMF_PPPPC_projection,2026,24593.507814,current international $ (PPP) ; IMF projection,macro_imf_weo
+COL,IMF_NGDPDPC_estimate,2025,8616.643599,current US$ ; IMF estimate,macro_imf_weo
+COL,IMF_NGDPDPC_projection,2026,10725.535448,current US$ ; IMF projection,macro_imf_weo
+COL,IMF_PPPPC_estimate,2025,22516.287951,current international $ (PPP) ; IMF estimate,macro_imf_weo
+COL,IMF_PPPPC_projection,2026,23634.178992,current international $ (PPP) ; IMF projection,macro_imf_weo
+DEU,IMF_NGDPDPC_estimate,2025,61255.245359,current US$ ; IMF estimate,macro_imf_weo
+DEU,IMF_NGDPDPC_projection,2026,65699.221853,current US$ ; IMF projection,macro_imf_weo
+DEU,IMF_PPPPC_estimate,2025,74900.539111,current international $ (PPP) ; IMF estimate,macro_imf_weo
+DEU,IMF_PPPPC_projection,2026,78664.174807,current international $ (PPP) ; IMF projection,macro_imf_weo
+EGY,IMF_NGDPDPC_estimate,2025,3379.410114,current US$ ; IMF estimate,macro_imf_weo
+EGY,IMF_NGDPDPC_projection,2026,4024.114918,current US$ ; IMF projection,macro_imf_weo
+EGY,IMF_PPPPC_estimate,2025,22174.03347,current international $ (PPP) ; IMF estimate,macro_imf_weo
+EGY,IMF_PPPPC_projection,2026,23624.160837,current international $ (PPP) ; IMF projection,macro_imf_weo
+ETH,IMF_NGDPDPC_estimate,2025,1142.413921,current US$ ; IMF estimate,macro_imf_weo
+ETH,IMF_NGDPDPC_projection,2026,1131.489401,current US$ ; IMF projection,macro_imf_weo
+ETH,IMF_PPPPC_estimate,2025,4496.407751,current international $ (PPP) ; IMF estimate,macro_imf_weo
+ETH,IMF_PPPPC_projection,2026,4995.553309,current international $ (PPP) ; IMF projection,macro_imf_weo
+GBR,IMF_NGDPDPC_estimate,2025,57740.646269,current US$ ; IMF estimate,macro_imf_weo
+GBR,IMF_NGDPDPC_projection,2026,61108.378147,current US$ ; IMF projection,macro_imf_weo
+GBR,IMF_PPPPC_estimate,2025,65758.225342,current international $ (PPP) ; IMF estimate,macro_imf_weo
+GBR,IMF_PPPPC_projection,2026,68476.345572,current international $ (PPP) ; IMF projection,macro_imf_weo
+IDN,IMF_NGDPDPC_estimate,2025,5078.30981,current US$ ; IMF estimate,macro_imf_weo
+IDN,IMF_NGDPDPC_projection,2026,5153.072642,current US$ ; IMF projection,macro_imf_weo
+IDN,IMF_PPPPC_estimate,2025,17722.676227,current international $ (PPP) ; IMF estimate,macro_imf_weo
+IDN,IMF_PPPPC_projection,2026,19091.48104,current international $ (PPP) ; IMF projection,macro_imf_weo
+IND,IMF_NGDPDPC_estimate,2025,2670.302433,current US$ ; IMF estimate,macro_imf_weo
+IND,IMF_NGDPDPC_projection,2026,2749.652194,current US$ ; IMF projection,macro_imf_weo
+IND,IMF_PPPPC_estimate,2025,11852.991089,current international $ (PPP) ; IMF estimate,macro_imf_weo
+IND,IMF_PPPPC_projection,2026,12997.619109,current international $ (PPP) ; IMF projection,macro_imf_weo
+KEN,IMF_NGDPDPC_estimate,2025,2547.501903,current US$ ; IMF estimate,macro_imf_weo
+KEN,IMF_NGDPDPC_projection,2026,2785.219458,current US$ ; IMF projection,macro_imf_weo
+KEN,IMF_PPPPC_estimate,2025,7564.424313,current international $ (PPP) ; IMF estimate,macro_imf_weo
+KEN,IMF_PPPPC_projection,2026,8036.416091,current international $ (PPP) ; IMF projection,macro_imf_weo
+MAR,IMF_NGDPDPC_estimate,2025,4878.374704,current US$ ; IMF estimate,macro_imf_weo
+MAR,IMF_NGDPDPC_projection,2026,5141.437268,current US$ ; IMF projection,macro_imf_weo
+MAR,IMF_PPPPC_estimate,2025,11606.262386,current international $ (PPP) ; IMF estimate,macro_imf_weo
+MAR,IMF_PPPPC_projection,2026,12425.471815,current international $ (PPP) ; IMF projection,macro_imf_weo
+MDG,IMF_NGDPDPC_estimate,2025,619.114098,current US$ ; IMF estimate,macro_imf_weo
+MDG,IMF_NGDPDPC_projection,2026,649.010934,current US$ ; IMF projection,macro_imf_weo
+MDG,IMF_PPPPC_estimate,2025,2034.92956,current international $ (PPP) ; IMF estimate,macro_imf_weo
+MDG,IMF_PPPPC_projection,2026,2124.41206,current international $ (PPP) ; IMF projection,macro_imf_weo
+MEX,IMF_NGDPDPC_estimate,2025,13759.276872,current US$ ; IMF estimate,macro_imf_weo
+MEX,IMF_NGDPDPC_projection,2026,16191.354081,current US$ ; IMF projection,macro_imf_weo
+MEX,IMF_PPPPC_estimate,2025,25684.467093,current international $ (PPP) ; IMF estimate,macro_imf_weo
+MEX,IMF_PPPPC_projection,2026,26742.582819,current international $ (PPP) ; IMF projection,macro_imf_weo
+NGA,IMF_NGDPDPC_estimate,2025,1222.723219,current US$ ; IMF estimate,macro_imf_weo
+NGA,IMF_NGDPDPC_projection,2026,1594.008193,current US$ ; IMF projection,macro_imf_weo
+NGA,IMF_PPPPC_estimate,2025,9528.384416,current international $ (PPP) ; IMF estimate,macro_imf_weo
+NGA,IMF_PPPPC_projection,2026,10051.134652,current international $ (PPP) ; IMF projection,macro_imf_weo
+NPL,IMF_NGDPDPC_estimate,2025,1535.877815,current US$ ; IMF estimate,macro_imf_weo
+NPL,IMF_NGDPDPC_projection,2026,1540.06761,current US$ ; IMF projection,macro_imf_weo
+NPL,IMF_PPPPC_estimate,2025,6174.347093,current international $ (PPP) ; IMF estimate,macro_imf_weo
+NPL,IMF_PPPPC_projection,2026,6614.984026,current international $ (PPP) ; IMF projection,macro_imf_weo
+PAK,IMF_NGDPDPC_estimate,2025,1697.201684,current US$ ; IMF estimate,macro_imf_weo
+PAK,IMF_NGDPDPC_projection,2026,1836.401305,current US$ ; IMF projection,macro_imf_weo
+PAK,IMF_PPPPC_estimate,2025,7016.043393,current international $ (PPP) ; IMF estimate,macro_imf_weo
+PAK,IMF_PPPPC_projection,2026,7371.413337,current international $ (PPP) ; IMF projection,macro_imf_weo
+PER,IMF_NGDPDPC_estimate,2025,9937.999906,current US$ ; IMF estimate,macro_imf_weo
+PER,IMF_NGDPDPC_projection,2026,11498.074605,current US$ ; IMF projection,macro_imf_weo
+PER,IMF_PPPPC_estimate,2025,19199.389915,current international $ (PPP) ; IMF estimate,macro_imf_weo
+PER,IMF_PPPPC_projection,2026,20237.839536,current international $ (PPP) ; IMF projection,macro_imf_weo
+SAU,IMF_NGDPDPC_estimate,2025,35370.350263,current US$ ; IMF estimate,macro_imf_weo
+SAU,IMF_NGDPDPC_projection,2026,36577.106882,current US$ ; IMF projection,macro_imf_weo
+SAU,IMF_PPPPC_estimate,2025,75822.507806,current international $ (PPP) ; IMF estimate,macro_imf_weo
+SAU,IMF_PPPPC_projection,2026,74294.880196,current international $ (PPP) ; IMF projection,macro_imf_weo
+SGP,IMF_NGDPDPC_estimate,2025,99365.285354,current US$ ; IMF estimate,macro_imf_weo
+SGP,IMF_NGDPDPC_projection,2026,109116.827698,current US$ ; IMF projection,macro_imf_weo
+SGP,IMF_PPPPC_estimate,2025,164243.784001,current international $ (PPP) ; IMF estimate,macro_imf_weo
+SGP,IMF_PPPPC_projection,2026,176927.022559,current international $ (PPP) ; IMF projection,macro_imf_weo
+TUR,IMF_NGDPDPC_estimate,2025,18675.993316,current US$ ; IMF estimate,macro_imf_weo
+TUR,IMF_NGDPDPC_projection,2026,21079.322942,current US$ ; IMF projection,macro_imf_weo
+TUR,IMF_PPPPC_estimate,2025,44208.386677,current international $ (PPP) ; IMF estimate,macro_imf_weo
+TUR,IMF_PPPPC_projection,2026,46678.687879,current international $ (PPP) ; IMF projection,macro_imf_weo
+USA,IMF_NGDPDPC_estimate,2025,90266.752464,current US$ ; IMF estimate,macro_imf_weo
+USA,IMF_NGDPDPC_projection,2026,95212.135058,current US$ ; IMF projection,macro_imf_weo
+USA,IMF_PPPPC_estimate,2025,90266.752464,current international $ (PPP) ; IMF estimate,macro_imf_weo
+USA,IMF_PPPPC_projection,2026,95212.135058,current international $ (PPP) ; IMF projection,macro_imf_weo
+VNM,IMF_NGDPDPC_estimate,2025,4829.3794,current US$ ; IMF estimate,macro_imf_weo
+VNM,IMF_NGDPDPC_projection,2026,5259.445691,current US$ ; IMF projection,macro_imf_weo
+VNM,IMF_PPPPC_estimate,2025,17962.096605,current international $ (PPP) ; IMF estimate,macro_imf_weo
+VNM,IMF_PPPPC_projection,2026,19974.34334,current international $ (PPP) ; IMF projection,macro_imf_weo
+ZAF,IMF_NGDPDPC_estimate,2025,6769.156054,current US$ ; IMF estimate,macro_imf_weo
+ZAF,IMF_NGDPDPC_projection,2026,7658.89722,current US$ ; IMF projection,macro_imf_weo
+ZAF,IMF_PPPPC_estimate,2025,16318.515894,current international $ (PPP) ; IMF estimate,macro_imf_weo
+ZAF,IMF_PPPPC_projection,2026,16840.972351,current international $ (PPP) ; IMF projection,macro_imf_weo

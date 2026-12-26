@@ -1,0 +1,240 @@
+[
+ {
+  "id": "canonB_ic",
+  "bibkey": "RudolfDrago2025Curse",
+  "title": "The Intelligence Curse: an essay series",
+  "authors": [
+   "L Rudolf L",
+   "Luke Drago"
+  ],
+  "year": 2025,
+  "date": "2025-04-24",
+  "venue": "LessWrong",
+  "url": "https://www.lesswrong.com/posts/LCFgLY3EWb3Gqqxyi/the-intelligence-curse-an-essay-series",
+  "doi_or_arxiv": "NA",
+  "category": "d",
+  "key_finding": "Argues AGI removes powerful actors' incentive to care about regular people; proposes Avert, Diffuse and Democratize (diffusing AI to regular people and eventually aligning it to individual users). The fetched post is the introduction and contents only; no numbers on prices.",
+  "verbatim_quote": "Powerful actors—like states and companies—will no longer have an incentive to care about regular people.",
+  "gets_right": "Treats who holds AI as a political-economy variable; supports diffusion to ordinary users as a policy goal.",
+  "misses": "Forward-looking AGI argument, not evidence about current subscription prices, wages or builders in poorer countries.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_greenblatt",
+  "bibkey": "Greenblatt2025Mitigating",
+  "title": "The best approaches for mitigating \"the intelligence curse\" (or gradual disempowerment); my quick guesses at the best object-level interventions",
+  "authors": [
+   "Ryan Greenblatt"
+  ],
+  "year": 2025,
+  "date": "2025-05-31",
+  "venue": "LessWrong",
+  "url": "https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or",
+  "doi_or_arxiv": "NA",
+  "category": "d",
+  "key_finding": "Prefers mandatory interoperability for alignment/fine-tuning, per-person AI representatives and societal awareness over diffusing capabilities or local/open-source AI; a self-described ~1.5 hr timeboxed post.",
+  "verbatim_quote": "Localized AI capabilities and open source seems very hard to make happen in a way which is competitive with big AI companies.",
+  "gets_right": "Strong counter-argument a public-compute proposal must answer: subsidised local capability may stay uncompetitive with frontier labs.",
+  "misses": "No data; concerns long-run disempowerment, not present affordability. Cuts against the thesis's remedy rather than testing exclusion.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_kim",
+  "bibkey": "KimTadepalliLevine2026Inequality",
+  "title": "What Will AI Do To Global Inequality?",
+  "authors": [
+   "Oliver Kim",
+   "Karthik Tadepalli",
+   "Joseph Levine"
+  ],
+  "year": 2026,
+  "date": "2026-08-12",
+  "venue": "EA Forum (crosspost 2026-09-08; original Global Developments)",
+  "url": "https://forum.effectivealtruism.org/posts/oZy86oCmANNJzfwpu/what-will-ai-do-to-global-inequality",
+  "doi_or_arxiv": "NA",
+  "category": "d",
+  "key_finding": "Heckscher-Ohlin analysis: AI may compress the global wage distribution while widening North-South inequality because AI capital and rents are concentrated in rich countries.",
+  "verbatim_quote": "inequality will arise from the unequal distribution of AI ownership and its concentration in rich countries.",
+  "gets_right": "Locates the divergence mechanism in ownership; supports a public or national stake in compute more than cheaper subscriptions.",
+  "misses": "Theoretical trade model; says nothing about subscription affordability. Implies access alone does not close the gap, and unlimited artificial skilled labour can pass surplus to users.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_mousa",
+  "bibkey": "Mousa2026Leapfrog",
+  "title": "AI won't be the next leapfrog miracle",
+  "authors": [
+   "Deena Mousa"
+  ],
+  "year": 2026,
+  "date": "2026-06-10",
+  "venue": "EA Forum (crosspost from Under Development)",
+  "url": "https://forum.effectivealtruism.org/posts/KfGAA2xoYmHzSwAfC/ai-won-t-be-the-next-leapfrog-miracle",
+  "doi_or_arxiv": "NA",
+  "category": "d",
+  "key_finding": "Argues poor countries gain less from AI than rich ones because complements are missing; e.g. about 600 million people in sub-Saharan Africa lack electricity, roughly half the region's population.",
+  "verbatim_quote": "About 600 million people in sub-Saharan Africa lack access to electricity, roughly half the region",
+  "gets_right": "Gains and ownership settle where capacity to build and absorb already exists.",
+  "misses": "Cuts against the thesis: binding constraints are often electricity, devices, internet and demand-side complements, not model price; does not study individual builders.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_epoch26",
+  "bibkey": "EmbersonRoodman2026Price",
+  "title": "The plunging price of thought",
+  "authors": [
+   "Luke Emberson",
+   "David Roodman"
+  ],
+  "year": 2026,
+  "date": "2026-09-22",
+  "venue": "Epoch AI",
+  "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+  "doi_or_arxiv": "NA",
+  "category": "e",
+  "key_finding": "Cost of a given AI performance level fell about 47% per quarter since 2023 (13x per year); 75x per year just after a level debuts, 4.7x per year two years later.",
+  "verbatim_quote": "The cost of achieving a given level of AI performance has fallen about 47% per quarter since 2023, or 13× per year.",
+  "gets_right": "Fixed-capability access gets cheap fast, which erodes price-based exclusion for yesterday's capability.",
+  "misses": "Cuts against the thesis for non-frontier work; does not measure flat subscription prices, local wages or cost of staying at the frontier. Benchmaxxing caveat stated.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_gundlach",
+  "bibkey": "Gundlach2026Progress",
+  "title": "The Price of Progress: Price Performance and the Future of AI",
+  "authors": [
+   "Hans Gundlach",
+   "Jayson Lynch",
+   "Matthias Mertens",
+   "Neil Thompson"
+  ],
+  "year": 2026,
+  "date": "2026-03-23",
+  "venue": "arXiv (v2; v1 2025-11-28)",
+  "url": "https://arxiv.org/abs/2511.23455",
+  "doi_or_arxiv": "arXiv:2511.23455",
+  "category": "e",
+  "key_finding": "Price for a given benchmark level falls about 5-10x per year; algorithmic progress about 3x per year; price of running frontier models rises 3-18x per year.",
+  "verbatim_quote": "at the same time, the price of running frontier models is rising between",
+  "gets_right": "Separates cheap fixed capability from an increasingly expensive frontier, the gap on which exclusion depends.",
+  "misses": "API benchmark-run costs, not consumer subscriptions, wages or geography.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_v3",
+  "bibkey": "DeepSeekAI2024V3",
+  "title": "DeepSeek-V3 Technical Report",
+  "authors": [
+   "DeepSeek-AI"
+  ],
+  "year": 2024,
+  "date": "2024-12-27",
+  "venue": "arXiv (v2 2025-02-18)",
+  "url": "https://arxiv.org/abs/2412.19437",
+  "doi_or_arxiv": "arXiv:2412.19437",
+  "category": "e",
+  "key_finding": "Mixture-of-Experts model with 671B total parameters, 37B activated per token; 2.788M H800 GPU hours for full training ($5.576M at an assumed $2 per GPU hour).",
+  "verbatim_quote": "a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token.",
+  "gets_right": "Sparsity lowers compute per token, and released checkpoints give a route outside closed subscriptions.",
+  "misses": "Dated Dec 2024 (just before the 2025-2026 window). Serving a 671B model is still far beyond consumer hardware; training figure excludes prior research and ablations.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_bitnet",
+  "bibkey": "Ma2025BitNet",
+  "title": "BitNet b1.58 2B4T Technical Report",
+  "authors": [
+   "Shuming Ma",
+   "Hongyu Wang",
+   "Shaohan Huang",
+   "Xingxing Zhang",
+   "Ying Hu",
+   "Ting Song",
+   "Yan Xia",
+   "Furu Wei"
+  ],
+  "year": 2025,
+  "date": "2025-04-16",
+  "venue": "arXiv",
+  "url": "https://arxiv.org/abs/2504.12285",
+  "doi_or_arxiv": "arXiv:2504.12285",
+  "category": "e",
+  "key_finding": "Native 1-bit 2B model: 0.4GB non-embedding memory vs 1.4-4.8GB for 1B-2B comparators, 29ms CPU time per output token, estimated 0.028J energy, MMLU 53.17.",
+  "verbatim_quote": "achieves performance on par with leading open-weight, full-precision LLMs of similar size, while offering significant advantages in computational efficiency",
+  "gets_right": "Shows usable local CPU inference with very small memory, lowering the floor without any subscription.",
+  "misses": "A 2B model is far from frontier coding/agent capability, so it does not serve high-intent builders' main need; energy is estimated.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_r1",
+  "bibkey": "DeepSeekAI2025R1",
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "authors": [
+   "DeepSeek-AI",
+   "Daya Guo",
+   "Dejian Yang"
+  ],
+  "year": 2025,
+  "date": "2025-01-22",
+  "venue": "arXiv (v1 text quoted)",
+  "url": "https://arxiv.org/abs/2501.12948",
+  "doi_or_arxiv": "arXiv:2501.12948",
+  "category": "e",
+  "key_finding": "Distilled 32B model scores 72.6% on AIME 2024, 94.3% on MATH-500 and 57.2% on LiveCodeBench; six distilled models 1.5B-70B released openly.",
+  "verbatim_quote": "DeepSeek-R1-Distill-Qwen-32B scores 72.6% on AIME 2024, 94.3% on MATH-500, and 57.2% on LiveCodeBench.",
+  "gets_right": "Distillation moves reasoning ability into models that run on far cheaper hardware.",
+  "misses": "Benchmarks only; 32B still needs a capable GPU that is itself expensive relative to local wages; distillation is also what labs cite against cheap or fraudulent access.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_openrouter",
+  "bibkey": "Aubakirova2026OpenRouter",
+  "title": "State of AI: An Empirical 100 Trillion Token Study with OpenRouter",
+  "authors": [
+   "Malika Aubakirova",
+   "Alex Atallah",
+   "Chris Clark",
+   "Justin Summerville",
+   "Anjney Midha"
+  ],
+  "year": 2026,
+  "date": "2026-01-15",
+  "venue": "arXiv / OpenRouter + a16z",
+  "url": "https://arxiv.org/abs/2601.10088",
+  "doi_or_arxiv": "arXiv:2601.10088",
+  "category": "e",
+  "key_finding": "Average prompt tokens per request rose about fourfold (1.5K to over 6K); a 10% price drop goes with only 0.5-0.7% more usage cross-sectionally; some Jevons evidence in cheap models; Asia share of tokens rose from about 13% to 31%.",
+  "verbatim_quote": "There is some evidence of Jevons Paradox: making some models very cheap (and fast) led to people using them for far more tasks, ultimately consuming more total tokens.",
+  "gets_right": "Token demand per task is growing, so falling unit prices need not cut a builder's bill; hobbyists are very price-sensitive.",
+  "misses": "Weak aggregate price elasticity cuts against the idea that price is the main driver; one gateway, not subscriptions; OpenRouter and a16z are interested parties.",
+  "evidence_level": "fetched"
+ },
+ {
+  "id": "canonB_bai",
+  "bibkey": "Bai2026Agents",
+  "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+  "authors": [
+   "Longju Bai",
+   "Zhemin Huang",
+   "Huimin Zeng",
+   "Xingyao Wang",
+   "Jiao Sun",
+   "Kai-Wei Chang",
+   "Rada Mihalcea",
+   "Erik Brynjolfsson",
+   "Alex Pentland",
+   "Jiaxin Pei"
+  ],
+  "year": 2026,
+  "date": "2026-04-24",
+  "venue": "arXiv (v4 2026-12-10)",
+  "url": "https://arxiv.org/abs/2604.22750",
+  "doi_or_arxiv": "arXiv:2604.22750",
+  "category": "e",
+  "key_finding": "An agentic coding task averages 2.00M tokens, roughly 1,700x a single-round reasoning task; most expensive runs on the same task typically cost about twice the cheapest.",
+  "verbatim_quote": "an agentic coding task consumes hundreds to thousands of times as many tokens as a code chat or reasoning task",
+  "gets_right": "Explains why agentic building stays expensive even as per-token prices fall.",
+  "misses": "SWE-bench-style tasks, not a price-exclusion study; caching and model choice cut bills several-fold.",
+  "evidence_level": "fetched"
+ }
+]

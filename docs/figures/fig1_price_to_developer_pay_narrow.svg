@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 772" width="374" height="772" role="img" aria-label="Subscription price as a share of one month of developer pay" font-family="Helvetica Neue, Arial, sans-serif"><title>Subscription price as a share of one month of developer pay</title><desc>Four ChatGPT tiers in 23 countries, ordered by the share of gross monthly pay needed for Plus. Each step on the horizontal axis is a tenfold increase.</desc><rect width="374" height="772" fill="white"/>
+<text x="1.0" y="19.0" text-anchor="start" font-size="16" fill="#29261f" font-family="Georgia, Times New Roman, serif">100% equals one month’s gross developer pay.</text>
+<text x="1.0" y="40.0" text-anchor="start" font-size="16" fill="#29261f" font-family="Georgia, Times New Roman, serif">Each tick marks a tenfold increase.</text>
+<circle cx="7.0" cy="73.0" r="4.1" fill="white" stroke="#996516" stroke-width="1.8"></circle>
+<text x="20.0" y="78.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Go</text>
+<circle cx="97.0" cy="73.0" r="5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"></circle>
+<text x="110.0" y="78.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Plus</text>
+<path d="M187.0,66.8l6.15,6.15 -6.15,6.15 -6.15,-6.15Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"></path>
+<text x="200.0" y="78.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Pro 200</text>
+<rect x="272.0" y="68.0" width="10" height="10" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"></rect>
+<text x="290.0" y="78.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Pro 500</text>
+<line x1="133.1" y1="116.0" x2="133.1" y2="670.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="133.1" y="108.0" text-anchor="middle" font-size="13" fill="#625d51" >0.1%</text>
+<text x="133.1" y="689.0" text-anchor="middle" font-size="13" fill="#625d51" >0.1%</text>
+<line x1="203.4" y1="116.0" x2="203.4" y2="670.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="203.4" y="108.0" text-anchor="middle" font-size="13" fill="#625d51" >1%</text>
+<text x="203.4" y="689.0" text-anchor="middle" font-size="13" fill="#625d51" >1%</text>
+<line x1="273.6" y1="116.0" x2="273.6" y2="670.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="273.6" y="108.0" text-anchor="middle" font-size="13" fill="#625d51" >10%</text>
+<text x="273.6" y="689.0" text-anchor="middle" font-size="13" fill="#625d51" >10%</text>
+<line x1="343.9" y1="116.0" x2="343.9" y2="670.0" stroke="#625d51" stroke-width="1"/>
+<text x="343.9" y="108.0" text-anchor="middle" font-size="13" fill="#29261f" >100%</text>
+<text x="343.9" y="689.0" text-anchor="middle" font-size="13" fill="#29261f" >100%</text>
+<text x="1.0" y="134.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">United States</text>
+<line x1="119.5" y1="129.0" x2="245.7" y2="129.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="119.5" cy="129.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>United States, Go: 0.06%</title></circle>
+<circle cx="147.5" cy="129.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States, Plus: 0.16%</title></circle>
+<path d="M217.7,123.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States, Pro 200: 1.60%</title></path>
+<rect x="241.2" y="124.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States, Pro 500: 4.00%</title></rect>
+<text x="1.0" y="158.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Singapore</text>
+<line x1="132.6" y1="153.0" x2="258.8" y2="153.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="132.6" cy="153.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Singapore, Go: 0.10%</title></circle>
+<circle cx="163.2" cy="153.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Singapore, Plus: 0.27%</title></circle>
+<path d="M233.4,147.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Singapore, Pro 200: 2.68%</title></path>
+<rect x="254.3" y="148.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Singapore, Pro 500: 6.16%</title></rect>
+<text x="1.0" y="182.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">UK</text>
+<line x1="138.4" y1="177.0" x2="265.0" y2="177.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="138.4" cy="177.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>UK, Go: 0.12%</title></circle>
+<circle cx="170.4" cy="177.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>UK, Plus: 0.34%</title></circle>
+<path d="M240.6,171.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>UK, Pro 200: 3.39%</title></path>
+<rect x="260.5" y="172.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>UK, Pro 500: 7.55%</title></rect>
+<text x="1.0" y="206.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Germany</text>
+<line x1="140.6" y1="201.0" x2="267.3" y2="201.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="140.6" cy="201.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Germany, Go: 0.13%</title></circle>
+<circle cx="172.8" cy="201.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Germany, Plus: 0.37%</title></circle>
+<path d="M242.9,195.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Germany, Pro 200: 3.65%</title></path>
+<rect x="262.8" y="196.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Germany, Pro 500: 8.13%</title></rect>
+<text x="1.0" y="230.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Saudi Arabia †</text>
+<line x1="155.2" y1="225.0" x2="280.8" y2="225.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="155.2" cy="225.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Saudi Arabia, Go: 0.21%</title></circle>
+<circle cx="184.0" cy="225.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Saudi Arabia, Plus: 0.53%</title></circle>
+<path d="M254.2,219.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Saudi Arabia, Pro 200: 5.29%</title></path>
+<rect x="276.3" y="220.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Saudi Arabia, Pro 500: 12.65%</title></rect>
+<text x="1.0" y="254.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">South Africa</text>
+<line x1="157.3" y1="249.0" x2="283.0" y2="249.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="157.3" cy="249.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>South Africa, Go: 0.22%</title></circle>
+<circle cx="187.3" cy="249.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Africa, Plus: 0.59%</title></circle>
+<path d="M257.6,243.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Africa, Pro 200: 5.92%</title></path>
+<rect x="278.5" y="244.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Africa, Pro 500: 13.61%</title></rect>
+<text x="1.0" y="278.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Argentina</text>
+<line x1="151.1" y1="273.0" x2="286.0" y2="273.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="151.1" cy="273.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Argentina, Go: 0.18%</title></circle>
+<circle cx="187.8" cy="273.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Argentina, Plus: 0.60%</title></circle>
+<path d="M258.0,267.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Argentina, Pro 200: 6.00%</title></path>
+<rect x="281.5" y="268.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Argentina, Pro 500: 15.00%</title></rect>
+<text x="1.0" y="302.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Brazil</text>
+<line x1="167.0" y1="297.0" x2="294.4" y2="297.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="167.0" cy="297.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Brazil, Go: 0.30%</title></circle>
+<circle cx="195.0" cy="297.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Brazil, Plus: 0.76%</title></circle>
+<path d="M265.2,291.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Brazil, Pro 200: 7.59%</title></path>
+<rect x="289.9" y="292.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Brazil, Pro 500: 19.75%</title></rect>
+<text x="1.0" y="326.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Mexico</text>
+<line x1="155.1" y1="321.0" x2="292.2" y2="321.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="155.1" cy="321.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Mexico, Go: 0.21%</title></circle>
+<circle cx="198.9" cy="321.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico, Plus: 0.86%</title></circle>
+<path d="M269.2,315.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico, Pro 200: 8.66%</title></path>
+<rect x="287.7" y="316.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico, Pro 500: 18.40%</title></rect>
+<text x="1.0" y="350.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Colombia</text>
+<line x1="154.5" y1="345.0" x2="290.8" y2="345.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="154.5" cy="345.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Colombia, Go: 0.20%</title></circle>
+<circle cx="202.2" cy="345.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Colombia, Plus: 0.96%</title></circle>
+<path d="M272.5,339.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Colombia, Pro 200: 9.64%</title></path>
+<rect x="286.3" y="340.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Colombia, Pro 500: 17.55%</title></rect>
+<text x="1.0" y="374.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Turkey</text>
+<line x1="162.1" y1="369.0" x2="302.6" y2="369.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="162.1" cy="369.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Turkey, Go: 0.26%</title></circle>
+<circle cx="204.4" cy="369.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Turkey, Plus: 1.04%</title></circle>
+<path d="M274.7,363.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Turkey, Pro 200: 10.35%</title></path>
+<rect x="298.1" y="364.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Turkey, Pro 500: 25.88%</title></rect>
+<text x="1.0" y="398.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Peru</text>
+<line x1="162.2" y1="393.0" x2="302.4" y2="393.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="162.2" cy="393.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Peru, Go: 0.26%</title></circle>
+<circle cx="204.6" cy="393.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Peru, Plus: 1.04%</title></circle>
+<path d="M274.9,387.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Peru, Pro 200: 10.43%</title></path>
+<rect x="297.9" y="388.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Peru, Pro 500: 25.68%</title></rect>
+<text x="1.0" y="422.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">India</text>
+<line x1="164.2" y1="417.0" x2="313.3" y2="417.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="164.2" cy="417.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>India, Go: 0.28%</title></circle>
+<circle cx="213.4" cy="417.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>India, Plus: 1.39%</title></circle>
+<path d="M283.5,411.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>India, Pro 200: 13.81%</title></path>
+<rect x="308.8" y="412.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>India, Pro 500: 36.72%</title></rect>
+<text x="1.0" y="446.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Kenya</text>
+<line x1="174.5" y1="441.0" x2="314.9" y2="441.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="174.5" cy="441.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Kenya, Go: 0.39%</title></circle>
+<circle cx="216.8" cy="441.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya, Plus: 1.55%</title></circle>
+<path d="M287.0,435.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya, Pro 200: 15.50%</title></path>
+<rect x="310.4" y="436.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya, Pro 500: 38.76%</title></rect>
+<text x="1.0" y="470.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Morocco</text>
+<line x1="177.9" y1="465.0" x2="315.5" y2="465.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="177.9" cy="465.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Morocco, Go: 0.43%</title></circle>
+<circle cx="217.3" cy="465.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Morocco, Plus: 1.58%</title></circle>
+<path d="M287.6,459.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Morocco, Pro 200: 15.80%</title></path>
+<rect x="311.0" y="460.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Morocco, Pro 500: 39.49%</title></rect>
+<text x="1.0" y="494.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Ethiopia †</text>
+<line x1="182.2" y1="489.0" x2="322.7" y2="489.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="182.2" cy="489.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Ethiopia, Go: 0.50%</title></circle>
+<circle cx="224.5" cy="489.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ethiopia, Plus: 2.00%</title></circle>
+<path d="M294.8,483.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ethiopia, Pro 200: 20.00%</title></path>
+<rect x="318.2" y="484.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ethiopia, Pro 500: 50.00%</title></rect>
+<text x="1.0" y="518.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Vietnam</text>
+<line x1="183.0" y1="513.0" x2="325.7" y2="513.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="183.0" cy="513.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Vietnam, Go: 0.51%</title></circle>
+<circle cx="225.0" cy="513.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Vietnam, Plus: 2.03%</title></circle>
+<path d="M295.2,507.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Vietnam, Pro 200: 20.28%</title></path>
+<rect x="321.2" y="508.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Vietnam, Pro 500: 55.11%</title></rect>
+<text x="1.0" y="542.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Egypt</text>
+<line x1="180.8" y1="537.0" x2="327.5" y2="537.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="180.8" cy="537.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Egypt, Go: 0.48%</title></circle>
+<circle cx="227.0" cy="537.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Egypt, Plus: 2.17%</title></circle>
+<path d="M297.2,531.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Egypt, Pro 200: 21.68%</title></path>
+<rect x="323.0" y="532.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Egypt, Pro 500: 58.55%</title></rect>
+<text x="1.0" y="566.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Pakistan</text>
+<line x1="192.7" y1="561.0" x2="333.2" y2="561.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="192.7" cy="561.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Pakistan, Go: 0.71%</title></circle>
+<circle cx="235.6" cy="561.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Pakistan, Plus: 2.87%</title></circle>
+<path d="M301.7,555.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Pakistan, Pro 200: 25.14%</title></path>
+<rect x="328.7" y="556.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Pakistan, Pro 500: 70.53%</title></rect>
+<text x="1.0" y="590.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Madagascar †</text>
+<line x1="196.5" y1="585.0" x2="336.9" y2="585.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="196.5" cy="585.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Madagascar, Go: 0.80%</title></circle>
+<circle cx="238.8" cy="585.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Madagascar, Plus: 3.19%</title></circle>
+<path d="M309.0,579.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Madagascar, Pro 200: 31.89%</title></path>
+<rect x="332.4" y="580.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Madagascar, Pro 500: 79.71%</title></rect>
+<text x="1.0" y="614.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Indonesia</text>
+<line x1="194.0" y1="609.0" x2="341.4" y2="609.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="194.0" cy="609.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Indonesia, Go: 0.74%</title></circle>
+<circle cx="240.9" cy="609.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Indonesia, Plus: 3.43%</title></circle>
+<path d="M311.3,603.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Indonesia, Pro 200: 34.35%</title></path>
+<rect x="336.9" y="604.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Indonesia, Pro 500: 92.27%</title></rect>
+<text x="1.0" y="638.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Nepal</text>
+<line x1="201.7" y1="633.0" x2="342.1" y2="633.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="201.7" cy="633.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Nepal, Go: 0.95%</title></circle>
+<circle cx="244.0" cy="633.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nepal, Plus: 3.78%</title></circle>
+<path d="M314.2,627.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nepal, Pro 200: 37.82%</title></path>
+<rect x="337.6" y="628.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nepal, Pro 500: 94.55%</title></rect>
+<text x="1.0" y="662.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Nigeria</text>
+<line x1="217.6" y1="657.0" x2="358.0" y2="657.0" stroke="#aaa18e" stroke-width="1.3"/>
+<circle cx="217.6" cy="657.0" r="3.6" fill="white" stroke="#996516" stroke-width="1.8"><title>Nigeria, Go: 1.59%</title></circle>
+<circle cx="263.4" cy="657.0" r="4.5" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nigeria, Plus: 7.16%</title></circle>
+<path d="M332.2,651.5l5.535,5.535 -5.535,5.535 -5.535,-5.535Z" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nigeria, Pro 200: 68.18%</title></path>
+<rect x="353.5" y="652.5" width="9.0" height="9.0" fill="#29261f" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nigeria, Pro 500: 159.11%</title></rect>
+<line x1="1.0" y1="706.0" x2="373.0" y2="706.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="1.0" y="728.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">† Fewer than 30 pay responses. Median gross monthly pay.</text>
+<text x="1.0" y="746.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">OpenAI checkout prices, December 2026. Stack Overflow</text>
+<text x="1.0" y="764.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">Developer Survey, pooled responses from 2024–2026.</text>
+</svg>

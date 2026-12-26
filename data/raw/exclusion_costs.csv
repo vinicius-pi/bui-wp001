@@ -1,0 +1,15 @@
+claim,value,unit,date,direction,source_id,quote
+"Shadow APIs proliferate due to high pricing, payment barriers and regional restrictions",17,shadow APIs found used in academic papers,2026-03-02,supports_critics,canonB_shadow,"is often hindered by high pricing, payment barriers, and regional restrictions."
+Papers using those shadow APIs,187,papers,2025-12-06,supports_critics,canonB_shadow,that have been utilized in 187 academic papers
+"Chinese transfer stations sell Claude access at as low as this share of official price (driver is partly regional blocking, not only price)",10,% of official price,2026-05-05,neutral,canonB_chinatalk,at as low as 10% of the official price
+Chinese open models cumulative Hugging Face downloads (US: 723M),1.15,billion downloads,2026-03,supports_critics,canonB_atom,reached 1.15B cumulative downloads versus 723M
+Qwen share of new fine-tunes/derivatives,69,% of new derivatives,2026-02,supports_critics,canonB_atom,rose from 1% in January 2024 to 69% by February 2026
+"Chinese models share of OpenRouter tokens, week of 14 Sep (6-13% in Feb)",57-67,% of tokens,2026-09-14,supports_critics,canonB_cnbc,57%-67% of tokens used in the week of Sept. 14
+Global South companies on OpenRouter: share of tokens on Chinese models,67,% of tokens,2026-09,supports_critics,canonB_cnbc,More than two-thirds — 67% — of the tokens these companies use are on Chinese models.
+Microsoft report: DeepSeek no-fee access lowered barriers in price-sensitive regions,NA,qualitative,2026-01-08,supports_critics,canonB_msap,"lowered the barrier for millions of users, especially in price"
+"Casado (a16z) figure: 80% of the 20-30% of applicants using open models use Chinese ones, i.e. not 80% of all startups; US-pitching startups, not exclusion evidence",80,% of open-model-using applicants,2025-11,neutral,canonB_casado,80% of the 20-30% of new applicants running open source models
+"OpenRouter aggregate demand is price-inelastic: 10% lower price, 0.5-0.7% more usage",0.5-0.7,% usage per 10% price cut,2026-01-15,supports_labs,canonB_openrouter,a 10% decrease in price corresponds to only about a 0.5
+"PRISM: more representative feedback set still skews White, Educated, Western; English-only; 75 birth countries",1500,participants,2024-04-24,neutral,canonB_prism,"Prism still skews White, Educated, and Western."
+LM default opinions closer to USA and some European/South American populations; not shown to be caused by pricing exclusion,NA,qualitative,2023-06-28,neutral,canonB_goqa,"more similar to the opinions of certain populations, such as those from the USA"
+"LM opinions misaligned with US demographic groups (within-US study, 60 groups)",60,US demographic groups,2023-03-30,neutral,canonB_opinionqa,those of US demographic groups
+Lost telemetry / training signal from excluded users: NO DIRECT EVIDENCE FOUND; treat as argument only,NA,NA,2026-12-25,neutral,canonB_cnbc,

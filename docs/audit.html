@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit and replication | BUI Working Paper No. 001</title>
+<meta name="description" content="Replication audit of Working Paper No. 001: checks, failures, gaps and the commands to rebuild it.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="reading">
+<header class="top"><div class="frame">
+<a class="brand" href="index.html" aria-label="Bureau for Universal Intelligence home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
+<nav aria-label="Main"><a href="wp001.html">Research</a><a href="data.html">Compare countries</a><a href="audit.html" aria-current=page>Methods</a><a href="index.html#about">About</a></nav></div></header><main>
+<article id="audit" class="frame">
+<header class="opener" id="start"><div><p class="edition screen">Methods <span>/</span> December 2026</p>
+<h1>Replication <em>audit</em><span class="colon">:</span> <span class="subtitle">BUI Working Paper No. 001</span></h1></div><a class="landscape" href="#art" title="William Michael Harnett, The Banker’s Table (1877). The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21." data-credit="William Michael Harnett, The Banker’s Table (1877). The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21.">
+<img src="harnett-1877.jpg" width="1600" height="1076" alt="A quill lies across two books beside coins, banknotes and a stamped envelope."></a></header>
+<div class="tools screen"><a href="#replicate">Replicate ↓</a><a href="wp001.html">Paper</a><a href="data.html#downloads">Data</a><button type="button" class="print" hidden>Print / PDF</button></div>
+<div class="reader"><nav class="toc" aria-label="Contents">
+<div class="toc-head"><span>Contents</span><button type="button" hidden aria-expanded="false" aria-controls="sections">Contents</button><a href="#start" aria-label="Back to the top">Top ↑</a></div>
+<ol id="sections"><li><a href="#primary-source-checks">Primary-source checks</a></li><li><a href="#strongest-findings">Strongest findings</a></li><li><a href="#where-the-thesis-failed-or-weakened">Where the thesis failed or weakened</a></li><li><a href="#links-and-size">Links and size</a></li><li><a href="#na-gaps-all-66-with-reasons-are-in-data-sources-json">NA gaps</a></li><li><a href="#still-open">Still open</a></li><li><a href="#replicate">Replicate</a></li></ol></nav><div class="text">
+<p>25 December 2026. Rebuild with <code>python scripts/run_analysis.py</code> (add <code>--urls</code> to re-test links). All 9 built-in sanity checks pass. On one machine, two runs with different hash seeds give identical files. Across machines (Windows with Python 3.11, Linux with Python 3.13) every number in <code>data/results.json</code> agrees to a relative tolerance of 1e-9; the largest difference seen is 3.5e-11, which is floating-point noise. The paper, its tables, the figures and the website are identical byte for byte.</p>
+<h2 id="primary-source-checks">Primary-source checks</h2>
+<ol>
+<li><strong>Anthropic's accounts come from its own filing.</strong> Note 8 (Supplemental Financial Information) and the statement of operations were read in full in Amendment No. 2 to Form S-1, filed 10 November 2026; the table file of the final prospectus (Form 424B4, 19 November 2026) has the same figures. Nine months to September 2026, US$ billion, unaudited: revenue 33.242, cost of revenue 4.812, all compute 18.808, R&amp;D 19.240, operating loss 1.260. The filing reports no gross-margin line, so 85.5% is our division. 43% is the margin after all compute, before staff and marketing; the operating margin is −3.8%.</li>
+<li><strong>OpenAI's payer count has no primary page.</strong> OpenAI told reporters "more than 100 million" on 2 December 2026, business subscriptions included. Its own site gives the 1.2 billion weekly users and says over nine in ten use its products free. So 8.3% is a ceiling on consumer conversion at 100 million payers, and 10% at 120 million. All of Table 3 depends on this press-sourced figure.</li>
+<li><strong>Free access is booked under sales and marketing.</strong> Note 8, footnote 3, verbatim: "Sales and marketing expenses primarily consist of channel partner costs, marketing and advertising, personnel-related costs, compute and infrastructure costs associated with providing free access to the Company’s intelligence service, and allocated overhead costs." Note 8 gives no amount for free access. Cost of revenue is, in substance, compute for "customer-serving workloads". The paper therefore says that 85.5% leaves out free use. <code>scripts/check_note8.py</code> repeats the check on a copy of the filing saved from sec.gov, which is not in this repository.</li>
+<li><strong>Small pay samples</strong> (Madagascar 10, Ethiopia 17, Saudi Arabia 29) are marked † in Table 1 and Figure 1 and footnoted under Tables 1 and 2, the only tables built on developer pay.<ul>
+<li><strong>Builder result: holds.</strong> +3.61 points for all countries, +3.58 without the three (86 of 105 countries positive), +3.55 using only countries with 30 or more pay responses (65 of 73).</li>
+<li><strong>Chinese-model result: unchanged by construction.</strong> Partial ρ 0.35, p = 0.011, n = 53 either way. None of the three had the 25 answers needed to enter, and the smallest pay sample used is 67.</li>
+</ul>
+</li>
+<li><strong>Two price bases for the voucher example.</strong> A year of Plus for 100,000 builders is $24 million at the US list price, 2.2% of the outlay of India's AI Mission, and $12 million, 1.08%, as metered use at half price off-peak.</li>
+<li><strong>Microsoft's Q2 2026 diffusion report</strong> was read for its regional figures: use by 28.8% of the working-age population in the Global North and 16.2% in the Global South, a gap of 12.6 points against 10.6 in the second half of 2025. The country allocation in section 3 uses the Q1 2026 country table.</li>
+</ol>
+<h2 id="strongest-findings">Strongest findings</h2>
+<ol>
+<li><strong>OpenAI's price list is nearly flat.</strong> Across 130 countries the Plus price rises 0.04% per 1% of income, and the capped Go tier 0.15%.</li>
+<li><strong>The $20 tier is not the wall for most salaried developers; the volume tiers are.</strong> Plus takes 0.16% of a month's median developer pay in the US, 1.4% in India and 7.2% in Nigeria. The $200 tier takes 1.6%, 14% and 68%.</li>
+<li><strong>Builders ask for lower prices more often</strong> than others in the same country: +3.6 points, positive in 88 of 107 countries (exploratory).</li>
+<li><strong>Lower-paid developers use Chinese models more,</strong> with income held fixed: partial ρ 0.35, p = 0.011, uncorrected (exploratory). This is a pay effect, not a price effect. Inverse developer pay alone, given income, gives 0.348 against 0.351 for the price-to-wage ratio; price, given income and pay, gives −0.12 (p = 0.39).</li>
+</ol>
+<h2 id="where-the-thesis-failed-or-weakened">Where the thesis failed or weakened</h2>
+<ul>
+<li><strong>Price is not separately identified.</strong> H1–H3 have the predicted signs (ρ −0.83, 0.85, −0.72), but income predicts each at least as well. The pre-set kill rule applied.</li>
+<li><strong>Coding share (H4) fails</strong> in October 2026 (ρ 0.15). It was 0.39 to 0.60 in every month from December 2024 to September 2026. Desktop share shows no link.</li>
+<li><strong>The step to governance is faint.</strong> Price complainers mention public provision 0.9 points more than others, but in poorer countries they mention regional pricing 4.6 times as often.</li>
+<li><strong>Argentina contradicts simple exclusion:</strong> 10% of adults say they pay personally, against 5% in the UK.</li>
+<li><strong>No evidence found</strong> that exclusion costs labs telemetry or skews RLHF. The paper says so.</li>
+</ul>
+<h2 id="links-and-size">Links and size</h2>
+<ul>
+<li><strong>Sources:</strong> 481 of 493 URLs load (97.6%). Ten refuse scripts (403), among them sec.gov and TechCrunch, and two gave no answer to the scripted check: the Microsoft Q2 PDF and planalto.gov.br. None is dead.</li>
+<li><strong>Gap log:</strong> 45 more URLs, mostly failed attempts kept as a record: 16 load, 21 refuse, 8 are dead.</li>
+<li><strong>Folder:</strong> about 8 MB with the website in <code>docs/</code>, no single file over 5 MB.</li>
+</ul>
+<h2 id="na-gaps-all-66-with-reasons-are-in-data-sources-json">NA gaps (all 66, with reasons, are in <code>data/sources.json</code>)</h2>
+<ul>
+<li><strong>Pay:</strong> net developer pay for all 23 countries; professional pay for Morocco (no series) and Madagascar (implausible, excluded).</li>
+<li><strong>Paid conversion:</strong> no survey found for 19 of 23 countries; no vendor publishes it.</li>
+<li><strong>Usage:</strong> Ethiopia is missing from the Anthropic index.</li>
+<li><strong>Prices:</strong> Ethiopia's App Store; Google plans in Madagascar and Ethiopia; Claude web prices outside the US and India; Google Play; tax treatment on store pages.</li>
+<li><strong>Tax:</strong> Brazil and Pakistan, whether tax is really collected on foreign AI plans.</li>
+<li><strong>Tokenizers:</strong> no per-language counts for Claude or Gemma.</li>
+<li><strong>Not opened (403, too large or no primary copy):</strong> the text of Anthropic's final prospectus (its table file and the S-1/A of 10 November were read), the Microsoft Q2 country table, UNDP's "Next Great Divergence", full texts of Demirer et al. and Dubois et al. (abstracts used).</li>
+</ul>
+<h2 id="still-open">Still open</h2>
+<ol>
+<li><strong>Still second-hand:</strong> the 100M payer count (all of Table 3 depends on it), the 2.9% US card figure and India's 100M users (seen only in a search result).</li>
+<li><strong>The Microsoft Q1 table.</strong> A first extraction shifted rows (Singapore read 48.4%, correct value 63.4%). It was re-extracted and all 147 rows pass an arithmetic check; compare a few with the PDF.</li>
+<li><strong>India's weight:</strong> it supplies 545 of the 954 answers from high-ratio countries behind finding 4.</li>
+<li><strong>Keyword matching</strong> in Table 4 is imperfect: in a manual read, about 28 of 40 public-provision and 34 of 40 regional-pricing matches were right.</li>
+<li><strong>Plan versus practice:</strong> the plan named no test month and left the H2 measure loose. Both choices are disclosed in section 2.2 and <code>data/prespec.json</code>.</li>
+<li><strong>Close prior work:</strong> Oh (2026) on prices and Anthropic's own income gradients. New here are the developer-pay ratio, the within-country builder comparison and the governance test.</li>
+<li><strong>Length:</strong> 8,477 words of prose against a limit of 8,500; about 9,800 with tables.</li>
+</ol>
+<h2 id="replicate">Replicate</h2>
+<p>Run from the root of the repository. Tested with Python 3.11 on Windows and Python 3.13 on Linux. The first script needs no network: it reads the files in <code>data/raw</code> and rebuilds the panel, tables, figures and paper.</p>
+<ol>
+<li><code>python -m pip install -r requirements.txt</code></li>
+<li><code>python scripts/run_analysis.py</code></li>
+<li><code>python scripts/build_site.py</code></li>
+<li><code>python scripts/verify_site.py</code></li>
+</ol>
+<p>Two optional checks. The first tests every source link again. The second compares the paper's Anthropic figures with a copy of the S-1/A saved from sec.gov in a browser.</p>
+<ol>
+<li><code>python scripts/run_analysis.py --urls</code></li>
+<li><code>python -I scripts/check_note8.py path/to/saved-filing.html</code></li>
+</ol></div></div>
+</article>
+</main>
+<p class="frame art-credit screen" id="art">William Michael Harnett, <a href="https://www.metmuseum.org/art/collection/search/10994"><em>The Banker’s Table</em></a>, 1877. The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21. Public domain.</p>
+<footer class="foot frame"><span>Bureau for Universal Intelligence</span>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+
+<script src="reader.js"></script>
+</body>
+</html>

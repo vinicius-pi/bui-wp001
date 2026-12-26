@@ -1,0 +1,1971 @@
+{
+ "sanity": {
+  "23 countries": true,
+  "US dev wage above every emerging-market wage": true,
+  "Plus pre-tax list price within USD 12-35": true,
+  "Go < Plus < Pro 200 < Pro 500": true,
+  "shares in 0-100": true,
+  "collector price file agrees with checkout file": true,
+  "public subset counts reproduce collector's tabulation": true,
+  "Microsoft UK, US and Singapore values match the page image": true,
+  "Anthropic prospectus lines add up": true
+ },
+ "prespecified": [
+  {
+   "id": "H1",
+   "outcome": "claude_usage_index_2026_10",
+   "expected_sign": -1,
+   "n": 22,
+   "rho": -0.8305086071225819,
+   "p": 9.99950002499875e-05,
+   "loo_min": -0.8791424857838666,
+   "loo_max": -0.8050683960725873,
+   "partial_given_gdp": 0.021678348445467538,
+   "p_partial": 0.9256889779341982,
+   "rho_gdp": 0.91807924256748,
+   "p_gdp": 4.999750012499375e-05,
+   "partial_gdp_given_pwr": 0.7026967735036144,
+   "n_wage30": 20,
+   "rho_wage30": -0.8118888679090176,
+   "p_holm": 0.0002999850007499625
+  },
+  {
+   "id": "H2",
+   "outcome": "survey_mainly_cost_pct",
+   "expected_sign": 1,
+   "n": 23,
+   "rho": 0.8488142292490118,
+   "p": 4.999750012499375e-05,
+   "loo_min": 0.8272162619988708,
+   "loo_max": 0.8735177865612649,
+   "partial_given_gdp": 0.3175496467135622,
+   "p_partial": 0.14984375172381492,
+   "rho_gdp": -0.8764822134387351,
+   "p_gdp": 4.999750012499375e-05,
+   "partial_gdp_given_pwr": -0.5043775546598559,
+   "n_wage30": 20,
+   "rho_wage30": 0.837593984962406,
+   "p_holm": 0.000199990000499975
+  },
+  {
+   "id": "H3",
+   "outcome": "survey_safer_pct",
+   "expected_sign": -1,
+   "n": 23,
+   "rho": -0.7223320158102766,
+   "p": 0.000199990000499975,
+   "loo_min": -0.8102766798418973,
+   "loo_max": -0.6826651609260306,
+   "partial_given_gdp": -0.13416509101147148,
+   "p_partial": 0.5516706149094619,
+   "rho_gdp": 0.7687747035573124,
+   "p_gdp": 9.99950002499875e-05,
+   "partial_gdp_given_pwr": 0.40024828237566873,
+   "n_wage30": 20,
+   "rho_wage30": -0.7609022556390977,
+   "p_holm": 0.00039998000099995
+  },
+  {
+   "id": "H4",
+   "outcome": "claude_coding_share_pct_2026_10",
+   "expected_sign": 1,
+   "n": 22,
+   "rho": 0.14911042673110633,
+   "p": 0.5007249637518124,
+   "loo_min": 0.06560571960173382,
+   "loo_max": 0.3189347358856565,
+   "partial_given_gdp": 0.016886549160772212,
+   "p_partial": 0.9420844482286652,
+   "rho_gdp": -0.1564529856231684,
+   "p_gdp": 0.4874256287185641,
+   "partial_gdp_given_pwr": -0.050785207678379435,
+   "n_wage30": 20,
+   "rho_wage30": 0.16547575446264157,
+   "p_holm": 0.5007249637518124
+  }
+ ],
+ "rho_pwr_vs_gdp": -0.8883399209486167,
+ "H2_alt_access": {
+  "n": 23,
+  "rho": 0.6037549407114625,
+  "p": 0.00279986000699965
+ },
+ "H2_alt_lower_prices_public": {
+  "n": 23,
+  "rho": 0.8507905138339922,
+  "p": 4.999750012499375e-05
+ },
+ "professional_wage_version": {
+  "H1": {
+   "n": 20,
+   "rho": -0.8705796294446094
+  },
+  "H2": {
+   "n": 21,
+   "rho": 0.8454545454545455
+  },
+  "H3": {
+   "n": 21,
+   "rho": -0.7363636363636364
+  },
+  "H4": {
+   "n": 20,
+   "rho": 0.10375939849624059
+  }
+ },
+ "rho_dev_vs_professional_wage": {
+  "n": 21,
+  "rho": 0.922077922077922
+ },
+ "wide_n": 130,
+ "price_income_elasticity": {
+  "ChatGPT Go": {
+   "n": 130,
+   "elasticity": 0.14983110242112652,
+   "se": 0.006636103063309432,
+   "min_usd": 4.069741371097241,
+   "median_usd": 6.0,
+   "max_usd": 9.951207920839849,
+   "n_usd_priced": 69
+  },
+  "ChatGPT Plus": {
+   "n": 130,
+   "elasticity": 0.04134484920598247,
+   "se": 0.004926667635575308,
+   "min_usd": 17.157109397660054,
+   "median_usd": 20.0,
+   "max_usd": 29.179590583115676,
+   "n_usd_priced": 69
+  },
+  "ChatGPT Pro 100": {
+   "n": 130,
+   "elasticity": 0.016597158431206793,
+   "se": 0.0031084197813139817,
+   "min_usd": 85.50752564307821,
+   "median_usd": 100.0,
+   "max_usd": 120.0,
+   "n_usd_priced": 69
+  },
+  "ChatGPT Pro 200": {
+   "n": 130,
+   "elasticity": 0.04121861025651796,
+   "se": 0.004892446864854855,
+   "min_usd": 155.8177480751127,
+   "median_usd": 200.0,
+   "max_usd": 292.05878502559926,
+   "n_usd_priced": 69
+  },
+  "ChatGPT Pro 500": {
+   "n": 130,
+   "elasticity": 0.015593464590153872,
+   "se": 0.0029212771005676878,
+   "min_usd": 427.537628215391,
+   "median_usd": 500.0,
+   "max_usd": 600.0,
+   "n_usd_priced": 69
+  }
+ },
+ "two_percent_line": {
+  "ChatGPT Go": {
+   "countries": 130,
+   "above_2pct": 26,
+   "median_pct": 0.6909596689757109,
+   "denominator": "monthly GDP per head (analogue; ITU/Broadband Commission Target 2 uses monthly GNI per capita)"
+  },
+  "ChatGPT Plus": {
+   "countries": 130,
+   "above_2pct": 70,
+   "median_pct": 2.2677555091290316,
+   "denominator": "monthly GDP per head (analogue; ITU/Broadband Commission Target 2 uses monthly GNI per capita)"
+  },
+  "ChatGPT Pro 200": {
+   "countries": 130,
+   "above_2pct": 129,
+   "median_pct": 22.627847260851404,
+   "denominator": "monthly GDP per head (analogue; ITU/Broadband Commission Target 2 uses monthly GNI per capita)"
+  }
+ },
+ "E1_cost_share": {
+  "gdp": {
+   "n": 103,
+   "r2": 0.7153172519833821,
+   "const": {
+    "b": 17.12569472136144,
+    "se": 0.8990142672617418,
+    "p": 3.2779037043253214e-35
+   },
+   "ln_gdp": {
+    "b": -1.3298509666954885,
+    "se": 0.09140704655291498,
+    "p": 1.5784853512786913e-26
+   }
+  },
+  "gdp_plus": {
+   "n": 103,
+   "r2": 0.7190227857642415,
+   "const": {
+    "b": 21.02556178505182,
+    "se": 3.0548030575791345,
+    "p": 5.22231975642268e-10
+   },
+   "ln_gdp": {
+    "b": -1.273002645816927,
+    "se": 0.11254004936040403,
+    "p": 1.3517304676990569e-19
+   },
+   "ln_plus_price": {
+    "b": -1.443688415828035,
+    "se": 1.1612283817316293,
+    "p": 0.21668543158008227
+   }
+  },
+  "gdp_go": {
+   "n": 103,
+   "r2": 0.7200448718835901,
+   "const": {
+    "b": 17.73480208096793,
+    "se": 0.9005528941481772,
+    "p": 3.439037147299382e-36
+   },
+   "ln_gdp": {
+    "b": -1.144562923036574,
+    "se": 0.1849966506140664,
+    "p": 1.3538429727574898e-08
+   },
+   "ln_go_price": {
+    "b": -1.247622470394333,
+    "se": 0.932200859935741,
+    "p": 0.1838134638337239
+   }
+  },
+  "gdp_plus_weighted": {
+   "n": 103,
+   "r2": 0.7885756748695167,
+   "const": {
+    "b": 14.223216973886792,
+    "se": 2.546894274740557,
+    "p": 2.020859805730314e-07
+   },
+   "ln_gdp": {
+    "b": -1.2456421467082457,
+    "se": 0.12799795454086296,
+    "p": 3.836424123023962e-16
+   },
+   "ln_plus_price": {
+    "b": 0.5841256809255739,
+    "se": 0.8974819415424269,
+    "p": 0.5166363594963745
+   }
+  }
+ },
+ "E1b_cost_share_skilled_wage": {
+  "both": {
+   "n": 84,
+   "r2": 0.7590996535190598,
+   "const": {
+    "b": 13.098769470760544,
+    "se": 1.6717752851351273,
+    "p": 1.5848299038716563e-11
+   },
+   "ln_gdp": {
+    "b": -0.8945997785309601,
+    "se": 0.18006295485810353,
+    "p": 3.69592647531991e-06
+   },
+   "ln_pwr_dev": {
+    "b": 0.8348716537684879,
+    "se": 0.3024374339084386,
+    "p": 0.00713638600002264
+   }
+  },
+  "pwr_only": {
+   "n": 84,
+   "r2": 0.6877235340726218,
+   "const": {
+    "b": 4.871305480482658,
+    "se": 0.13761243030446416,
+    "p": 1.8959879021214954e-51
+   },
+   "ln_pwr_dev": {
+    "b": 2.077769293698304,
+    "se": 0.14525781410537958,
+    "p": 5.402511997591666e-24
+   }
+  },
+  "gdp_only": {
+   "n": 84,
+   "r2": 0.7341354726246907,
+   "const": {
+    "b": 17.334621835394188,
+    "se": 0.9151326548877504,
+    "p": 1.0950103003649666e-31
+   },
+   "ln_gdp": {
+    "b": -1.3604097939480582,
+    "se": 0.08860857584724643,
+    "p": 7.75446008115589e-26
+   }
+  }
+ },
+ "E4_wide": {
+  "H1": {
+   "n": 116,
+   "rho_price_to_gdp": -0.9336560035585822,
+   "p": 0.0001999600079984003,
+   "rho_gdp": 0.9382653880217664,
+   "n_wage": 94,
+   "rho_pwr_dev": -0.8689269009154342,
+   "p_pwr_dev": 0.0001999600079984003,
+   "rho_gdp_same": 0.9286573544553016,
+   "partial_pwr_given_gdp": -0.19784468868610217,
+   "p_partial": 0.0573050484901125,
+   "partial_gdp_given_pwr": 0.6784495814250274
+  },
+  "H2": {
+   "n": 103,
+   "rho_price_to_gdp": 0.8684048675482141,
+   "p": 0.0001999600079984003,
+   "rho_gdp": -0.8716447744146203,
+   "n_wage": 84,
+   "rho_pwr_dev": 0.8281790247845535,
+   "p_pwr_dev": 0.0001999600079984003,
+   "rho_gdp_same": -0.8916270122506834,
+   "partial_pwr_given_gdp": 0.1094284054112762,
+   "p_partial": 0.32473104371167594,
+   "partial_gdp_given_pwr": -0.595980668510477
+  },
+  "H3": {
+   "n": 130,
+   "rho_price_to_gdp": -0.7920004369853473,
+   "p": 0.0001999600079984003,
+   "rho_gdp": 0.8035150008876265,
+   "n_wage": 97,
+   "rho_pwr_dev": -0.7865136034974586,
+   "p_pwr_dev": 0.0001999600079984003,
+   "rho_gdp_same": 0.8589575005259835,
+   "partial_pwr_given_gdp": -0.05701368381756861,
+   "p_partial": 0.5811201790018419,
+   "partial_gdp_given_pwr": 0.5610541397981955
+  },
+  "H4": {
+   "n": 116,
+   "rho_price_to_gdp": -0.07127356325199749,
+   "p": 0.43951209758048393,
+   "rho_gdp": 0.08196075342678458,
+   "n_wage": 94,
+   "rho_pwr_dev": 0.08296335899425929,
+   "p_pwr_dev": 0.42911417716456707,
+   "rho_gdp_same": -0.11360245644407009,
+   "partial_pwr_given_gdp": -0.04522164677709797,
+   "p_partial": 0.6668872945501613,
+   "partial_gdp_given_pwr": -0.08998297233894005
+  }
+ },
+ "usage_income_elasticity": {
+  "n": 116,
+  "r2": 0.8653246236072802,
+  "const": {
+   "b": -6.7999223755753055,
+   "se": 0.2550702070348475,
+   "p": 8.295486465348111e-51
+  },
+  "ln_gdp": {
+   "b": 0.7231677806119935,
+   "se": 0.025890211309268885,
+   "p": 8.191340227584829e-53
+  }
+ },
+ "E2_builders_lower_prices": {
+  "all": {
+   "n": 186279,
+   "raw_exposed_pct": 12.108975006129484,
+   "raw_unexposed_pct": 8.851396418737494,
+   "mh_rd_pp": 3.609995118702018,
+   "rd_se_pp": 0.14866722607889787,
+   "mh_or": 1.4881228924000918,
+   "or_lo": 1.442542924131717,
+   "or_hi": 1.5351430490140554,
+   "countries_30plus": 107,
+   "countries_positive": 88
+  },
+  "gdp_pc_below_13k": {
+   "n": 58542,
+   "raw_exposed_pct": 17.60031783869686,
+   "raw_unexposed_pct": 13.583815028901734,
+   "mh_rd_pp": 4.389156526684818,
+   "rd_se_pp": 0.3220495241064554,
+   "mh_or": 1.401807900295465,
+   "or_lo": 1.337191038420512,
+   "or_hi": 1.4695472321231775,
+   "countries_30plus": 53,
+   "countries_positive": 39
+  },
+  "gdp_pc_13k_plus": {
+   "n": 126252,
+   "raw_exposed_pct": 9.850967781831674,
+   "raw_unexposed_pct": 6.546263780084642,
+   "mh_rd_pp": 3.252379513468706,
+   "rd_se_pp": 0.16203611508900903,
+   "mh_or": 1.5535428277373826,
+   "or_lo": 1.4901600773829855,
+   "or_hi": 1.619621511973959,
+   "countries_30plus": 53,
+   "countries_positive": 48
+  }
+ },
+ "E2b_builders_raise_limits": {
+  "n": 186279,
+  "raw_exposed_pct": 8.477436289427002,
+  "raw_unexposed_pct": 5.3453848916556925,
+  "mh_rd_pp": 3.282464219247252,
+  "rd_se_pp": 0.1243794356779249,
+  "mh_or": 1.696530306116491,
+  "or_lo": 1.6338888366321924,
+  "or_hi": 1.7615733794377066,
+  "countries_30plus": 107,
+  "countries_positive": 98
+ },
+ "E2c_builders_safer": {
+  "n": 186279,
+  "raw_exposed_pct": 36.769690064467746,
+  "raw_unexposed_pct": 34.44613569119735,
+  "mh_rd_pp": 1.5310296682528557,
+  "rd_se_pp": 0.22720550622551614,
+  "mh_or": 1.0718881212365128,
+  "or_lo": 1.0505085683809994,
+  "or_hi": 1.0937027826613985,
+  "countries_30plus": 107,
+  "countries_positive": 70
+ },
+ "E3_lower_prices_vs_safer": {
+  "n": 186279,
+  "raw_exposed_pct": 13.927561743212248,
+  "raw_unexposed_pct": 37.70384165413175,
+  "mh_rd_pp": -20.108528171991072,
+  "rd_se_pp": 0.27996135788884924,
+  "mh_or": 0.30518359897772634,
+  "or_lo": 0.2922924001358664,
+  "or_hi": 0.31864334837889996,
+  "countries_30plus": 78,
+  "countries_positive": 0
+ },
+ "E3_benchmark_raise_limits_vs_safer": {
+  "n": 186261,
+  "raw_exposed_pct": 10.792315937010471,
+  "raw_unexposed_pct": 37.01904302483174,
+  "mh_rd_pp": -23.108626274894476,
+  "rd_se_pp": 0.30367860714454403,
+  "mh_or": 0.22777775589681296,
+  "or_lo": 0.21474726668437188,
+  "or_hi": 0.2415989124445692,
+  "countries_30plus": 65,
+  "countries_positive": 0
+ },
+ "E3_lower_prices_vs_safer_by_income": {
+  "below_13k": {
+   "n": 58542,
+   "raw_exposed_pct": 9.793402579614199,
+   "raw_unexposed_pct": 26.642695004118035,
+   "mh_rd_pp": -16.37270934592607,
+   "rd_se_pp": 0.3740436196703192,
+   "mh_or": 0.30493283548777744,
+   "or_lo": 0.2833303988340692,
+   "or_hi": 0.32818234309221267,
+   "countries_30plus": 39,
+   "countries_positive": 0
+  },
+  "above_13k": {
+   "n": 126252,
+   "raw_exposed_pct": 17.55168220510742,
+   "raw_unexposed_pct": 42.48092521308771,
+   "mh_rd_pp": -23.21601238937807,
+   "rd_se_pp": 0.40848619177064016,
+   "mh_or": 0.3041237121949641,
+   "or_lo": 0.2882556493073145,
+   "or_hi": 0.32086528934126385,
+   "countries_30plus": 38,
+   "countries_positive": 0
+  }
+ },
+ "E5_change": {
+  "n": 22,
+  "rho_pwr_vs_log_change": -0.07396950875211745,
+  "p": 0.7396630168491576,
+  "change_pct": {
+   "USA": -24.942263279445733,
+   "GBR": -13.473053892215558,
+   "DEU": 34.158415841584166,
+   "SGP": 2.094240837696315,
+   "IND": 8.000000000000007,
+   "BRA": 44.57831325301205,
+   "MEX": 15.873015873015861,
+   "IDN": 3.3333333333333437,
+   "VNM": 24.590163934426236,
+   "PAK": 41.66666666666667,
+   "ARG": 74.22680412371135,
+   "COL": 20.491803278688515,
+   "PER": -3.0674846625766805,
+   "TUR": 16.92307692307693,
+   "NGA": -15.384615384615385,
+   "ZAF": -4.838709677419361,
+   "EGY": 31.25,
+   "MAR": -9.195402298850574,
+   "SAU": 153.84615384615384,
+   "KEN": -33.33333333333333,
+   "MDG": 16.666666666666675,
+   "NPL": -4.1666666666666625
+  },
+  "series": {
+   "BRA": {
+    "2024-04": 0.12,
+    "2024-05": 0.08,
+    "2024-06": 0.08,
+    "2024-07": 0.08,
+    "2024-08": 0.3,
+    "2024-09": 0.35,
+    "2024-10": 0.38,
+    "2024-11": 0.44,
+    "2024-12": 0.43,
+    "2025-01": 0.47,
+    "2025-02": 0.5,
+    "2025-03": 0.59,
+    "2025-04": 0.69,
+    "2025-05": 0.76,
+    "2025-06": 0.79,
+    "2025-07": 0.82,
+    "2025-08": 0.85,
+    "2025-09": 0.86,
+    "2025-10": 0.83,
+    "2025-11": 0.76,
+    "2025-12": 0.73,
+    "2026-01": 0.71,
+    "2026-02": 0.71,
+    "2026-03": 0.79,
+    "2026-04": 0.87,
+    "2026-05": 0.97,
+    "2026-06": 1.04,
+    "2026-07": 1.15,
+    "2026-08": 1.24,
+    "2026-09": 1.2,
+    "2026-10": 1.2
+   },
+   "IND": {
+    "2024-04": 0.38,
+    "2024-05": 0.36,
+    "2024-06": 0.34,
+    "2024-07": 0.34,
+    "2024-08": 0.34,
+    "2024-09": 0.33,
+    "2024-10": 0.3,
+    "2024-11": 0.3,
+    "2024-12": 0.3,
+    "2025-01": 0.33,
+    "2025-02": 0.31,
+    "2025-03": 0.31,
+    "2025-04": 0.31,
+    "2025-05": 0.28,
+    "2025-06": 0.29,
+    "2025-07": 0.3,
+    "2025-08": 0.3,
+    "2025-09": 0.3,
+    "2025-10": 0.25,
+    "2025-11": 0.24,
+    "2025-12": 0.25,
+    "2026-01": 0.24,
+    "2026-02": 0.29,
+    "2026-03": 0.36,
+    "2026-04": 0.32,
+    "2026-05": 0.3,
+    "2026-06": 0.29,
+    "2026-07": 0.33,
+    "2026-08": 0.34,
+    "2026-09": 0.32,
+    "2026-10": 0.27
+   },
+   "USA": {
+    "2024-04": 4.47,
+    "2024-05": 3.5,
+    "2024-06": 3.55,
+    "2024-07": 3.62,
+    "2024-08": 3.79,
+    "2024-09": 3.93,
+    "2024-10": 3.84,
+    "2024-11": 3.77,
+    "2024-12": 4.05,
+    "2025-01": 4.13,
+    "2025-02": 4.44,
+    "2025-03": 4.23,
+    "2025-04": 4.24,
+    "2025-05": 3.91,
+    "2025-06": 3.98,
+    "2025-07": 4.18,
+    "2025-08": 4.23,
+    "2025-09": 4.2,
+    "2025-10": 4.33,
+    "2025-11": 4.31,
+    "2025-12": 4.5,
+    "2026-01": 4.66,
+    "2026-02": 4.77,
+    "2026-03": 4.39,
+    "2026-04": 4.32,
+    "2026-05": 3.87,
+    "2026-06": 3.69,
+    "2026-07": 3.67,
+    "2026-08": 3.6,
+    "2026-09": 3.39,
+    "2026-10": 3.25
+   },
+   "NGA": {
+    "2024-04": 0.33,
+    "2024-05": 0.34,
+    "2024-06": 0.33,
+    "2024-07": 0.3,
+    "2024-08": 0.32,
+    "2024-09": 0.28,
+    "2024-10": 0.26,
+    "2024-11": 0.21,
+    "2024-12": 0.21,
+    "2025-01": 0.24,
+    "2025-02": 0.22,
+    "2025-03": 0.2,
+    "2025-04": 0.22,
+    "2025-05": 0.23,
+    "2025-06": 0.24,
+    "2025-07": 0.26,
+    "2025-08": 0.29,
+    "2025-09": 0.27,
+    "2025-10": 0.26,
+    "2025-11": 0.28,
+    "2025-12": 0.3,
+    "2026-01": 0.34,
+    "2026-02": 0.31,
+    "2026-03": 0.27,
+    "2026-04": 0.22,
+    "2026-05": 0.24,
+    "2026-06": 0.23,
+    "2026-07": 0.28,
+    "2026-08": 0.27,
+    "2026-09": 0.27,
+    "2026-10": 0.22
+   }
+  }
+ },
+ "india_rupee_price_july_2026": {
+  "pre_mean": 0.3033333333333333,
+  "post_mean": 0.31
+ },
+ "E8_coding_over_time": {
+  "2024-04": {
+   "n": 22,
+   "rho": -0.35177865612648224,
+   "IND": 30.88,
+   "USA": 25.56,
+   "BRA": 25.68
+  },
+  "2024-05": {
+   "n": 22,
+   "rho": -0.2049689440993789,
+   "IND": 28.91,
+   "USA": 21.51,
+   "BRA": 23.84
+  },
+  "2024-06": {
+   "n": 22,
+   "rho": -0.347261434217956,
+   "IND": 31.33,
+   "USA": 23.02,
+   "BRA": 27.67
+  },
+  "2024-07": {
+   "n": 22,
+   "rho": -0.25352907961603616,
+   "IND": 39.1,
+   "USA": 30.86,
+   "BRA": 34.35
+  },
+  "2024-08": {
+   "n": 22,
+   "rho": -0.14172783738001132,
+   "IND": 40.76,
+   "USA": 31.45,
+   "BRA": 33.84
+  },
+  "2024-09": {
+   "n": 22,
+   "rho": 0.10897797854319595,
+   "IND": 43.25,
+   "USA": 30.79,
+   "BRA": 37.23
+  },
+  "2024-10": {
+   "n": 22,
+   "rho": 0.21852060982495766,
+   "IND": 45.9,
+   "USA": 30.75,
+   "BRA": 37.01
+  },
+  "2024-11": {
+   "n": 22,
+   "rho": 0.3077357425183513,
+   "IND": 46.26,
+   "USA": 31.13,
+   "BRA": 38.54
+  },
+  "2024-12": {
+   "n": 22,
+   "rho": 0.4025974025974026,
+   "IND": 47.95,
+   "USA": 28.88,
+   "BRA": 38.12
+  },
+  "2025-01": {
+   "n": 22,
+   "rho": 0.4138904573687183,
+   "IND": 51.21,
+   "USA": 28.79,
+   "BRA": 38.69
+  },
+  "2025-02": {
+   "n": 22,
+   "rho": 0.48277809147374373,
+   "IND": 52.96,
+   "USA": 29.38,
+   "BRA": 36.77
+  },
+  "2025-03": {
+   "n": 22,
+   "rho": 0.48277809147374373,
+   "IND": 53.83,
+   "USA": 31.92,
+   "BRA": 39.31
+  },
+  "2025-04": {
+   "n": 22,
+   "rho": 0.461321287408244,
+   "IND": 53.47,
+   "USA": 31.05,
+   "BRA": 35.94
+  },
+  "2025-05": {
+   "n": 22,
+   "rho": 0.43083003952569177,
+   "IND": 51.99,
+   "USA": 29.2,
+   "BRA": 34.22
+  },
+  "2025-06": {
+   "n": 22,
+   "rho": 0.4342179559570865,
+   "IND": 51.38,
+   "USA": 29.66,
+   "BRA": 35.31
+  },
+  "2025-07": {
+   "n": 22,
+   "rho": 0.5245623941276115,
+   "IND": 50.83,
+   "USA": 30.0,
+   "BRA": 34.53
+  },
+  "2025-08": {
+   "n": 22,
+   "rho": 0.5053642010163749,
+   "IND": 48.82,
+   "USA": 28.78,
+   "BRA": 34.07
+  },
+  "2025-09": {
+   "n": 22,
+   "rho": 0.4733126424267694,
+   "IND": 48.46,
+   "USA": 28.21,
+   "BRA": 32.08
+  },
+  "2025-10": {
+   "n": 22,
+   "rho": 0.39130434782608703,
+   "IND": 47.17,
+   "USA": 27.61,
+   "BRA": 31.73
+  },
+  "2025-11": {
+   "n": 22,
+   "rho": 0.4274421230942971,
+   "IND": 45.02,
+   "USA": 26.78,
+   "BRA": 30.43
+  },
+  "2025-12": {
+   "n": 22,
+   "rho": 0.4455110107284021,
+   "IND": 42.59,
+   "USA": 25.6,
+   "BRA": 30.05
+  },
+  "2026-01": {
+   "n": 22,
+   "rho": 0.3935629587803502,
+   "IND": 40.98,
+   "USA": 25.52,
+   "BRA": 30.17
+  },
+  "2026-02": {
+   "n": 22,
+   "rho": 0.4285714285714286,
+   "IND": 38.0,
+   "USA": 26.11,
+   "BRA": 31.38
+  },
+  "2026-03": {
+   "n": 22,
+   "rho": 0.5268210050818747,
+   "IND": 33.35,
+   "USA": 23.71,
+   "BRA": 30.39
+  },
+  "2026-04": {
+   "n": 22,
+   "rho": 0.46019198193111244,
+   "IND": 29.78,
+   "USA": 23.21,
+   "BRA": 27.47
+  },
+  "2026-05": {
+   "n": 22,
+   "rho": 0.5064935064935067,
+   "IND": 27.04,
+   "USA": 21.48,
+   "BRA": 26.24
+  },
+  "2026-06": {
+   "n": 22,
+   "rho": 0.4342179559570865,
+   "IND": 27.5,
+   "USA": 21.75,
+   "BRA": 25.66
+  },
+  "2026-07": {
+   "n": 22,
+   "rho": 0.6036137775268211,
+   "IND": 26.77,
+   "USA": 20.41,
+   "BRA": 24.28
+  },
+  "2026-08": {
+   "n": 22,
+   "rho": 0.5911914172783739,
+   "IND": 26.09,
+   "USA": 19.98,
+   "BRA": 23.18
+  },
+  "2026-09": {
+   "n": 22,
+   "rho": 0.47613670353910087,
+   "IND": 24.62,
+   "USA": 19.45,
+   "BRA": 21.7
+  },
+  "2026-10": {
+   "n": 22,
+   "rho": 0.14911042673110633,
+   "IND": 24.97,
+   "USA": 22.67,
+   "BRA": 25.11
+  }
+ },
+ "E8_coding_12m_to_sep_2026": {
+  "n": 22,
+  "rho": 0.48390739695087526,
+  "rho_gdp": -0.5155279503105591,
+  "partial_given_gdp": 0.043395595690681014,
+  "p_partial": null
+ },
+ "E8_range": {
+  "lo": 0.39130434782608703,
+  "hi": 0.6036137775268211
+ },
+ "E6_chinese_vendor": {
+  "n_countries": 53,
+  "rho": 0.6673991493806303,
+  "p": 0.0001999600079984003,
+  "partial_given_gdp": 0.350592521551699,
+  "p_partial": 0.010829720974332756,
+  "rho_gdp": -0.6068743081353414,
+  "partial_gdp_given_pwr": 0.0306422355013939,
+  "pooled_pct_pwr_ge_1pct": 38.15513626834382,
+  "n_high": 954,
+  "pooled_pct_pwr_lt_1pct": 21.336012054244097,
+  "n_low": 9955,
+  "n_countries_high": 10,
+  "india_answers": 545
+ },
+ "E6_switched_for_cost": {
+  "n_countries": 53,
+  "rho": 0.5073784372228046,
+  "p": 0.0001999600079984003,
+  "partial_given_gdp": -0.07945989538352626,
+  "p_partial": 0.5755127490882148,
+  "rho_gdp": -0.5771479261232366,
+  "partial_gdp_given_pwr": -0.32797789771866637,
+  "pooled_pct_pwr_ge_1pct": 13.504823151125402,
+  "n_high": 1244,
+  "pooled_pct_pwr_lt_1pct": 8.903733528550513,
+  "n_low": 10928,
+  "n_countries_high": 10,
+  "india_answers": 715
+ },
+ "E6_decomposition": {
+  "n": 53,
+  "ratio_given_income": 0.3505925215516986,
+  "p_ratio_given_income": 0.010829720974332857,
+  "inverse_pay_given_income": 0.34765665211427166,
+  "p_inverse_pay_given_income": 0.011557893932489094,
+  "price_given_income_and_pay": -0.12382896924000528,
+  "p_price_given_income_and_pay": 0.3866375450719832,
+  "rank_corr_ratio_vs_inverse_pay": 0.9808079993548907
+ },
+ "bounds_india_11pct": {
+  "upper_no_assumption": 0.7575757575757576,
+  "upper_monotone": 0.09686547762322888,
+  "india_share_used": 0.23410893972978913
+ },
+ "bounds": {
+  "global_average": 0.08333333333333333,
+  "global_average_120m": 0.1,
+  "economies": 136,
+  "users_total_m": 753.0619870710001,
+  "by_country": {
+   "USA": {
+    "users_m": 69.01592783599999,
+    "share_of_users_at_or_above_income": 0.1030755568394951,
+    "upper_no_assumption": 0.9092852556930452,
+    "upper_monotone": 0.8084684273216828,
+    "upper_monotone_120m": 0.9701621127860195,
+    "payers_upper_monotone_m": 88.91251917479724
+   },
+   "GBR": {
+    "users_m": 18.575333516000004,
+    "share_of_users_at_or_above_income": 0.18082596262180117,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.4608482771228245,
+    "upper_monotone_120m": 0.5530179325473894,
+    "payers_upper_monotone_m": 13.64096543679085
+   },
+   "DEU": {
+    "users_m": 16.211469943,
+    "share_of_users_at_or_above_income": 0.14916965974596316,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.5586480084170635,
+    "upper_monotone_120m": 0.6703776101004763,
+    "payers_upper_monotone_m": 14.431489921399269
+   },
+   "SGP": {
+    "users_m": 2.8709853119999997,
+    "share_of_users_at_or_above_income": 0.009074943491146736,
+    "upper_no_assumption": 1,
+    "upper_monotone": 1,
+    "upper_monotone_120m": 1,
+    "payers_upper_monotone_m": 4.574898791266677
+   },
+   "IND": {
+    "users_m": 176.29854334400002,
+    "share_of_users_at_or_above_income": 0.8797805907968841,
+    "upper_no_assumption": 0.35595963754958476,
+    "upper_monotone": 0.09472058625191083,
+    "upper_monotone_120m": 0.113664703502293,
+    "payers_upper_monotone_m": 26.609923221622665
+   },
+   "BRA": {
+    "users_m": 28.100623644000002,
+    "share_of_users_at_or_above_income": 0.45153342718776884,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.1845562882295299,
+    "upper_monotone_120m": 0.22146754587543593,
+    "payers_upper_monotone_m": 8.264095470030913
+   },
+   "MEX": {
+    "users_m": 17.872060524000002,
+    "share_of_users_at_or_above_income": 0.4039902797328643,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.20627559006725832,
+    "upper_monotone_120m": 0.24753070808071,
+    "payers_upper_monotone_m": 5.874528089744001
+   },
+   "IDN": {
+    "users_m": 27.479546258999996,
+    "share_of_users_at_or_above_income": 0.5795525683490004,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.14378908469119386,
+    "upper_monotone_120m": 0.17254690162943265,
+    "payers_upper_monotone_m": 6.29630846673725
+   },
+   "VNM": {
+    "users_m": 18.213673130000004,
+    "share_of_users_at_or_above_income": 0.5430621509188491,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.15345082177488373,
+    "upper_monotone_120m": 0.1841409861298605,
+    "payers_upper_monotone_m": 4.453662233370614
+   },
+   "PAK": {
+    "users_m": 17.280712116,
+    "share_of_users_at_or_above_income": 0.9256769289807172,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.09002420901328227,
+    "upper_monotone_120m": 0.10802905081593873,
+    "payers_upper_monotone_m": 2.4789711330084243
+   },
+   "ARG": {
+    "users_m": 6.662488517999999,
+    "share_of_users_at_or_above_income": 0.3775353595536019,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.2207298766183563,
+    "upper_monotone_120m": 0.26487585194202756,
+    "payers_upper_monotone_m": 2.343409111809071
+   },
+   "COL": {
+    "users_m": 9.1372309,
+    "share_of_users_at_or_above_income": 0.47086027332776365,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.17698102399759127,
+    "upper_monotone_120m": 0.21237722879710957,
+    "payers_upper_monotone_m": 2.5768659296812455
+   },
+   "PER": {
+    "users_m": 3.7947118679999994,
+    "share_of_users_at_or_above_income": 0.45784549049279366,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.18201191245465587,
+    "upper_monotone_120m": 0.21841429494558706,
+    "payers_upper_monotone_m": 1.1005990627604587
+   },
+   "TUR": {
+    "users_m": 10.221842105999999,
+    "share_of_users_at_or_above_income": 0.36325155827870653,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.2294094311066807,
+    "upper_monotone_120m": 0.27529131732801687,
+    "payers_upper_monotone_m": 3.7367234400246283
+   },
+   "NGA": {
+    "users_m": 13.53310918,
+    "share_of_users_at_or_above_income": 0.9589868993970502,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.08689725937416665,
+    "upper_monotone_120m": 0.104276711249,
+    "payers_upper_monotone_m": 1.8739335439739853
+   },
+   "ZAF": {
+    "users_m": 10.079510364,
+    "share_of_users_at_or_above_income": 0.4996009275416105,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.1667997970768233,
+    "upper_monotone_120m": 0.20015975649218798,
+    "payers_upper_monotone_m": 2.679078714178292
+   },
+   "EGY": {
+    "users_m": 11.066671732000001,
+    "share_of_users_at_or_above_income": 0.6372224981178833,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.13077588060601877,
+    "upper_monotone_120m": 0.15693105672722255,
+    "payers_upper_monotone_m": 2.306190618000617
+   },
+   "MAR": {
+    "users_m": 2.983371417,
+    "share_of_users_at_or_above_income": 0.5899956270546824,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.14124398472127958,
+    "upper_monotone_120m": 0.1694927816655355,
+    "payers_upper_monotone_m": 0.6714718428100735
+   },
+   "SAU": {
+    "users_m": 7.970281494,
+    "share_of_users_at_or_above_income": 0.32036464236542855,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.26012025771020625,
+    "upper_monotone_120m": 0.3121443092522475,
+    "payers_upper_monotone_m": 3.303682902873757
+   },
+   "KEN": {
+    "users_m": 3.039297324,
+    "share_of_users_at_or_above_income": 0.896196430797097,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.09298556708066201,
+    "upper_monotone_120m": 0.11158268049679441,
+    "payers_upper_monotone_m": 0.45033868135835164
+   },
+   "MDG": {
+    "users_m": 2.055213857,
+    "share_of_users_at_or_above_income": 0.997269670584493,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.083561483710311,
+    "upper_monotone_120m": 0.10027378045237322,
+    "payers_upper_monotone_m": 0.27366148685986347
+   },
+   "NPL": {
+    "users_m": 2.747372264,
+    "share_of_users_at_or_above_income": 0.9343071742667366,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.08919265058489467,
+    "upper_monotone_120m": 0.10703118070187362,
+    "payers_upper_monotone_m": 0.39047847626356896
+   },
+   "ETH": {
+    "users_m": 5.963838864,
+    "share_of_users_at_or_above_income": 0.9789385264808155,
+    "upper_no_assumption": 1,
+    "upper_monotone": 0.08512621689628275,
+    "upper_monotone_120m": 0.10215146027553931,
+    "payers_upper_monotone_m": 0.8089836683632465
+   }
+  }
+ },
+ "reuters": {
+  "USA": {
+   "paid_pct_adults": 13.0,
+   "plus_pct_monthly_gdp_pc": 0.2665881229911245
+  },
+  "GBR": {
+   "paid_pct_adults": 5.0,
+   "plus_pct_monthly_gdp_pc": 0.5318630723644869
+  },
+  "ARG": {
+   "paid_pct_adults": 10.0,
+   "plus_pct_monthly_gdp_pc": 1.605986635515445
+  },
+  "NOR": {
+   "paid_pct_adults": 14.0,
+   "plus_pct_monthly_gdp_pc": 0.31750949901493475
+  },
+  "JPN": {
+   "paid_pct_adults": 14.0,
+   "plus_pct_monthly_gdp_pc": 0.6183731581470943
+  },
+  "AUS": {
+   "paid_pct_adults": 12.0,
+   "plus_pct_monthly_gdp_pc": 0.35890314953197455
+  },
+  "DNK": {
+   "paid_pct_adults": 11.0,
+   "plus_pct_monthly_gdp_pc": 0.3920778075130671
+  },
+  "FRA": {
+   "paid_pct_adults": 7.0,
+   "plus_pct_monthly_gdp_pc": 0.6030763927240324
+  },
+  "FIN": {
+   "paid_pct_adults": 6.0,
+   "plus_pct_monthly_gdp_pc": 0.5236833683572084
+  }
+ },
+ "reuters_rho_income": {
+  "n": 9,
+  "rho": 0.35983578576496095,
+  "p": 0.3415091184940342
+ },
+ "cannibalisation": {
+  "USA": {
+   "go_net": 8.0,
+   "plus_net": 20.0,
+   "revenue_per_100_go_buyers": 704.8,
+   "lost_from_downgrades": 142.79999999999998,
+   "breakeven_downgrade_share": 0.4,
+   "max_serving_cost_usd": 6.379114642451759,
+   "mtok_uncached_sonnet": 3.1895573212258794,
+   "mtok_uncached_astra": 0.7973893303064699,
+   "mtok_uncached_luna": 63.791146424517585
+  },
+  "GBR": {
+   "go_net": 7.456320872329893,
+   "plus_net": 21.303773920942547,
+   "revenue_per_100_go_buyers": 656.9018688522635,
+   "lost_from_downgrades": 164.78469127849056,
+   "breakeven_downgrade_share": 0.35000000000000003,
+   "max_serving_cost_usd": 5.585893048510476,
+   "mtok_uncached_sonnet": 2.792946524255238,
+   "mtok_uncached_astra": 0.6982366310638095,
+   "mtok_uncached_luna": 55.85893048510476
+  },
+  "IND": {
+   "go_net": 3.637638788801958,
+   "plus_net": 18.224661500789757,
+   "revenue_per_100_go_buyers": 320.47597729345244,
+   "lost_from_downgrades": 173.5855702726548,
+   "breakeven_downgrade_share": 0.19959979989995,
+   "max_serving_cost_usd": 1.667314495128237,
+   "mtok_uncached_sonnet": 0.8336572475641185,
+   "mtok_uncached_astra": 0.20841431189102963,
+   "mtok_uncached_luna": 16.67314495128237
+  },
+  "BRA": {
+   "go_net": 7.079782008572574,
+   "plus_net": 17.686177110687673,
+   "revenue_per_100_go_buyers": 623.7287949552436,
+   "lost_from_downgrades": 126.21610171516967,
+   "breakeven_downgrade_share": 0.40030030030030034,
+   "max_serving_cost_usd": 5.647136132123428,
+   "mtok_uncached_sonnet": 2.823568066061714,
+   "mtok_uncached_astra": 0.7058920165154285,
+   "mtok_uncached_luna": 56.47136132123428
+  },
+  "NGA": {
+   "go_net": 4.643877546818633,
+   "plus_net": 20.89744896068385,
+   "revenue_per_100_go_buyers": 409.1256118747215,
+   "lost_from_downgrades": 193.41749982499604,
+   "breakeven_downgrade_share": 0.2222222222222222,
+   "max_serving_cost_usd": 2.448446220768734,
+   "mtok_uncached_sonnet": 1.224223110384367,
+   "mtok_uncached_astra": 0.30605577759609176,
+   "mtok_uncached_luna": 24.48446220768734
+  }
+ },
+ "scale": {
+  "plus_subscription_years_from_3bn_m": 12.5,
+  "india_gpu_hour_usd": 0.6992654012559151,
+  "india_gpu_hours_per_plus_month": 30.753846153846155,
+  "brazil_pbia_usd_bn": 4.077203792383755,
+  "india_mission_usd_bn": 1.1080667127593733,
+  "nigeria_sub_per_year_usd": 270.83093853046273
+ },
+ "api_prices": {
+  "gpt-6.3-astra (standard, short context)": [
+   8.0,
+   40.0,
+   0.4
+  ],
+  "gpt-6.2-sol (standard, short context)": [
+   2.0,
+   10.0,
+   0.1
+  ],
+  "gpt-6.1-terra (standard, short context)": [
+   1.0,
+   5.0,
+   0.05
+  ],
+  "gpt-6-luna (standard, short context)": [
+   0.1,
+   0.5,
+   0.01
+  ],
+  "Claude Fable 5.2": [
+   8.0,
+   40.0,
+   0.2
+  ],
+  "Claude Opus 5.6": [
+   4.0,
+   20.0,
+   0.2
+  ],
+  "Claude Sonnet 5.6": [
+   2.0,
+   10.0,
+   0.1
+  ],
+  "Claude Haiku 5.5 (prompts <=100k)": [
+   0.1,
+   0.5,
+   0.01
+  ],
+  "Claude Haiku 5.5 (prompts >100k)": [
+   0.5,
+   2.5,
+   0.05
+  ],
+  "DeepSeek-V4.1-Flash (off-peak)": [
+   0.15,
+   0.6,
+   0.003
+  ],
+  "DeepSeek-V4.1-Flash (peak)": [
+   0.3,
+   1.2,
+   0.006
+  ],
+  "DeepSeek-V4-Pro (off-peak)": [
+   0.66,
+   1.98,
+   0.022
+  ],
+  "DeepSeek-V4-Pro (peak)": [
+   1.32,
+   3.96,
+   0.044
+  ],
+  "qwen4-max (International, <=1M)": [
+   1.5,
+   4.5,
+   null
+  ],
+  "qwen3.8-max (International, <=1M)": [
+   2.0,
+   6.0,
+   null
+  ],
+  "qwen3.8-flash (International, <=1M)": [
+   0.15,
+   0.47,
+   null
+  ]
+ },
+ "agentic_task": {
+  "Claude Opus 5.6": {
+   "usd_all_cached": 0.4,
+   "usd_all_uncached_input": 8.0,
+   "hours": {
+    "USA": [
+     0.005546666666666667,
+     0.11093333333333334
+    ],
+    "BRA": [
+     0.02974296643191649,
+     0.5948593286383298
+    ],
+    "IND": [
+     0.04473599311753953,
+     0.8947198623507905
+    ],
+    "NGA": [
+     0.21998942358540458,
+     4.399788471708091
+    ]
+   }
+  },
+  "Claude Sonnet 5.6": {
+   "usd_all_cached": 0.2,
+   "usd_all_uncached_input": 4.0,
+   "hours": {
+    "USA": [
+     0.0027733333333333334,
+     0.05546666666666667
+    ],
+    "BRA": [
+     0.014871483215958246,
+     0.2974296643191649
+    ],
+    "IND": [
+     0.022367996558769764,
+     0.44735993117539524
+    ],
+    "NGA": [
+     0.10999471179270229,
+     2.1998942358540456
+    ]
+   }
+  },
+  "gpt-6.2-sol (standard, short context)": {
+   "usd_all_cached": 0.2,
+   "usd_all_uncached_input": 4.0,
+   "hours": {
+    "USA": [
+     0.0027733333333333334,
+     0.05546666666666667
+    ],
+    "BRA": [
+     0.014871483215958246,
+     0.2974296643191649
+    ],
+    "IND": [
+     0.022367996558769764,
+     0.44735993117539524
+    ],
+    "NGA": [
+     0.10999471179270229,
+     2.1998942358540456
+    ]
+   }
+  },
+  "DeepSeek-V4.1-Flash (off-peak)": {
+   "usd_all_cached": 0.006,
+   "usd_all_uncached_input": 0.3,
+   "hours": {
+    "USA": [
+     8.32e-05,
+     0.00416
+    ],
+    "BRA": [
+     0.00044614449647874737,
+     0.022307224823937367
+    ],
+    "IND": [
+     0.0006710398967630929,
+     0.033551994838154645
+    ],
+    "NGA": [
+     0.003299841353781068,
+     0.16499206768905342
+    ]
+   }
+  }
+ },
+ "coding_vs_desktop": {
+  "n": 22,
+  "rho": -0.34058177014718605
+ },
+ "pwr_vs_desktop": {
+  "n": 23,
+  "rho": 0.024703557312252968
+ },
+ "builders_by_country": {
+  "USA": {
+   "n_builders": 11539,
+   "n_others": 20464,
+   "builders_pct": 7.106335037698241,
+   "others_pct": 4.559225957779515
+  },
+  "GBR": {
+   "n_builders": 1897,
+   "n_others": 3090,
+   "builders_pct": 8.276225619399051,
+   "others_pct": 5.307443365695793
+  },
+  "DEU": {
+   "n_builders": 4042,
+   "n_others": 4906,
+   "builders_pct": 9.648688767936665,
+   "others_pct": 6.237260497350183
+  },
+  "SGP": {
+   "n_builders": 408,
+   "n_others": 590,
+   "builders_pct": 9.558823529411764,
+   "others_pct": 8.64406779661017
+  },
+  "IND": {
+   "n_builders": 4333,
+   "n_others": 7659,
+   "builders_pct": 16.732056312024003,
+   "others_pct": 13.513513513513514
+  },
+  "BRA": {
+   "n_builders": 4144,
+   "n_others": 8267,
+   "builders_pct": 16.65057915057915,
+   "others_pct": 11.842264424821579
+  },
+  "MEX": {
+   "n_builders": 1606,
+   "n_others": 3984,
+   "builders_pct": 12.70236612702366,
+   "others_pct": 9.11144578313253
+  },
+  "IDN": {
+   "n_builders": 987,
+   "n_others": 1794,
+   "builders_pct": 19.351570415400204,
+   "others_pct": 11.649944258639911
+  },
+  "VNM": {
+   "n_builders": 697,
+   "n_others": 714,
+   "builders_pct": 19.08177905308465,
+   "others_pct": 13.445378151260504
+  },
+  "PAK": {
+   "n_builders": 733,
+   "n_others": 1351,
+   "builders_pct": 21.282401091405184,
+   "others_pct": 15.618060695780903
+  },
+  "ARG": {
+   "n_builders": 1360,
+   "n_others": 2911,
+   "builders_pct": 10.367647058823529,
+   "others_pct": 8.725523874957059
+  },
+  "COL": {
+   "n_builders": 1162,
+   "n_others": 2610,
+   "builders_pct": 13.941480206540447,
+   "others_pct": 9.731800766283525
+  },
+  "PER": {
+   "n_builders": 455,
+   "n_others": 1187,
+   "builders_pct": 16.703296703296704,
+   "others_pct": 13.226621735467566
+  },
+  "TUR": {
+   "n_builders": 944,
+   "n_others": 869,
+   "builders_pct": 15.360169491525424,
+   "others_pct": 12.658227848101266
+  },
+  "NGA": {
+   "n_builders": 825,
+   "n_others": 2557,
+   "builders_pct": 22.90909090909091,
+   "others_pct": 18.068048494329293
+  },
+  "ZAF": {
+   "n_builders": 463,
+   "n_others": 820,
+   "builders_pct": 12.526997840172786,
+   "others_pct": 11.21951219512195
+  },
+  "EGY": {
+   "n_builders": 388,
+   "n_others": 650,
+   "builders_pct": 25.77319587628866,
+   "others_pct": 16.76923076923077
+  },
+  "MAR": {
+   "n_builders": 167,
+   "n_others": 299,
+   "builders_pct": 19.161676646706585,
+   "others_pct": 20.401337792642142
+  },
+  "SAU": {
+   "n_builders": 257,
+   "n_others": 472,
+   "builders_pct": 20.233463035019454,
+   "others_pct": 11.016949152542374
+  },
+  "KEN": {
+   "n_builders": 243,
+   "n_others": 444,
+   "builders_pct": 21.810699588477366,
+   "others_pct": 16.44144144144144
+  },
+  "MDG": {
+   "n_builders": 23,
+   "n_others": 68,
+   "builders_pct": 39.130434782608695,
+   "others_pct": 26.470588235294116
+  },
+  "NPL": {
+   "n_builders": 92,
+   "n_others": 180,
+   "builders_pct": 22.82608695652174,
+   "others_pct": 14.444444444444445
+  },
+  "ETH": {
+   "n_builders": 58,
+   "n_others": 117,
+   "builders_pct": 25.862068965517242,
+   "others_pct": 16.23931623931624
+  }
+ },
+ "E6_robust": {
+  "15": {
+   "n": 57,
+   "rho": 0.6709935664582128,
+   "partial": 0.36784400813069884,
+   "p_partial": 0.0052850409483531985
+  },
+  "25": {
+   "n": 53,
+   "rho": 0.6673991493806303,
+   "partial": 0.350592521551699,
+   "p_partial": 0.010829720974332756
+  },
+  "40": {
+   "n": 39,
+   "rho": 0.6927125506072875,
+   "partial": 0.3522597808365461,
+   "p_partial": 0.03008309862908118
+  }
+ },
+ "dearest_plus_list_usd": [
+  [
+   "COL",
+   29.179590583115676
+  ],
+  [
+   "HUN",
+   26.294131412809975
+  ],
+  [
+   "DNK",
+   25.606480184732874
+  ],
+  [
+   "GBR",
+   25.564528705131057
+  ]
+ ],
+ "cheapest_plus_list_usd": [
+  [
+   "BRA",
+   17.686177110687673
+  ],
+  [
+   "CAN",
+   17.42166349011669
+  ],
+  [
+   "PHL",
+   17.157109397660054
+  ]
+ ],
+ "E7_governance_keywords": {
+  "regional_pricing_strict": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 223,
+    "pct": 4.81433506044905
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 42,
+    "pct": 1.0365251727541955
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 266,
+    "pct": 3.02754381971318
+   },
+   "others": {
+    "n": 84586,
+    "hits": 134,
+    "pct": 0.15841865084056464
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 301,
+    "pct": 1.0159651669085632
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 96,
+    "pct": 0.1527543519078382
+   },
+   "mh_rd_pp": 2.676238866792364,
+   "mh_se_pp": 0.17451057177379564
+  },
+  "regional_pricing": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 343,
+    "pct": 7.405008635578584
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 80,
+    "pct": 1.9743336623889438
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 430,
+    "pct": 4.89414978374687
+   },
+   "others": {
+    "n": 84586,
+    "hits": 731,
+    "pct": 0.8642092071974086
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 747,
+    "pct": 2.521348769703311
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 396,
+    "pct": 0.6301117016198327
+   },
+   "mh_rd_pp": 3.531297163069737,
+   "mh_se_pp": 0.2220553991352171
+  },
+  "public_provision_strict": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 49,
+    "pct": 1.0578583765112262
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 61,
+    "pct": 1.5054294175715697
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 110,
+    "pct": 1.2519918051445482
+   },
+   "others": {
+    "n": 84586,
+    "hits": 379,
+    "pct": 0.44806469155652234
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 144,
+    "pct": 0.48604313632834917
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 343,
+    "pct": 0.5457785698373803
+   },
+   "mh_rd_pp": 0.8512868387863661,
+   "mh_se_pp": 0.12174608656739945
+  },
+  "public_provision": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 114,
+    "pct": 2.461139896373057
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 138,
+    "pct": 3.405725567620928
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 256,
+    "pct": 2.9137263828818574
+   },
+   "others": {
+    "n": 84586,
+    "hits": 1654,
+    "pct": 1.9554063320171187
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 501,
+    "pct": 1.6910250784757148
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 1388,
+    "pct": 2.2085733380008272
+   },
+   "mh_rd_pp": 1.1143577129786748,
+   "mh_se_pp": 0.1868249381159366
+  },
+  "ubi": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 7,
+    "pct": 0.15112262521588946
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 37,
+    "pct": 0.9131293188548865
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 46,
+    "pct": 0.5235602094240838
+   },
+   "others": {
+    "n": 84586,
+    "hits": 776,
+    "pct": 0.9174095003901355
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 88,
+    "pct": 0.2970263610895467
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 731,
+    "pct": 1.1631607421315597
+   },
+   "mh_rd_pp": -0.14494199795535748,
+   "mh_se_pp": 0.08451953725182834
+  },
+  "tax_ai": {
+   "poor_price_complainers": {
+    "n": 4632,
+    "hits": 0,
+    "pct": 0.0
+   },
+   "rich_price_complainers": {
+    "n": 4052,
+    "hits": 1,
+    "pct": 0.024679170779861797
+   },
+   "price_complainers": {
+    "n": 8786,
+    "hits": 1,
+    "pct": 0.011381743683132255
+   },
+   "others": {
+    "n": 84586,
+    "hits": 52,
+    "pct": 0.061475894356040006
+   },
+   "gdp_below_13k": {
+    "n": 29627,
+    "hits": 6,
+    "pct": 0.020251797347014548
+   },
+   "gdp_13k_plus": {
+    "n": 62846,
+    "hits": 47,
+    "pct": 0.07478598478821245
+   },
+   "mh_rd_pp": -0.036172776816008154,
+   "mh_se_pp": 0.014285493031477496
+  }
+ },
+ "thin_pay": {
+  "countries": {
+   "SAU": 29,
+   "MDG": 10,
+   "ETH": 17
+  },
+  "builders_all": {
+   "n": 186279,
+   "raw_exposed_pct": 12.108975006129484,
+   "raw_unexposed_pct": 8.851396418737494,
+   "mh_rd_pp": 3.609995118702018,
+   "rd_se_pp": 0.14866722607889787,
+   "mh_or": 1.4881228924000918,
+   "or_lo": 1.442542924131717,
+   "or_hi": 1.5351430490140554,
+   "countries_30plus": 107,
+   "countries_positive": 88
+  },
+  "builders_drop3": {
+   "n": 185284,
+   "raw_exposed_pct": 12.058145770228554,
+   "raw_unexposed_pct": 8.824869931633486,
+   "mh_rd_pp": 3.57897405688626,
+   "rd_se_pp": 0.14881951863009762,
+   "mh_or": 1.484792405726757,
+   "or_lo": 1.4391292590496632,
+   "or_hi": 1.5319044305719112,
+   "countries_30plus": 105,
+   "countries_positive": 86
+  },
+  "builders_pay30": {
+   "n": 176295,
+   "raw_exposed_pct": 11.755367402479589,
+   "raw_unexposed_pct": 8.44446461803822,
+   "mh_rd_pp": 3.5512875984642847,
+   "rd_se_pp": 0.15034109047277652,
+   "mh_or": 1.4958205299572458,
+   "or_lo": 1.4481658164106184,
+   "or_hi": 1.545043414563759,
+   "countries_30plus": 73,
+   "countries_positive": 65
+  },
+  "builders_thin3_only": {
+   "n": 995,
+   "raw_exposed_pct": 22.485207100591715,
+   "raw_unexposed_pct": 13.54642313546423,
+   "mh_rd_pp": 9.553499416790036,
+   "rd_se_pp": 2.6130979624342445,
+   "mh_or": 1.9629545638851318,
+   "or_lo": 1.3905577826586009,
+   "or_hi": 2.7709676418556093,
+   "countries_30plus": 2,
+   "countries_positive": 2
+  },
+  "chinese_all": {
+   "n": 53,
+   "rho": 0.6673991493806303,
+   "partial": 0.350592521551699,
+   "p_partial": 0.010829720974332756,
+   "partial_gdp_given_pwr": 0.0306422355013939,
+   "min_pay_n": 67
+  },
+  "chinese_drop3": {
+   "n": 53,
+   "rho": 0.6673991493806303,
+   "partial": 0.350592521551699,
+   "p_partial": 0.010829720974332756,
+   "partial_gdp_given_pwr": 0.0306422355013939,
+   "min_pay_n": 67
+  },
+  "chinese_pay30": {
+   "n": 53,
+   "rho": 0.6673991493806303,
+   "partial": 0.350592521551699,
+   "p_partial": 0.010829720974332756,
+   "partial_gdp_given_pwr": 0.0306422355013939,
+   "min_pay_n": 67
+  },
+  "chinese_pay30_by_threshold": {
+   "15": {
+    "n": 57,
+    "rho": 0.6709935664582128,
+    "partial": 0.36784400813069884,
+    "p_partial": 0.0052850409483531985,
+    "partial_gdp_given_pwr": 0.03806961268366899,
+    "min_pay_n": 58
+   },
+   "25": {
+    "n": 53,
+    "rho": 0.6673991493806303,
+    "partial": 0.350592521551699,
+    "p_partial": 0.010829720974332756,
+    "partial_gdp_given_pwr": 0.0306422355013939,
+    "min_pay_n": 67
+   },
+   "40": {
+    "n": 39,
+    "rho": 0.6927125506072875,
+    "partial": 0.3522597808365461,
+    "p_partial": 0.03008309862908118,
+    "partial_gdp_given_pwr": -0.053949238701217275,
+    "min_pay_n": 110
+   }
+  },
+  "thin3_in_chinese_sample": [],
+  "chinese_sample_pay_under_30": [],
+  "prespecified_rho": {
+   "H1": {
+    "n": 20,
+    "rho": -0.8118888679090176
+   },
+   "H2": {
+    "n": 20,
+    "rho": 0.837593984962406
+   },
+   "H3": {
+    "n": 20,
+    "rho": -0.7609022556390977
+   },
+   "H4": {
+    "n": 20,
+    "rho": 0.16547575446264157
+   }
+  }
+ },
+ "anthropic_9m_2026": {
+  "usd_m": {
+   "revenue": 33242,
+   "cost_of_revenue": 4812,
+   "rnd": 19240,
+   "sales_marketing": 6619,
+   "compute": 18808,
+   "personnel": 4863,
+   "partners": 5529,
+   "other": 5302,
+   "opex": 34502,
+   "operating_loss": 1260,
+   "subscription": 6936,
+   "consumption": 26306
+  },
+  "usd_bn": {
+   "revenue": 33.242,
+   "cost_of_revenue": 4.812,
+   "rnd": 19.24,
+   "sales_marketing": 6.619,
+   "compute": 18.808,
+   "personnel": 4.863,
+   "partners": 5.529,
+   "other": 5.302,
+   "opex": 34.502,
+   "operating_loss": 1.26,
+   "subscription": 6.936,
+   "consumption": 26.306
+  },
+  "gross_margin": 0.8552433668251007,
+  "gross_margin_9m_2025": 0.29430255402750494,
+  "margin_after_all_compute": 0.43420973467300406,
+  "operating_margin": -0.03790385656699356,
+  "subscription_share": 0.20865170567354552,
+  "note": "Gross margin is our arithmetic from the functional-expense note; the company reports no gross-margin line."
+ }
+}

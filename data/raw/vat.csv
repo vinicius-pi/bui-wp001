@@ -1,0 +1,41 @@
+iso3,tax_name,standard_vat_gst_rate_pct,applies_to_foreign_b2c_digital_services,effective_date,note,source_id
+USA,sales tax (state/local),NA,unknown,NA,No federal VAT/GST; state rates 2.9-7.25% plus local; taxability of SaaS/digital varies by state,price_pwc_USA
+GBR,VAT,20,yes,NA,Non-resident B2C e-service providers must register (EY guide),price_pwc_GBR
+DEU,VAT,19,yes,NA,Electronic services taxed in customer country (price_eu_vat),price_pwc_DEU
+DEU,VAT (B2C place of supply),19,yes,2021-07-01,EU rule,price_eu_vat
+SGP,GST,9,yes,NA,Overseas Vendor Registration regime,price_pwc_SGP
+IND,GST,18,yes,NA,OIDAR: non-resident must register and pay for B2C regardless of turnover (EY guide),price_pwc_IND
+IND,GST (OIDAR rule),18,yes,NA,rule source; rate from PwC general rate,price_ey_guide
+BRA,ISS (municipal service tax),2-5,no,NA,"No single VAT. Imported services: ISS due by the Brazilian contracting entity; foreign providers of e-services need not register (EY guide). In practice not collected on individual subscriptions: inference, unverified",price_pwc_BRA
+BRA,IOF-cambio (international card purchase),3.5,yes,2025-07-17,Applies to card purchases of goods/services abroad billed in foreign currency; NOT a VAT; a BRL-billed local charge would not be an FX card operation (inference),price_iof_decreto
+BRA,IOF-cambio (2026 confirmation),3.5,yes,NA,Receita note July 2026 still refers to 3.5% card rate,price_cetad099
+BRA,CIDE,10,no,NA,Payable by corporate remitters of royalties/technical services; not individuals,price_pwc_BRA
+BRA,PIS-Import,1.65,unknown,NA,Legally on importer of services incl. individuals; collection on consumer SaaS unverified,price_pwc_BRA
+BRA,COFINS-Import,7.6,unknown,NA,same as PIS-Import,price_pwc_BRA
+BRA,CBS (2026 test rate),0.9,unknown,2026-01-01,Consumption tax reform test year; offsets PIS/COFINS. CBS replaces PIS/COFINS from 2027 (reference rate ~10.4% per search snippet; not verified here),price_br_cbs_test
+BRA,IBS (2026 test rate),0.1,unknown,2026-01-01,test year,price_br_cbs_test
+BRA,VAT-style foreign registration,NA,no,NA,"Nonresidents providing electronically supplied services are not required to register for VAT (EY guide, March 2026)",price_ey_guide
+MEX,IVA,16,yes,NA,Foreign digital service providers register and collect,price_pwc_MEX
+IDN,PPN (effective),11,yes,2025-01-01,Statutory 12% on 11/12 base; PMSE VAT collectors include overseas digital sellers (EY guide),price_pwc_IDN
+IDN,PPN PMSE rule,NA,yes,NA,appointed foreign collectors,price_ey_guide
+VNM,VAT (foreign digital suppliers),10,yes,2025-07-01,Temporary 2% reduction for certain goods/services to 2026-12-31 exists; applicability to digital not checked,price_pwc_VNM
+PAK,sales tax on goods,18,unknown,NA,Services taxed provincially,price_pwc_PAK
+PAK,provincial sales tax on services,15-16,unknown,NA,EY guide: reverse charge on resident recipient of non-resident services; consumer collection unclear,price_pwc_PAK
+PAK,advance income tax on card remittance,0.5,yes,NA,"Finance Act 2026, cut from 5%",price_kpmg_pk
+PAK,Digital Presence Proceeds Tax,5,no,2025-07-30,Rendered inapplicable to foreign digital supplies by SRO 1366(I)/2025,price_pwc_PAK
+ARG,IVA,21,yes,NA,Card issuer collects as perception on foreign digital services (RG 4240/18),price_pwc_ARG
+ARG,Ganancias/Bienes Personales perception (RG 5617),30,yes,NA,"On card payments to non-residents (applies when paid in pesos, per ARCA FAQ snippet); creditable against annual tax; provincial IIBB not checked",price_afip_perc
+COL,IVA,19,yes,NA,Foreign digital providers register for VAT,price_pwc_COL
+PER,IGV,18,yes,2024-12,Digital services by non-domiciled firms to final consumers,price_pwc_PER
+TUR,KDV,20,yes,NA,Special VAT registration for electronic service providers (EY guide),price_pwc_TUR
+NGA,VAT,7.5,yes,2020-02-01,Effective date is of the 7.5% rate,price_pwc_NGA
+ZAF,VAT,15,yes,NA,Electronic services rules,price_pwc_ZAF
+EGY,VAT,14,yes,NA,Ministerial Decree 160/2023 guidance for non-residents,price_pwc_EGY
+MAR,TVA,20,yes,NA,Non-resident must appoint representative (EY guide),price_pwc_MAR
+SAU,VAT,15,yes,2020-07-01,Non-resident B2C must register,price_pwc_SAU
+SAU,VAT (non-resident rule),15,yes,NA,ZATCA guideline,price_zatca
+KEN,VAT,16,yes,NA,No threshold for non-residents,price_pwc_KEN
+MDG,TVA,20,yes,NA,Foreign supplier to appoint representative; collection from consumers not verified,price_pwc_MDG
+NPL,VAT,13,yes,2022-05-29,Threshold NPR 2m at 2023; later reportedly 3m,price_ey_nepal
+NPL,Digital Service Tax,2,yes,2022-07-17,"On provider revenue, not a consumer VAT",price_ey_nepal
+ETH,VAT,15,yes,NA,Digital services incl. non-resident,price_pwc_ETH

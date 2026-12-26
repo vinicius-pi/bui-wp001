@@ -1,0 +1,128 @@
+{
+ "sources": [
+  {
+   "id": "survey_report2026",
+   "title": "What half a million people want from AI (report PDF)",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2026-12-10",
+   "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "methodology, definitions, limitations, quotes",
+   "key_quote": "Our analysis draws on all 490,074 interviews."
+  },
+  {
+   "id": "survey_rep2026data",
+   "title": "Embedded chart data of the analysis page (story-data.js)",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2026-12-10",
+   "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/v/a722f4182e7e/analysis/story-data.js",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "country and region rows, all 490,074 interviews",
+   "key_quote": "DATA.bubbles[*].people/n; DATA.expensive.points; DATA.top.mobility.shade.bubbles; DATA.panels[*].rows[*].counts"
+  },
+  {
+   "id": "survey_pub2026",
+   "title": "Your thoughts on AI public transcripts v1 (transcripts.jsonl.zip, CC BY 4.0); shares computed by the collector from tags",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2026-12-10",
+   "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/download/transcripts.jsonl.zip",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "pub_ metrics (187,098 public interviews)",
+   "key_quote": "The 187,098 people here agreed to make their interviews public"
+  },
+  {
+   "id": "survey_81kpage",
+   "title": "What 81,000 people want from AI",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2026-03-18",
+   "url": "https://www.anthropic.com/features/81k-interviews",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "predecessor regional/global values, quotes",
+   "key_quote": "80,508 people, across 159 countries and 70 languages"
+  },
+  {
+   "id": "survey_81kappx",
+   "title": "Appendix to \"What 81,000 people want from AI\"",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2026-03",
+   "url": "https://assets.claude.com/99156863ed4a812569fe00a2adfb1c93f7e5a911.pdf",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "predecessor methods, regional N, limitations",
+   "key_quote": "All respondents were existing Claude.ai users who opted in to the interview."
+  },
+  {
+   "id": "survey_int1250",
+   "title": "Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "2025-12-04",
+   "url": "https://www.anthropic.com/research/anthropic-interviewer",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "earlier pilot study",
+   "key_quote": "engaged them through crowdworker platforms"
+  },
+  {
+   "id": "survey_hf1250",
+   "title": "Anthropic/AnthropicInterviewer dataset card",
+   "author_org": "Anthropic (The Anthropic Institute)",
+   "date_published": "NA",
+   "url": "https://huggingface.co/datasets/Anthropic/AnthropicInterviewer",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "pilot dataset (not the 2026 study)",
+   "key_quote": "interview transcripts from 1,250 professionals"
+  }
+ ],
+ "gaps": [
+  {
+   "item": "Paid vs free (plan tier) split of any priority metric",
+   "reason": "Not in the 2026 report, its chart data or public dataset fields; 81k appendix only says tier mix matched weekly active users",
+   "tries": [
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/download/",
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf",
+    "https://assets.claude.com/99156863ed4a812569fe00a2adfb1c93f7e5a911.pdf"
+   ]
+  },
+  {
+   "item": "Sentiment by country",
+   "reason": "2026 publishes no overall sentiment by country; 81k page has a country sentiment map but values were not found in page text (regional only extracted)",
+   "tries": [
+    "https://www.anthropic.com/features/81k-interviews",
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/"
+   ]
+  },
+  {
+   "item": "Country-level job/economic concern and regulation from all 490k",
+   "reason": "Published only globally; country values computed from public subset instead",
+   "tries": [
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/v/a722f4182e7e/analysis/story-data.js"
+   ]
+  },
+  {
+   "item": "Filtered country queries on page API",
+   "reason": "POST /api/interviews/people returned 403; not circumvented, used official download",
+   "tries": [
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/api/interviews/people"
+   ]
+  },
+  {
+   "item": "Suppressed small cells (value NA)",
+   "reason": "Publisher suppresses small counts (MDG, NPL, ETH, MAR, PER, SAU)",
+   "tries": [
+    "https://www.anthropic.com/institute/your-thoughts-on-ai/v/a722f4182e7e/analysis/story-data.js"
+   ]
+  }
+ ]
+}

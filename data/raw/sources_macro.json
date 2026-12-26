@@ -1,0 +1,245 @@
+{
+ "sources": [
+  {
+   "id": "macro_wb_ny_gdp_pcap_cd",
+   "title": "GDP per capita (current US$)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/NY.GDP.PCAP.CD?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv NY.GDP.PCAP.CD",
+   "key_quote": "indicator NY.GDP.PCAP.CD: GDP per capita (current US$); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_ny_gdp_pcap_pp_cd",
+   "title": "GDP per capita, PPP (current international $)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/NY.GDP.PCAP.PP.CD?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv NY.GDP.PCAP.PP.CD",
+   "key_quote": "indicator NY.GDP.PCAP.PP.CD: GDP per capita, PPP (current international $); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_pa_nus_ppp",
+   "title": "PPP conversion factor, GDP (LCU per international $)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/PA.NUS.PPP?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv PA.NUS.PPP",
+   "key_quote": "indicator PA.NUS.PPP: PPP conversion factor, GDP (LCU per international $); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_pa_nus_fcrf",
+   "title": "Official exchange rate (LCU per US$, period average)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/PA.NUS.FCRF?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv PA.NUS.FCRF",
+   "key_quote": "indicator PA.NUS.FCRF: Official exchange rate (LCU per US$, period average); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_pa_nus_gdp_pli",
+   "title": "Price level index (GDP)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/PA.NUS.GDP.PLI?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv PA.NUS.GDP.PLI",
+   "key_quote": "indicator PA.NUS.GDP.PLI: Price level index (GDP); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_sp_pop_totl",
+   "title": "Population, total",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv SP.POP.TOTL",
+   "key_quote": "indicator SP.POP.TOTL: Population, total; lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_sp_pop_1564_to",
+   "title": "Population ages 15-64, total",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/SP.POP.1564.TO?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv SP.POP.1564.TO",
+   "key_quote": "indicator SP.POP.1564.TO: Population ages 15-64, total; lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_wb_it_net_user_zs",
+   "title": "Individuals using the Internet (% of population)",
+   "author_org": "World Bank",
+   "date_published": "2026-12-16",
+   "url": "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/IT.NET.USER.ZS?format=json&mrnev=1&per_page=100",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv IT.NET.USER.ZS",
+   "key_quote": "indicator IT.NET.USER.ZS: Individuals using the Internet (% of population); lastupdated 2026-12-16"
+  },
+  {
+   "id": "macro_imf_weo",
+   "title": "World Economic Outlook (SDMX dataflow IMF.RES:WEO 9.0.0)",
+   "author_org": "IMF",
+   "date_published": "2026-10-13",
+   "url": "https://api.imf.org/external/sdmx/2.1/data/WEO/USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH.NGDPDPC+PPPPC.A?startPeriod=2025&endPeriod=2026",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "macro.csv IMF 2025 estimate / 2026 projection",
+   "key_quote": "PUBLICATION_DATE=\"2026-10-13T02:00:00Z\"; series NGDPDPC, PPPPC"
+  },
+  {
+   "id": "macro_erapi",
+   "title": "Exchange rates, base USD (open access endpoint)",
+   "author_org": "ExchangeRate-API",
+   "date_published": "2026-12-25",
+   "url": "https://open.er-api.com/v6/latest/USD",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "fx.csv",
+   "key_quote": "time_last_update_utc: Fri, 25 Dec 2026 00:02:31 +0000"
+  },
+  {
+   "id": "macro_ilo_tot",
+   "title": "Average monthly earnings of employees by sex and currency",
+   "author_org": "ILO (ILOSTAT)",
+   "date_published": "NA",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv&sex=SEX_T",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "wages_ilo.csv",
+   "key_quote": "gross remuneration in cash and in kind paid to employees"
+  },
+  {
+   "id": "macro_ilo_ocu",
+   "title": "Average monthly earnings of employees by sex, occupation and currency",
+   "author_org": "ILO (ILOSTAT)",
+   "date_published": "NA",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_OCU_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv&sex=SEX_T",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "wages_ilo.csv",
+   "key_quote": "gross remuneration in cash and in kind paid to employees"
+  },
+  {
+   "id": "macro_ilo_min",
+   "title": "Monthly minimum wage by currency",
+   "author_org": "ILO (ILOSTAT)",
+   "date_published": "NA",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_INEE_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "wages_ilo.csv",
+   "key_quote": "minimum monthly earnings of all employees as of December 31st of each year"
+  },
+  {
+   "id": "macro_ilo_toc",
+   "title": "ILOSTAT indicator table of contents (concept definitions)",
+   "author_org": "ILO",
+   "date_published": "NA",
+   "url": "https://rplumber.ilo.org/metadata/toc/indicator/?lang=en&format=.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "gross/nominal concept",
+   "key_quote": "The earnings of employees relate to the gross remuneration in cash and in kind paid to employees ... Earnings exclude employers' contributions"
+  },
+  {
+   "id": "macro_ecb",
+   "title": "Euro foreign exchange reference rates (EXR)",
+   "author_org": "European Central Bank",
+   "date_published": "2026-12-24",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+BRL+INR+TRY+GBP+ZAR.EUR.SP00.A?startPeriod=2026-12-21&format=csvdata",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "FX cross-check (cross rate via EUR/USD)",
+   "key_quote": "2026-12-24: USD 1.0695, BRL 6.0418, INR 99.3505, TRY 55.1905, GBP 0.83718, ZAR 18.9841 per EUR; diffs vs er-api: GBP -0.06%, BRL -0.01%, INR 0.06%, TRY 0.02%, ZAR -0.08%"
+  },
+  {
+   "id": "macro_bcra",
+   "title": "Cotizaciones USD (API estadisticas cambiarias)",
+   "author_org": "Banco Central de la Republica Argentina",
+   "date_published": "2026-12-24",
+   "url": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones/USD?fechadesde=2026-12-18&fechahasta=2026-12-25",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "FX cross-check ARS",
+   "key_quote": "2026-12-24 tipoCotizacion 1630.00; er-api diff -0.0%"
+  }
+ ],
+ "gaps": [
+  {
+   "item": "wage Total MAR",
+   "reason": "No ILOSTAT earnings; HCP page redirect and web search found no monthly earnings by occupation. A search result mentioned an annual per-employee figure from a 2023 HCP employment satellite account (Medias24); page returned 403, snippet only and a different concept, not used.",
+   "tries": [
+    "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv",
+    "https://www.hcp.ma/Enquete-sur-les-salaires_r.html",
+    "https://medias24.com/2023/06/01/hcp-les-menages-sont-les-premiers-employeurs-au-maroc/"
+   ]
+  },
+  {
+   "item": "wage ISCO-08 2 Professionals MAR",
+   "reason": "No ILOSTAT earnings; HCP page redirect and web search found no monthly earnings by occupation. A search result mentioned an annual per-employee figure from a 2023 HCP employment satellite account (Medias24); page returned 403, snippet only and a different concept, not used.",
+   "tries": [
+    "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_OCU_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv",
+    "https://www.hcp.ma/Enquete-sur-les-salaires_r.html",
+    "https://medias24.com/2023/06/01/hcp-les-menages-sont-les-premiers-employeurs-au-maroc/"
+   ]
+  },
+  {
+   "item": "wage Statutory minimum wage SGP",
+   "reason": "no ILOSTAT series",
+   "tries": [
+    "https://rplumber.ilo.org/data/indicator/?id=EAR_INEE_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv"
+   ]
+  },
+  {
+   "item": "MDG earnings plausibility",
+   "reason": "ILO 2022 mean monthly earnings (487.555 MGA total; 713.634 professionals) are orders of magnitude below the MDG minimum wage 262880 MGA; likely unit/redenomination error in ILOSTAT. Kept verbatim and flagged.",
+   "tries": [
+    "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_CUR_NB_A&ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&type=label&format=.csv&sex=SEX_T"
+   ]
+  },
+  {
+   "item": "IMF DataMapper API",
+   "reason": "Access Denied; used IMF official SDMX API (same WEO) instead",
+   "tries": [
+    "https://www.imf.org/external/datamapper/api/v1/NGDPDPC?periods=2025,2026",
+    "https://www.imf.org/external/datamapper/api/v1/PPPPC?periods=2025,2026"
+   ]
+  },
+  {
+   "item": "PA.NUS.PPPC.RF",
+   "reason": "indicator archived/not found; used successor-like PA.NUS.GDP.PLI (price level index, GDP)",
+   "tries": [
+    "https://api.worldbank.org/v2/country/USA;GBR;DEU;SGP;IND;BRA;MEX;IDN;VNM;PAK;ARG;COL;PER;TUR;NGA;ZAF;EGY;MAR;SAU;KEN;MDG;NPL;ETH/indicator/PA.NUS.PPPC.RF?format=json&mrnev=1&per_page=100"
+   ]
+  }
+ ]
+}

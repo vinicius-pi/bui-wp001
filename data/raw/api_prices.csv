@@ -1,0 +1,17 @@
+vendor,model,input_usd_mtok,output_usd_mtok,cached_input,as_of,source_id
+OpenAI,"gpt-6.3-astra (standard, short context)",8,40,0.4,2026-12-25,canonB_p_openai
+OpenAI,"gpt-6.2-sol (standard, short context)",2,10,0.1,2026-12-25,canonB_p_openai
+OpenAI,"gpt-6.1-terra (standard, short context)",1,5,0.05,2026-12-25,canonB_p_openai
+OpenAI,"gpt-6-luna (standard, short context)",0.1,0.5,0.01,2026-12-25,canonB_p_openai
+Anthropic,Claude Fable 5.2,8,40,0.2,2026-12-25,canonB_p_anthropic
+Anthropic,Claude Opus 5.6,4,20,0.2,2026-12-25,canonB_p_anthropic
+Anthropic,Claude Sonnet 5.6,2,10,0.1,2026-12-25,canonB_p_anthropic
+Anthropic,Claude Haiku 5.5 (prompts <=100k),0.1,0.5,0.01,2026-12-25,canonB_p_anthropic
+Anthropic,Claude Haiku 5.5 (prompts >100k),0.5,2.5,0.05,2026-12-25,canonB_p_anthropic
+DeepSeek,DeepSeek-V4.1-Flash (off-peak),0.15,0.6,0.003,2026-12-25,canonB_p_deepseek
+DeepSeek,DeepSeek-V4.1-Flash (peak),0.3,1.2,0.006,2026-12-25,canonB_p_deepseek
+DeepSeek,DeepSeek-V4-Pro (off-peak),0.66,1.98,0.022,2026-12-25,canonB_p_deepseek
+DeepSeek,DeepSeek-V4-Pro (peak),1.32,3.96,0.044,2026-12-25,canonB_p_deepseek
+Alibaba Qwen,"qwen4-max (International, <=1M)",1.5,4.5,NA,2026-12-25,canonB_p_qwen
+Alibaba Qwen,"qwen3.8-max (International, <=1M)",2,6,NA,2026-12-25,canonB_p_qwen
+Alibaba Qwen,"qwen3.8-flash (International, <=1M)",0.15,0.47,NA,2026-12-25,canonB_p_qwen

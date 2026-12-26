@@ -1,0 +1,20 @@
+claim,value,languages,source_id
+Max token-length difference between languages for same text,up to 15x,Shan vs English,tok_petrov
+ChatGPT/GPT-4 tokenizer premium over English,about 1.6x Italian; 2.6x Bulgarian; 3x Arabic,Italian;Bulgarian;Arabic,tok_petrov
+Cheapest non-English languages in FLORES-200 still pay a premium,about 50%,Portuguese;Pangasinan;German,tok_petrov
+Byte-level representation length gap between languages,over 4x,Burmese/Tibetan vs Chinese,tok_petrov
+Tokens needed for same information varies across popular LM tokenizers (22 languages studied),some languages need 5x as many tokens,22 languages,tok_ahia
+"API cost relative to English, mid-resourced non-Latin Indic languages",close to 5x,Indic (non-Latin),tok_ahia
+XLSum prompt+generation cost relative to English,up to 4x,Telugu;Amharic,tok_ahia
+Parity-aware BPE reduction in Gini of per-language token cost,"up to 89%, negligible global compression impact",multilingual,tok_parity
+"Vocabulary size and pre-tokenization affect token premiums; train/test data similarity does not (~7,000 tokenizers)",97 languages,97 languages,tok_arnett
+Byte/tokenizer-free models reduce some disparities but byte premiums still lengthen sequences,qualitative (survey),non-Latin scripts,tok_shani
+GPT-4o o200k premium on 120-item Python debugging corpus,"Bengali 1.56x; Yoruba 2.37x (highest; Yoruba translation machine-generated, exploratory)",Bengali;Yoruba,tok_tea
+Qwen2.5 and Mistral premium on same corpus,4.5x,Bengali,tok_tea
+"Premium on 27 UDHR articles, unreviewed preprint","Amharic 10x older tokenizers, 6.8x newest commercial; Vietnamese 3.6x; Yoruba 3.1x (Vietnamese figure may reflect decomposed UDHR text, see measure script)",Amharic;Vietnamese;Yoruba,tok_camara
+Byte-level model decoding speed vs subword at same compression,~125 vs ~150 bytes/s,not language-specific,tok_bolmo
+Claude 4.7+ tokenizer vs earlier Claude tokenizer,approximately 30% more tokens for same text; content-dependent; no per-language figure,not language-specific,tok_claude_pricing
+Claude usage limit drivers,"conversation length/complexity, features, model, effort; shared between Claude and Claude Code",all,tok_claude_limits
+"ChatGPT+Codex allowance metering (Plus, Pro, Business)",measured in tokens; shared,all,tok_openai_limits
+ChatGPT Instant text chats on those plans,"unlimited (abuse safeguards), do not count toward allowance",all,tok_openai_limits
+OpenAI credit billing,"per million input, cached input and output tokens",all,tok_openai_ratecard

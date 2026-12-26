@@ -1,0 +1,822 @@
+iso3,metric,value,unit,denominator,date,source,source_type,source_id
+USA,sc_ai_share_chatgpt,74.87,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_google_gemini,13.43,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_microsoft_copilot,6.69,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_perplexity,3.07,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_claude,1.85,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_deepseek,0.09,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_platform_share_mobile,48.99,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_desktop,48.51,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_tablet,2.41,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_console,0.09,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_ai_share_google_gemini,59.38,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_perplexity,16.47,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_chatgpt,11.77,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_claude,10.38,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_microsoft_copilot,1.68,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_deepseek,0.32,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_platform_share_desktop,51.13,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_mobile,46.66,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_tablet,2.15,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_console,0.06,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_ai_share_chatgpt,95.5,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_google_gemini,2.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_microsoft_copilot,1.17,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_perplexity,1.06,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_claude,0.19,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+USA,sc_platform_share_desktop,55.34,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_mobile,42.64,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_tablet,1.95,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+USA,sc_platform_share_console,0.06,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_ai_share_chatgpt,79.8,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_google_gemini,10.21,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_microsoft_copilot,5.68,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_perplexity,2.74,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_claude,1.55,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_deepseek,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_platform_share_mobile,53.31,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_desktop,41.9,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_tablet,4.64,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_console,0.15,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_ai_share_google_gemini,60.56,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_perplexity,18.27,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_claude,10.57,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_chatgpt,8.56,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_microsoft_copilot,2.04,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_platform_share_mobile,51.88,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_desktop,43.58,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_tablet,4.4,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_console,0.14,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_ai_share_chatgpt,96.63,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_google_gemini,1.71,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_perplexity,1.03,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_microsoft_copilot,0.51,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_ai_share_claude,0.11,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+GBR,sc_platform_share_mobile,50.57,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_desktop,45.08,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_tablet,4.18,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+GBR,sc_platform_share_console,0.16,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_ai_share_chatgpt,78.93,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_google_gemini,11.3,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_perplexity,5.27,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_microsoft_copilot,3.06,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_claude,1.41,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_deepseek,0.03,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_platform_share_mobile,59.78,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_desktop,38.33,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_tablet,1.83,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_console,0.05,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_ai_share_google_gemini,60.75,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_perplexity,24.41,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_claude,8.39,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_chatgpt,5.68,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_microsoft_copilot,0.77,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_platform_share_mobile,60.05,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_desktop,38,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_tablet,1.89,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_console,0.06,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_ai_share_chatgpt,97.05,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_google_gemini,1.57,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_perplexity,1.11,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_microsoft_copilot,0.19,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_ai_share_claude,0.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+DEU,sc_platform_share_mobile,67.96,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_desktop,30.33,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_tablet,1.67,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+DEU,sc_platform_share_console,0.04,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_ai_share_chatgpt,77.17,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_google_gemini,14.68,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_perplexity,4.93,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_microsoft_copilot,1.71,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_claude,1.5,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_deepseek,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_platform_share_mobile,56.97,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_desktop,41.44,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_tablet,1.58,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_ai_share_google_gemini,59,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_perplexity,21.82,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_chatgpt,12.13,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_claude,6.36,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_microsoft_copilot,0.39,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_deepseek,0.29,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_platform_share_mobile,64.57,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_desktop,33.93,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_tablet,1.5,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_ai_share_chatgpt,93.52,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_google_gemini,3.21,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_microsoft_copilot,1.36,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_perplexity,1.28,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_ai_share_claude,0.63,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SGP,sc_platform_share_mobile,64.1,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_desktop,34.56,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_tablet,1.33,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_ai_share_chatgpt,77.32,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_google_gemini,16.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_perplexity,3.6,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_microsoft_copilot,1.7,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_claude,1.37,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_platform_share_mobile,77.76,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_desktop,21.65,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_tablet,0.59,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_ai_share_google_gemini,70.94,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_perplexity,15.95,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_claude,7.17,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_chatgpt,5.71,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_microsoft_copilot,0.23,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_platform_share_mobile,83.77,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_desktop,15.61,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_tablet,0.62,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_ai_share_chatgpt,97.55,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_google_gemini,1.6,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_perplexity,0.61,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_claude,0.14,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_microsoft_copilot,0.1,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IND,sc_platform_share_mobile,83.44,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_desktop,15.92,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_tablet,0.64,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IND,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_ai_share_chatgpt,76.48,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_google_gemini,18.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_microsoft_copilot,2.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_perplexity,2.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_claude,1.1,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_platform_share_desktop,62.03,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_mobile,37.21,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_tablet,0.67,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_console,0.08,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_ai_share_google_gemini,80.47,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_perplexity,8.39,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_claude,5.63,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_chatgpt,5.37,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_microsoft_copilot,0.12,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_deepseek,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_platform_share_mobile,50.38,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_desktop,49.17,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_tablet,0.39,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_console,0.05,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_ai_share_chatgpt,95.09,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_google_gemini,2.76,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_microsoft_copilot,1.5,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_perplexity,0.51,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_ai_share_claude,0.14,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+BRA,sc_platform_share_mobile,58.38,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_desktop,41.26,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_tablet,0.32,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+BRA,sc_platform_share_console,0.03,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_ai_share_chatgpt,70.87,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_google_gemini,21.5,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_microsoft_copilot,3.97,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_perplexity,3.18,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_claude,0.49,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_platform_share_mobile,55.28,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_desktop,43.55,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_tablet,1.08,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_console,0.08,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_ai_share_google_gemini,83.84,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_perplexity,8.34,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_chatgpt,5.93,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_claude,1.77,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_microsoft_copilot,0.12,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_platform_share_mobile,53.19,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_desktop,45.64,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_tablet,1.1,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_console,0.08,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_ai_share_chatgpt,94.53,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_google_gemini,4.17,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_perplexity,0.68,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_microsoft_copilot,0.53,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_claude,0.1,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MEX,sc_platform_share_mobile,53.4,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_desktop,45.42,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_tablet,1.12,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MEX,sc_platform_share_console,0.06,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_ai_share_chatgpt,84.98,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_perplexity,8,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_google_gemini,6.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_claude,0.6,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_microsoft_copilot,0.28,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_platform_share_desktop,55.81,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_mobile,43.64,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_tablet,0.55,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_ai_share_google_gemini,49.85,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_perplexity,45.09,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_claude,2.85,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_chatgpt,2.19,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_microsoft_copilot,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_other,0,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_platform_share_desktop,59.86,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_mobile,39.67,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_tablet,0.47,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_ai_share_chatgpt,88.09,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_google_gemini,6.64,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_perplexity,5.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_claude,0.18,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_ai_share_other,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+IDN,sc_platform_share_desktop,60.13,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_mobile,39.41,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_tablet,0.45,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+IDN,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_ai_share_chatgpt,67.44,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_google_gemini,27.21,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_perplexity,3.18,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_microsoft_copilot,1.13,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_claude,1.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_deepseek,0.03,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_platform_share_mobile,67.99,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_desktop,30.99,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_tablet,1.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_ai_share_google_gemini,84.82,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_perplexity,10.55,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_claude,2.81,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_chatgpt,1.79,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_microsoft_copilot,0.03,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_platform_share_mobile,77.73,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_desktop,21.14,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_tablet,1.12,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_ai_share_chatgpt,88.47,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_google_gemini,9.84,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_perplexity,1.06,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_microsoft_copilot,0.46,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_ai_share_claude,0.17,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+VNM,sc_platform_share_mobile,73.22,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_desktop,25.68,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_tablet,1.1,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+VNM,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_ai_share_chatgpt,84.02,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_google_gemini,12.88,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_perplexity,1.25,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_claude,1.25,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_microsoft_copilot,0.6,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_platform_share_desktop,50.43,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_mobile,48.58,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_tablet,0.97,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_ai_share_google_gemini,78.35,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_claude,7.98,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_perplexity,7.37,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_chatgpt,6.16,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_microsoft_copilot,0.09,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_deepseek,0.05,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_platform_share_mobile,50.66,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_desktop,48.49,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_tablet,0.83,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_ai_share_chatgpt,97.45,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_google_gemini,1.93,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_microsoft_copilot,0.26,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_perplexity,0.25,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_ai_share_claude,0.11,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PAK,sc_platform_share_mobile,54.52,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_desktop,44.6,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_tablet,0.87,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PAK,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_ai_share_chatgpt,74.48,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_google_gemini,19.23,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_microsoft_copilot,2.55,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_perplexity,2.13,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_claude,1.61,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_other,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_platform_share_mobile,56.48,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_desktop,43,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_tablet,0.5,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_ai_share_google_gemini,76.37,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_claude,9.7,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_perplexity,7.71,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_chatgpt,6.11,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_microsoft_copilot,0.11,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_platform_share_mobile,58.2,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_desktop,41.45,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_tablet,0.34,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_ai_share_chatgpt,95.68,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_google_gemini,3.21,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_perplexity,0.57,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_microsoft_copilot,0.37,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_ai_share_claude,0.17,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ARG,sc_platform_share_mobile,75.25,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_desktop,24.43,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_tablet,0.31,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ARG,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_ai_share_chatgpt,67.07,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_google_gemini,24.81,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_perplexity,4.5,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_microsoft_copilot,2.22,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_claude,1.38,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_deepseek,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_platform_share_mobile,69.22,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_desktop,30.39,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_tablet,0.38,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_ai_share_google_gemini,73.5,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_perplexity,16.68,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_chatgpt,5.08,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_claude,4.57,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_microsoft_copilot,0.11,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_deepseek,0.06,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_platform_share_mobile,55.41,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_desktop,44.14,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_tablet,0.44,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_ai_share_chatgpt,94.7,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_google_gemini,4.29,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_perplexity,0.88,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_claude,0.11,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_ai_share_microsoft_copilot,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+COL,sc_platform_share_mobile,59.4,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_desktop,40.09,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_tablet,0.49,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+COL,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_ai_share_chatgpt,79.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_google_gemini,14.48,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_perplexity,4.87,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_microsoft_copilot,0.84,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_claude,0.67,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_platform_share_mobile,51.17,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_desktop,48.11,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_tablet,0.71,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_ai_share_google_gemini,73.45,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_perplexity,20.06,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_claude,3.71,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_chatgpt,2.78,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_platform_share_desktop,68.6,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_mobile,30.59,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_tablet,0.79,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_ai_share_chatgpt,92.25,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_google_gemini,6.39,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_perplexity,1.14,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_claude,0.16,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_ai_share_microsoft_copilot,0.06,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+PER,sc_platform_share_desktop,69.46,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_mobile,29.79,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_tablet,0.75,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+PER,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_ai_share_chatgpt,75.51,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_google_gemini,21.77,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_microsoft_copilot,1.12,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_perplexity,0.85,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_claude,0.74,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_other,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_platform_share_mobile,81.76,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_desktop,17.63,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_tablet,0.6,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_ai_share_google_gemini,88.68,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_perplexity,4.92,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_claude,3.84,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_chatgpt,2.46,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_microsoft_copilot,0.1,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_platform_share_mobile,82.05,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_desktop,17.36,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_tablet,0.58,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_ai_share_chatgpt,95.54,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_google_gemini,3.98,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_perplexity,0.29,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_claude,0.12,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_ai_share_microsoft_copilot,0.06,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+TUR,sc_platform_share_mobile,86.84,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_desktop,12.75,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_tablet,0.41,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+TUR,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_ai_share_chatgpt,77.58,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_google_gemini,14.12,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_microsoft_copilot,3.43,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_perplexity,3.4,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_claude,1.47,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_platform_share_mobile,75.12,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_desktop,24.45,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_tablet,0.43,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_ai_share_google_gemini,64.97,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_perplexity,16.44,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_claude,10.37,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_chatgpt,7.44,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_microsoft_copilot,0.78,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_platform_share_mobile,75.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_desktop,24.53,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_tablet,0.44,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_ai_share_chatgpt,97.96,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_google_gemini,1.43,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_perplexity,0.42,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_microsoft_copilot,0.12,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_ai_share_claude,0.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NGA,sc_platform_share_mobile,78.19,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_desktop,21.32,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_tablet,0.49,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NGA,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_ai_share_chatgpt,80.14,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_google_gemini,8.89,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_microsoft_copilot,6.06,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_perplexity,3.72,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_claude,1.2,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_platform_share_mobile,77.28,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_desktop,21.98,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_tablet,0.72,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_ai_share_google_gemini,67.28,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_perplexity,11.88,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_claude,10.34,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_chatgpt,9.26,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_microsoft_copilot,1.08,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_deepseek,0.15,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_platform_share_mobile,78.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_desktop,21.27,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_tablet,0.7,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_ai_share_chatgpt,97.47,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_google_gemini,1.48,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_perplexity,0.96,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_claude,0.07,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_ai_share_microsoft_copilot,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ZAF,sc_platform_share_mobile,82.87,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_desktop,16.38,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_tablet,0.73,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ZAF,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_ai_share_chatgpt,72.2,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_google_gemini,21.43,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_perplexity,3.93,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_microsoft_copilot,1.61,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_claude,0.81,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_deepseek,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_platform_share_mobile,63.77,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_desktop,34.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_tablet,2.18,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_console,0.03,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_ai_share_google_gemini,67.5,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_perplexity,24.06,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_claude,4.59,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_chatgpt,3.42,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_microsoft_copilot,0.43,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_platform_share_mobile,63.83,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_desktop,33.44,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_tablet,2.71,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_ai_share_chatgpt,94.97,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_google_gemini,3.13,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_perplexity,1.6,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_claude,0.16,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_ai_share_microsoft_copilot,0.14,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+EGY,sc_platform_share_mobile,63.14,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_desktop,34.27,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_tablet,2.57,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+EGY,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_ai_share_chatgpt,79.94,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_google_gemini,15.69,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_perplexity,2.61,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_claude,1.08,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_microsoft_copilot,0.68,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_platform_share_desktop,53.36,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_mobile,45.68,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_tablet,0.93,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_console,0.03,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_ai_share_google_gemini,69.87,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_perplexity,22.76,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_claude,4.21,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_chatgpt,3.03,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_microsoft_copilot,0.13,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_platform_share_desktop,56.06,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_mobile,43.11,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_tablet,0.8,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_ai_share_chatgpt,96.97,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_google_gemini,2.37,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_perplexity,0.57,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_claude,0.09,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_ai_share_other,0.01,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MAR,sc_platform_share_desktop,50.37,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_mobile,48.59,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_tablet,1.02,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MAR,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_ai_share_chatgpt,74.67,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_google_gemini,16.86,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_perplexity,4.31,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_microsoft_copilot,3.12,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_claude,1.04,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_platform_share_mobile,68.28,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_desktop,30.32,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_tablet,1.36,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_console,0.04,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_ai_share_google_gemini,66.78,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_perplexity,18.91,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_chatgpt,7.81,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_claude,6.17,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_microsoft_copilot,0.33,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_platform_share_mobile,64.34,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_desktop,34.21,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_tablet,1.4,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_console,0.05,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_ai_share_chatgpt,97.97,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_google_gemini,1.15,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_perplexity,0.61,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_claude,0.19,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_ai_share_microsoft_copilot,0.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+SAU,sc_platform_share_mobile,67.61,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_desktop,31.04,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_tablet,1.31,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SAU,sc_platform_share_console,0.04,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_ai_share_chatgpt,68.99,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_google_gemini,20.88,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_perplexity,4.61,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_microsoft_copilot,3.43,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_claude,2.08,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_platform_share_mobile,53.9,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_desktop,45.52,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_tablet,0.57,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_ai_share_google_gemini,67.02,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_perplexity,22.79,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_claude,6.17,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_chatgpt,4.02,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_platform_share_desktop,50.56,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_mobile,48.82,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_tablet,0.6,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_ai_share_chatgpt,96.38,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_google_gemini,2.45,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_perplexity,0.89,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_claude,0.19,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_ai_share_microsoft_copilot,0.08,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+KEN,sc_platform_share_desktop,54.91,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_mobile,44.44,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_tablet,0.64,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+KEN,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_ai_share_chatgpt,58.18,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_google_gemini,32.48,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_perplexity,6.07,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_microsoft_copilot,2.8,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_claude,0.47,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_platform_share_mobile,58.51,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_desktop,40.63,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_tablet,0.86,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_ai_share_google_gemini,79.37,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_perplexity,19.84,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_chatgpt,0.79,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_platform_share_mobile,57.34,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_desktop,41.37,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_tablet,1.27,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_ai_share_chatgpt,93.48,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_google_gemini,4.3,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_perplexity,1.92,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_ai_share_claude,0.31,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+MDG,sc_platform_share_mobile,58.37,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_desktop,40.81,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_tablet,0.81,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+MDG,sc_platform_share_console,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_ai_share_chatgpt,82.94,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_google_gemini,13.27,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_perplexity,1.91,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_claude,1.06,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_microsoft_copilot,0.8,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_platform_share_mobile,65.09,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_desktop,34.42,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_tablet,0.49,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_ai_share_google_gemini,70.83,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_perplexity,17.21,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_chatgpt,8.02,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_claude,3.81,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_microsoft_copilot,0.13,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_platform_share_mobile,65.15,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_desktop,34.29,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_tablet,0.57,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_ai_share_chatgpt,96.1,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_google_gemini,2.66,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_perplexity,0.9,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_microsoft_copilot,0.23,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_ai_share_claude,0.1,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+NPL,sc_platform_share_mobile,61.65,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_desktop,37.85,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_tablet,0.5,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+NPL,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_ai_share_chatgpt,52.77,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_google_gemini,38.38,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_claude,4.3,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_microsoft_copilot,2.48,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_perplexity,2.07,pct,"StatCounter AI chatbot referral clicks, all platforms",2026-09,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_platform_share_desktop,51.22,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_mobile,47.74,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_tablet,1.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_console,0.02,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-09,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_ai_share_google_gemini,89.3,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_perplexity,7.22,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_claude,2.41,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_chatgpt,1.07,pct,"StatCounter AI chatbot referral clicks, all platforms [series break Oct-Nov 2026: do not use]",2026-11,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_platform_share_desktop,54.96,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_mobile,44.19,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_tablet,0.85,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_other,0.01,pct,"StatCounter page views, desktop+mobile+tablet+console",2026-11,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_ai_share_chatgpt,94.36,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_google_gemini,4.37,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_perplexity,1.21,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_claude,0.05,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_ai_share_microsoft_copilot,0.02,pct,"StatCounter AI chatbot referral clicks, all platforms [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_ai
+ETH,sc_platform_share_desktop,52.16,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_mobile,46.89,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_tablet,0.95,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+ETH,sc_platform_share_other,0,pct,"StatCounter page views, desktop+mobile+tablet+console [partial month to access date]",2026-12,StatCounter GlobalStats,primary,usage_sc_platform
+SGP,ms_ai_diffusion,64.3,pct,population aged 15-64,2026-06,Microsoft AI Economy Institute,primary,usage_ms_q2
+SGP,ms_ai_diffusion,58.6,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+SGP,ms_ai_diffusion,60.9,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+SGP,ms_ai_diffusion,63.4,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+GBR,ms_ai_diffusion,36.4,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+GBR,ms_ai_diffusion,38.9,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+GBR,ms_ai_diffusion,42.2,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+USA,ms_ai_diffusion,26.3,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+USA,ms_ai_diffusion,28.3,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+USA,ms_ai_diffusion,31.3,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+DEU,ms_ai_diffusion,26.5,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+DEU,ms_ai_diffusion,28.6,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+DEU,ms_ai_diffusion,31.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+SAU,ms_ai_diffusion,23.7,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+SAU,ms_ai_diffusion,26.2,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+SAU,ms_ai_diffusion,29.4,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+VNM,ms_ai_diffusion,21.2,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+VNM,ms_ai_diffusion,23.5,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+VNM,ms_ai_diffusion,26.5,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+COL,ms_ai_diffusion,20.4,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+COL,ms_ai_diffusion,22.0,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+COL,ms_ai_diffusion,24.5,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ZAF,ms_ai_diffusion,19.3,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ZAF,ms_ai_diffusion,21.1,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+ZAF,ms_ai_diffusion,23.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ARG,ms_ai_diffusion,17.8,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ARG,ms_ai_diffusion,19.6,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+ARG,ms_ai_diffusion,21.9,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MEX,ms_ai_diffusion,16.7,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MEX,ms_ai_diffusion,17.8,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+MEX,ms_ai_diffusion,20.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+BRA,ms_ai_diffusion,15.6,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+BRA,ms_ai_diffusion,17.1,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+BRA,ms_ai_diffusion,19.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+IND,ms_ai_diffusion,14.2,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+IND,ms_ai_diffusion,15.7,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+IND,ms_ai_diffusion,17.6,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+TUR,ms_ai_diffusion,13.4,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+TUR,ms_ai_diffusion,14.6,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+TUR,ms_ai_diffusion,17.4,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+PER,ms_ai_diffusion,13.4,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+PER,ms_ai_diffusion,14.7,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+PER,ms_ai_diffusion,16.4,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+EGY,ms_ai_diffusion,12.5,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+EGY,ms_ai_diffusion,13.4,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+EGY,ms_ai_diffusion,14.8,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+NPL,ms_ai_diffusion,12.3,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+NPL,ms_ai_diffusion,13.0,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+NPL,ms_ai_diffusion,14.2,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+IDN,ms_ai_diffusion,11.7,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+IDN,ms_ai_diffusion,12.7,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+IDN,ms_ai_diffusion,14.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MAR,ms_ai_diffusion,10.5,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MAR,ms_ai_diffusion,10.9,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+MAR,ms_ai_diffusion,11.7,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+PAK,ms_ai_diffusion,9.7,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+PAK,ms_ai_diffusion,10.3,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+PAK,ms_ai_diffusion,11.4,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MDG,ms_ai_diffusion,8.9,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+MDG,ms_ai_diffusion,9.7,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+MDG,ms_ai_diffusion,10.9,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+NGA,ms_ai_diffusion,8.7,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+NGA,ms_ai_diffusion,9.3,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+NGA,ms_ai_diffusion,10.1,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+KEN,ms_ai_diffusion,7.8,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+KEN,ms_ai_diffusion,8.1,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+KEN,ms_ai_diffusion,8.7,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ETH,ms_ai_diffusion,6.4,pct,population aged 15-64,2025-H1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ETH,ms_ai_diffusion,6.8,pct,population aged 15-64,2025-H2,Microsoft AI Economy Institute,primary,usage_ms_q1
+ETH,ms_ai_diffusion,7.6,pct,population aged 15-64,2026-Q1,Microsoft AI Economy Institute,primary,usage_ms_q1
+ARG,claude_ai_usage_per_capita_index,1.48,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+ARG,claude_ai_usage_pct,1.05,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+ARG,claude_ai_usage_per_capita_index,1.34,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+MDG,claude_ai_usage_pct,0.04,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+ARG,claude_ai_usage_pct,0.9,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+MDG,claude_ai_usage_per_capita_index,0.09,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+BRA,claude_ai_usage_pct,3.33,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+BRA,claude_ai_usage_per_capita_index,0.96,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+COL,claude_ai_usage_per_capita_index,1.18,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+COL,claude_ai_usage_pct,1.03,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+BRA,claude_ai_usage_per_capita_index,0.86,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+BRA,claude_ai_usage_pct,2.81,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+COL,claude_ai_usage_pct,0.92,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+DEU,claude_ai_usage_pct,2.78,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+DEU,claude_ai_usage_per_capita_index,2.36,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+COL,claude_ai_usage_per_capita_index,1.1,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+MEX,claude_ai_usage_per_capita_index,0.6,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+DEU,claude_ai_usage_pct,2.98,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+NGA,claude_ai_usage_pct,0.61,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+EGY,claude_ai_usage_per_capita_index,0.31,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+EGY,claude_ai_usage_pct,0.5,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+EGY,claude_ai_usage_per_capita_index,0.36,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+DEU,claude_ai_usage_per_capita_index,2.4,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+MEX,claude_ai_usage_pct,1.18,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+EGY,claude_ai_usage_pct,0.62,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+PER,claude_ai_usage_pct,0.44,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+NGA,claude_ai_usage_per_capita_index,0.21,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+PAK,claude_ai_usage_pct,0.97,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+NPL,claude_ai_usage_per_capita_index,0.37,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+NPL,claude_ai_usage_pct,0.16,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+PER,claude_ai_usage_per_capita_index,0.87,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+PAK,claude_ai_usage_per_capita_index,0.29,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+GBR,claude_ai_usage_per_capita_index,3.4,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+SAU,claude_ai_usage_per_capita_index,0.79,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+GBR,claude_ai_usage_pct,3.33,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+SGP,claude_ai_usage_pct,0.65,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+SAU,claude_ai_usage_pct,0.46,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+USA,claude_ai_usage_per_capita_index,4.25,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+USA,claude_ai_usage_pct,20.97,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+TUR,claude_ai_usage_pct,0.89,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+VNM,claude_ai_usage_pct,0.66,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+VNM,claude_ai_usage_per_capita_index,0.43,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+SGP,claude_ai_usage_per_capita_index,6.44,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+TUR,claude_ai_usage_per_capita_index,0.68,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+ZAF,claude_ai_usage_per_capita_index,0.43,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+IDN,claude_ai_usage_pct,1.62,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+ZAF,claude_ai_usage_pct,0.41,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+IND,claude_ai_usage_per_capita_index,0.31,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+MDG,claude_ai_usage_pct,0.04,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+NPL,claude_ai_usage_per_capita_index,0.41,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+IDN,claude_ai_usage_pct,2.08,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+PER,claude_ai_usage_pct,0.57,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+ZAF,claude_ai_usage_pct,0.47,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+SGP,claude_ai_usage_pct,0.62,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+MAR,claude_ai_usage_per_capita_index,0.9,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+TUR,claude_ai_usage_per_capita_index,0.64,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+NGA,claude_ai_usage_per_capita_index,0.24,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+USA,claude_ai_usage_per_capita_index,3.87,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+TUR,claude_ai_usage_pct,0.88,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+NPL,claude_ai_usage_pct,0.19,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+SAU,claude_ai_usage_pct,0.57,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+GBR,claude_ai_usage_per_capita_index,3.35,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+ZAF,claude_ai_usage_per_capita_index,0.46,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+IDN,claude_ai_usage_per_capita_index,0.37,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+PAK,claude_ai_usage_pct,1.08,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+NGA,claude_ai_usage_pct,0.73,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+MEX,claude_ai_usage_per_capita_index,0.63,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+IDN,claude_ai_usage_per_capita_index,0.46,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+IND,claude_ai_usage_per_capita_index,0.3,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+IND,claude_ai_usage_pct,6.92,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+IND,claude_ai_usage_pct,7.12,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+KEN,claude_ai_usage_pct,0.27,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+VNM,claude_ai_usage_pct,0.85,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+MAR,claude_ai_usage_pct,0.54,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+SGP,claude_ai_usage_per_capita_index,5.81,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+KEN,claude_ai_usage_per_capita_index,0.34,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+PAK,claude_ai_usage_per_capita_index,0.31,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+VNM,claude_ai_usage_per_capita_index,0.53,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+PER,claude_ai_usage_per_capita_index,1.05,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+MAR,claude_ai_usage_per_capita_index,0.86,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+KEN,claude_ai_usage_per_capita_index,0.34,index,Claude.ai usage share over working-age population share,2026-04,Anthropic Economic Index,primary,usage_aei
+KEN,claude_ai_usage_pct,0.26,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+MAR,claude_ai_usage_pct,0.49,pct,share of sampled global Claude.ai conversations,2026-04,Anthropic Economic Index,primary,usage_aei
+USA,claude_ai_usage_pct,20.16,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+MEX,claude_ai_usage_pct,1.32,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+GBR,claude_ai_usage_pct,3.47,pct,share of sampled global Claude.ai conversations,2026-05,Anthropic Economic Index,primary,usage_aei
+SAU,claude_ai_usage_per_capita_index,0.93,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+MDG,claude_ai_usage_per_capita_index,0.1,index,Claude.ai usage share over working-age population share,2026-05,Anthropic Economic Index,primary,usage_aei
+USA,chatgpt_com_visit_share,21.77,pct,"global chatgpt.com visits (5.9B), estimate",2026-11,Similarweb,secondary,usage_similarweb
+IND,chatgpt_com_visit_share,9.04,pct,"global chatgpt.com visits (5.9B), estimate",2026-11,Similarweb,secondary,usage_similarweb
+BRA,chatgpt_com_visit_share,5.17,pct,"global chatgpt.com visits (5.9B), estimate",2026-11,Similarweb,secondary,usage_similarweb
+USA,genai_paid_personally,13,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+USA,genai_paid_via_work_school,7,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+USA,genai_any_paid_access,18,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+GBR,genai_paid_personally,5,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+GBR,genai_paid_via_work_school,9,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+GBR,genai_any_paid_access,13,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+ARG,genai_paid_personally,10,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+ARG,genai_paid_via_work_school,7,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+ARG,genai_any_paid_access,16,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+DEU,ai_payers,13,pct,"AI users aged 16+ (n=579 of 1003, phone)",2026-02/03,Bitkom,primary,usage_bitkom
+USA,ai_payers,55,pct,"AI users (64% of adults), online n=5067",2026-07,Menlo Ventures / Morning Consult,primary,usage_menlo
+USA,ai_adoption,64,pct,US adults,2026-07,Menlo Ventures / Morning Consult,primary,usage_menlo
+USA,paid_genai_card_data,2.9,pct,"consumers in card panel (174M), at least one major provider",2026-04,NBER w35953 via Let's Data Science,secondary,usage_nber_lds
+GBR,paid_ai_bank_data,5.1,pct,UK consumers in bank/card panel (14.2M accounts),2026-mid,"Datta, Lambert, Schneider (Warwick)",primary,usage_cage
+IND,chatgpt_weekly_active_users,100000000,users,India,2026-02,Altman op-ed via search result,secondary,usage_snip_india
+NOR,genai_paid_personally,14,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+JPN,genai_paid_personally,14,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+AUS,genai_paid_personally,12,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+DNK,genai_paid_personally,11,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+FRA,genai_paid_personally,7,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters
+FIN,genai_paid_personally,6,pct,total online sample ~2000 adults,2026-08/09,Reuters Institute / YouGov,primary,usage_reuters

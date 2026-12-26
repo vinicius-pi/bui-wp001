@@ -1,0 +1,148 @@
+iso3,economy,h1_2025_pct,h2_2025_pct,q1_2026_pct,denominator,source_id
+ARE,United Arab Emirates,59.4,64.0,70.1,population aged 15-64,usage_ms_q1
+SGP,Singapore,58.6,60.9,63.4,population aged 15-64,usage_ms_q1
+NOR,Norway,45.3,46.4,48.6,population aged 15-64,usage_ms_q1
+IRL,Ireland,41.7,44.6,48.4,population aged 15-64,usage_ms_q1
+FRA,France,40.9,44.0,47.8,population aged 15-64,usage_ms_q1
+ESP,Spain,39.7,41.8,44.2,population aged 15-64,usage_ms_q1
+NZL,New Zealand,37.6,40.5,43.0,population aged 15-64,usage_ms_q1
+GBR,United Kingdom,36.4,38.9,42.2,population aged 15-64,usage_ms_q1
+NLD,Netherlands,36.3,38.9,42.1,population aged 15-64,usage_ms_q1
+QAT,Qatar,35.7,38.3,41.8,population aged 15-64,usage_ms_q1
+AUS,Australia,34.5,36.9,39.5,population aged 15-64,usage_ms_q1
+BEL,Belgium,33.5,36.0,39.0,population aged 15-64,usage_ms_q1
+ISR,Israel,33.9,36.1,38.1,population aged 15-64,usage_ms_q1
+CHE,Switzerland,32.4,34.8,37.8,population aged 15-64,usage_ms_q1
+CAN,Canada,33.5,35.0,37.3,population aged 15-64,usage_ms_q1
+KOR,South Korea,25.9,30.7,37.1,population aged 15-64,usage_ms_q1
+SWE,Sweden,31.2,33.3,36.1,population aged 15-64,usage_ms_q1
+AUT,Austria,29.1,31.4,34.1,population aged 15-64,usage_ms_q1
+HUN,Hungary,27.9,29.8,32.2,population aged 15-64,usage_ms_q1
+TWN,Taiwan,26.4,28.4,31.8,population aged 15-64,usage_ms_q1
+USA,United States,26.3,28.3,31.3,population aged 15-64,usage_ms_q1
+DNK,Denmark,26.6,28.7,31.2,population aged 15-64,usage_ms_q1
+DEU,Germany,26.5,28.6,31.1,population aged 15-64,usage_ms_q1
+POL,Poland,26.4,28.5,31.0,population aged 15-64,usage_ms_q1
+ITA,Italy,25.8,27.8,30.2,population aged 15-64,usage_ms_q1
+CZE,Czech Republic,26.0,27.8,30.1,population aged 15-64,usage_ms_q1
+JOR,Jordan,25.4,27.0,29.7,population aged 15-64,usage_ms_q1
+BGR,Bulgaria,25.4,27.3,29.7,population aged 15-64,usage_ms_q1
+FIN,Finland,25.6,27.3,29.5,population aged 15-64,usage_ms_q1
+SAU,Saudi Arabia,23.7,26.2,29.4,population aged 15-64,usage_ms_q1
+SVN,Slovenia,24.6,26.5,29.0,population aged 15-64,usage_ms_q1
+CRI,Costa Rica,25.1,26.5,28.5,population aged 15-64,usage_ms_q1
+LBN,Lebanon,24.8,25.7,27.3,population aged 15-64,usage_ms_q1
+VNM,Vietnam,21.2,23.5,26.5,population aged 15-64,usage_ms_q1
+OMN,Oman,22.6,24.2,26.5,population aged 15-64,usage_ms_q1
+PRT,Portugal,22.4,24.2,26.4,population aged 15-64,usage_ms_q1
+HRV,Croatia,21.8,23.7,26.1,population aged 15-64,usage_ms_q1
+SVK,Slovak Republic,22.1,23.8,26.1,population aged 15-64,usage_ms_q1
+DOM,Dominican Republic,22.0,22.7,24.8,population aged 15-64,usage_ms_q1
+URY,Uruguay,20.9,22.5,24.6,population aged 15-64,usage_ms_q1
+COL,Colombia,20.4,22.0,24.5,population aged 15-64,usage_ms_q1
+LTU,Lithuania,21.0,22.4,24.3,population aged 15-64,usage_ms_q1
+SRB,Serbia,19.7,21.5,24.1,population aged 15-64,usage_ms_q1
+JAM,Jamaica,22.2,22.1,24.0,population aged 15-64,usage_ms_q1
+PAN,Panama,20.3,21.5,23.3,population aged 15-64,usage_ms_q1
+ZAF,South Africa,19.3,21.1,23.1,population aged 15-64,usage_ms_q1
+CHL,Chile,19.6,20.8,22.7,population aged 15-64,usage_ms_q1
+JPN,Japan,16.7,19.1,22.5,population aged 15-64,usage_ms_q1
+BIH,Bosnia And Herzegovina,18.2,19.5,22.1,population aged 15-64,usage_ms_q1
+ARG,Argentina,17.8,19.6,21.9,population aged 15-64,usage_ms_q1
+MYS,Malaysia,18.3,19.7,21.8,population aged 15-64,usage_ms_q1
+KWT,Kuwait,17.7,19.1,21.1,population aged 15-64,usage_ms_q1
+GRC,Greece,17.7,19.1,20.8,population aged 15-64,usage_ms_q1
+GEO,Georgia,17.3,18.2,20.5,population aged 15-64,usage_ms_q1
+MEX,Mexico,16.7,17.8,20.1,population aged 15-64,usage_ms_q1
+PHL,Philippines,17.1,18.3,20.1,population aged 15-64,usage_ms_q1
+ECU,Ecuador,17.0,17.7,19.5,population aged 15-64,usage_ms_q1
+BRA,Brazil,15.6,17.1,19.1,population aged 15-64,usage_ms_q1
+ALB,Albania,15.8,16.5,18.5,population aged 15-64,usage_ms_q1
+MDA,Moldova,16.6,17.0,18.5,population aged 15-64,usage_ms_q1
+SLV,El Salvador,14.6,16.2,18.3,population aged 15-64,usage_ms_q1
+AZE,Azerbaijan,14.2,15.5,17.7,population aged 15-64,usage_ms_q1
+IND,India,14.2,15.7,17.6,population aged 15-64,usage_ms_q1
+ROU,Romania,15.3,16.2,17.5,population aged 15-64,usage_ms_q1
+TUR,Turkey,13.4,14.6,17.4,population aged 15-64,usage_ms_q1
+MNG,Mongolia,12.6,14.3,16.7,population aged 15-64,usage_ms_q1
+GTM,Guatemala,13.7,14.8,16.4,population aged 15-64,usage_ms_q1
+PER,Peru,13.4,14.7,16.4,population aged 15-64,usage_ms_q1
+CHN,China,15.4,16.3,16.4,population aged 15-64,usage_ms_q1
+KAZ,Kazakhstan,12.7,13.7,15.9,population aged 15-64,usage_ms_q1
+NAM,Namibia,13.0,13.8,15.1,population aged 15-64,usage_ms_q1
+GAB,Gabon,12.3,13.4,15.0,population aged 15-64,usage_ms_q1
+LBY,Libya,12.7,13.7,15.0,population aged 15-64,usage_ms_q1
+EGY,Egypt,12.5,13.4,14.8,population aged 15-64,usage_ms_q1
+BWA,Botswana,12.8,13.7,14.8,population aged 15-64,usage_ms_q1
+NPL,Nepal,12.3,13.0,14.2,population aged 15-64,usage_ms_q1
+IDN,Indonesia,11.7,12.7,14.1,population aged 15-64,usage_ms_q1
+HND,Honduras,12.4,13.1,14.0,population aged 15-64,usage_ms_q1
+SEN,Senegal,12.4,12.9,13.9,population aged 15-64,usage_ms_q1
+TUN,Tunisia,12.3,12.7,13.5,population aged 15-64,usage_ms_q1
+DZA,Algeria,11.3,12.0,13.2,population aged 15-64,usage_ms_q1
+ZMB,Zambia,11.7,12.3,13.1,population aged 15-64,usage_ms_q1
+CIV,Cote D'Ivoire,10.8,11.7,13.1,population aged 15-64,usage_ms_q1
+BOL,Bolivia,10.9,11.6,12.7,population aged 15-64,usage_ms_q1
+IRN,Iran,9.6,10.7,12.6,population aged 15-64,usage_ms_q1
+IRQ,Iraq,10.3,11.2,12.5,population aged 15-64,usage_ms_q1
+THA,Thailand,9.1,10.7,12.4,population aged 15-64,usage_ms_q1
+PRY,Paraguay,10.1,11.0,12.2,population aged 15-64,usage_ms_q1
+NIC,Nicaragua,10.0,10.7,11.8,population aged 15-64,usage_ms_q1
+MAR,Morocco,10.5,10.9,11.7,population aged 15-64,usage_ms_q1
+GMB,Gambia,10.6,10.9,11.4,population aged 15-64,usage_ms_q1
+PAK,Pakistan,9.7,10.3,11.4,population aged 15-64,usage_ms_q1
+AGO,Angola,8.9,9.7,10.9,population aged 15-64,usage_ms_q1
+MDG,Madagascar,8.9,9.7,10.9,population aged 15-64,usage_ms_q1
+MWI,Malawi,8.9,9.7,10.9,population aged 15-64,usage_ms_q1
+MOZ,Mozambique,8.9,9.7,10.9,population aged 15-64,usage_ms_q1
+GUF,French Guiana,8.3,9.0,10.3,population aged 15-64,usage_ms_q1
+GUY,Guyana,8.3,9.0,10.3,population aged 15-64,usage_ms_q1
+SUR,Suriname,8.3,9.0,10.3,population aged 15-64,usage_ms_q1
+VEN,Venezuela,8.3,9.0,10.3,population aged 15-64,usage_ms_q1
+BEN,Benin,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+BFA,Burkina Faso,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+GHA,Ghana,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+GIN,Guinea,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+GNB,Guinea-Bissau,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+LBR,Liberia,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+MLI,Mali,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+MRT,Mauritania,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+NER,Niger,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+NGA,Nigeria,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+SLE,Sierra Leone,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+TGO,Togo,8.7,9.3,10.1,population aged 15-64,usage_ms_q1
+MMR,Myanmar,8.4,9.1,10.0,population aged 15-64,usage_ms_q1
+LSO,Lesotho,8.8,9.1,9.8,population aged 15-64,usage_ms_q1
+BLR,Belarus,7.6,8.4,9.6,population aged 15-64,usage_ms_q1
+KGZ,Kyrgyzstan,7.6,8.2,9.5,population aged 15-64,usage_ms_q1
+RUS,Russia,7.6,8.0,9.5,population aged 15-64,usage_ms_q1
+UKR,Ukraine,9.1,9.0,9.4,population aged 15-64,usage_ms_q1
+KEN,Kenya,7.8,8.1,8.7,population aged 15-64,usage_ms_q1
+CMR,Cameroon,7.0,7.8,8.7,population aged 15-64,usage_ms_q1
+CAF,Central African Republic,7.0,7.8,8.7,population aged 15-64,usage_ms_q1
+TCD,Chad,7.0,7.8,8.7,population aged 15-64,usage_ms_q1
+COG,Congo,7.0,7.8,8.7,population aged 15-64,usage_ms_q1
+COD,Democratic Republic Of The Congo,7.0,7.8,8.7,population aged 15-64,usage_ms_q1
+ZWE,Zimbabwe,6.9,7.6,8.5,population aged 15-64,usage_ms_q1
+HTI,Haiti,7.1,7.6,8.5,population aged 15-64,usage_ms_q1
+LAO,Laos,6.0,6.7,7.8,population aged 15-64,usage_ms_q1
+BGD,Bangladesh,6.5,7.1,7.8,population aged 15-64,usage_ms_q1
+PNG,Papua New Guinea,7.2,7.3,7.7,population aged 15-64,usage_ms_q1
+BDI,Burundi,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+ERI,Eritrea,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+ETH,Ethiopia,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+SOM,Somalia,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+SSD,South Sudan,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+SDN,Sudan,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+TZA,Tanzania,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+UGA,Uganda,6.4,6.8,7.6,population aged 15-64,usage_ms_q1
+SYR,Syria,6.7,7.1,7.5,population aged 15-64,usage_ms_q1
+ARM,Armenia,6.2,6.6,7.4,population aged 15-64,usage_ms_q1
+LKA,Sri Lanka,6.2,6.6,7.3,population aged 15-64,usage_ms_q1
+RWA,Rwanda,6.0,6.3,7.2,population aged 15-64,usage_ms_q1
+UZB,Uzbekistan,5.7,6.3,7.2,population aged 15-64,usage_ms_q1
+CUB,Cuba,5.7,6.1,6.7,population aged 15-64,usage_ms_q1
+AFG,Afghanistan,5.1,5.6,6.1,population aged 15-64,usage_ms_q1
+TJK,Tajikistan,5.1,5.6,6.1,population aged 15-64,usage_ms_q1
+TKM,Turkmenistan,5.1,5.6,6.1,population aged 15-64,usage_ms_q1
+KHM,Cambodia,4.6,5.1,5.7,population aged 15-64,usage_ms_q1

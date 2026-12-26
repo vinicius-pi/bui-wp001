@@ -1,0 +1,32 @@
+claim,value,unit,date,direction,source_id,quote
+OpenAI lost money on ChatGPT Pro ($200/mo) because usage exceeded expectation (CEO statement; no amount given),200,USD/month plan price,2025-01-05,supports_labs,canonB_altman,we are currently losing money on openai pro subscriptions!
+"One Claude user consumed tens of thousands in model usage on a $200 plan (usage value, not stated as cost to Anthropic)",tens of thousands,USD model usage,2025-07-28,supports_labs,canonB_weekly,one user consumed tens of thousands in model usage on a $200 plan.
+"New weekly limits expected to affect under this share of subscribers, so extreme users are a small tail",5,% of subscribers (upper bound),2025-07-28,neutral,canonB_weekly,apply to less than 5% of subscribers based on current usage
+Anthropic cited account sharing and reselling access among reasons for limits (secondary),NA,qualitative,2025-07,supports_labs,canonB_tessl,policy violations such as account sharing and reselling access
+"GitHub moved all Copilot plans to token-based billing, calling premium-request pricing unsustainable",2026-06-01,effective date,2026-04-27,supports_labs,canonB_ghc,the current premium request model is no longer sustainable
+Cursor moved Pro to $20 of included frontier usage at API pricing,20,USD/month usage pool,2025-07-04,supports_labs,canonB_cursor,$20 of frontier model usage per month at API pricing
+"OpenAI gross margin 2025, reported (internal target 46%)",33,% gross margin,2025,supports_labs,canonB_oaimargin,OpenAI's gross margin was about 33% in 2025
+"OpenAI inference cost 2025, reported",8.4,USD billion,2025,supports_labs,canonB_oaimargin,with inference costs of about $8.4 billion
+"OpenAI inference spend on Azure Jan-Sep 2025 (leaked documents, unverified)",8.67,USD billion,2025-09-30,supports_labs,canonB_zitron,OpenAI had spent $8.67 billion on inference.
+"OpenAI compute margin on paying users as of Oct 2025, reported",70,% compute margin,2025-10,supports_critics,canonB_fortunecm,"compute margins reached 70%, up from 52% at the end of 2024"
+Anthropic implied gross margin H1 2025 (calculated from S-1),12,% implied gross margin,2025-06-30,supports_labs,canonB_s1fool,up from 12% a year earlier
+Anthropic implied gross margin H1 2026 (calculated from S-1),85,% implied gross margin,2026-06-30,supports_critics,canonB_s1fool,imply a gross margin of 85%
+Anthropic implied gross margin Jan-Sep 2026 (calculated from S-1/A note; not a reported line),85.5,% implied gross margin,2026-09-30,supports_critics,canonB_s1wolf,implies a gross margin of about 85.5%
+"Anthropic total compute and infrastructure expense incl. training, Jan-Sep 2026",57,% of revenue,2026-09-30,neutral,canonB_s1wolf,"was 57% of revenue for the nine months ended September 30, 2026"
+"Microsoft capex (cash PP&E), FY ended 2026-06-30, all purposes not GPU-only",115.948,USD billion,2026-06-30,supports_labs,canonB_sec_msft,XBRL concept PaymentsToAcquirePropertyPlantAndEquipment 2025-07-01..2026-06-30
+"Alphabet capex, 9 months to 2026-09-30, all purposes",131.953,USD billion,2026-09-30,supports_labs,canonB_sec_goog,XBRL concept PaymentsToAcquirePropertyPlantAndEquipment 2026-01-01..2026-09-30
+"Amazon purchases of productive assets, 9 months to 2026-09-30, includes non-AI",175.67,USD billion,2026-09-30,supports_labs,canonB_sec_amzn,XBRL concept PaymentsToAcquireProductiveAssets 2026-01-01..2026-09-30
+"Meta capex, 9 months to 2026-09-30, all purposes",83.055,USD billion,2026-09-30,supports_labs,canonB_sec_meta,XBRL concept PaymentsToAcquirePropertyPlantAndEquipment 2026-01-01..2026-09-30
+"Oracle capex, 6 months to 2026-11-30, all purposes",59.324,USD billion,2026-11-30,supports_labs,canonB_sec_orcl,XBRL concept PaymentsToAcquirePropertyPlantAndEquipment 2026-06-01..2026-11-30
+Three labs made over this many Claude exchanges via fraudulent accounts (vendor allegation),16,million exchanges,2026-02-23,supports_labs,canonB_distill,over 16 million exchanges with Claude
+Fraudulent accounts in those campaigns (vendor allegation),24000,accounts,2026-02-23,supports_labs,canonB_distill,"approximately 24,000 fraudulent accounts"
+One proxy network managed over this many fraudulent accounts at once,20000,accounts,2026-02-23,supports_labs,canonB_distill,"a single proxy network managed more than 20,000 fraudulent accounts simultaneously"
+OpenAI alleges DeepSeek employees used obfuscated third-party routers to evade access restrictions,NA,qualitative,2026-02-12,supports_labs,canonB_oaimemo,through obfuscated third-party routers
+"Anthropic bans resale/proxy access, including via consumer subscriptions",NA,terms,2026,supports_labs,canonB_aup,"Resell, proxy, or otherwise provide access to Claude through unauthorized means"
+Anthropic consumer terms ban account sharing,NA,terms,2026-12-25,supports_labs,canonB_terms,You may not share your Account login information
+OpenAI may block accounts accessing from unsupported countries,NA,terms,2026-12-25,neutral,canonB_oaisc,may result in your account being blocked or suspended
+Steam tightened pricing rules after VPN abuse of regional prices (non-AI precedent),2020-07,date,2020-07-30,supports_labs,canonB_steam2020,abuse from users exploiting regional price-differences via VPN
+"Steam moved Argentina and Turkey to USD pricing; stated reason is exchange-rate volatility, NOT VPN abuse",25,countries in regionalized USD pricing,2023-11-20,neutral,canonB_steam,regionalized USD pricing
+Google enforces signup-country checks on YouTube Premium (non-AI precedent),NA,qualitative,2024-06-21,supports_labs,canonB_yt,we have systems in place to determine the country of our users
+"OpenAI already sells a cheaper India-only tier (Plus was 1,999 rupees)",399,INR/month,2025-08-19,supports_labs,canonB_go,priced at 399 rupees ($4.57) per month
+"App Store region arbitrage for AI subscriptions is openly advertised, but the gap can reverse (interested seller source)",NA,qualitative,2026-10,neutral,canonB_asp,Claude Pro and Max in Nigeria cost more than in the US

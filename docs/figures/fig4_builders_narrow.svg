@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 1124" width="374" height="1124" role="img" aria-label="Builders: price requests and Chinese model use" font-family="Helvetica Neue, Arial, sans-serif"><title>Builders: price requests and Chinese model use</title><desc>The first panel compares requests for lower prices by last AI use. The second shows Chinese model use against the share of pay needed for Plus.</desc><rect width="374" height="1124" fill="white"/>
+<text x="1.0" y="22.0" text-anchor="start" font-size="22" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-weight="bold">Who asks for lower prices?</text>
+<text x="1.0" y="47.0" text-anchor="start" font-size="14" fill="#625d51" >Share of Anthropic interviewees by last AI use</text>
+<circle cx="7.0" cy="71.0" r="5" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"></circle>
+<text x="20.0" y="76.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Software</text>
+<circle cx="118.0" cy="71.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"></circle>
+<text x="131.0" y="76.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Other uses</text>
+<line x1="117.0" y1="99.0" x2="117.0" y2="563.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="117.0" y="584.0" text-anchor="middle" font-size="13" fill="#625d51" >0%</text>
+<line x1="195.7" y1="99.0" x2="195.7" y2="563.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="195.7" y="584.0" text-anchor="middle" font-size="13" fill="#625d51" >10%</text>
+<line x1="274.3" y1="99.0" x2="274.3" y2="563.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="274.3" y="584.0" text-anchor="middle" font-size="13" fill="#625d51" >20%</text>
+<line x1="353.0" y1="99.0" x2="353.0" y2="563.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="353.0" y="584.0" text-anchor="middle" font-size="13" fill="#625d51" >30%</text>
+<text x="1.0" y="116.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Morocco</text>
+<line x1="277.5" y1="111.0" x2="267.7" y2="111.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="277.5" cy="111.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Morocco others 20.4%</title></circle>
+<circle cx="267.7" cy="111.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Morocco builders 19.2%</title></circle>
+<text x="1.0" y="137.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Nigeria</text>
+<line x1="259.1" y1="132.0" x2="297.2" y2="132.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="259.1" cy="132.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Nigeria others 18.1%</title></circle>
+<circle cx="297.2" cy="132.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nigeria builders 22.9%</title></circle>
+<text x="1.0" y="158.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Egypt</text>
+<line x1="248.9" y1="153.0" x2="319.7" y2="153.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="248.9" cy="153.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Egypt others 16.8%</title></circle>
+<circle cx="319.7" cy="153.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Egypt builders 25.8%</title></circle>
+<text x="1.0" y="179.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Kenya</text>
+<line x1="246.3" y1="174.0" x2="288.6" y2="174.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="246.3" cy="174.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Kenya others 16.4%</title></circle>
+<circle cx="288.6" cy="174.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya builders 21.8%</title></circle>
+<text x="1.0" y="200.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Ethiopia</text>
+<line x1="244.7" y1="195.0" x2="320.4" y2="195.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="244.7" cy="195.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Ethiopia others 16.2%</title></circle>
+<circle cx="320.4" cy="195.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ethiopia builders 25.9%</title></circle>
+<text x="1.0" y="221.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Pakistan</text>
+<line x1="239.9" y1="216.0" x2="284.4" y2="216.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="239.9" cy="216.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Pakistan others 15.6%</title></circle>
+<circle cx="284.4" cy="216.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Pakistan builders 21.3%</title></circle>
+<text x="1.0" y="242.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Nepal</text>
+<line x1="230.6" y1="237.0" x2="296.6" y2="237.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="230.6" cy="237.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Nepal others 14.4%</title></circle>
+<circle cx="296.6" cy="237.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nepal builders 22.8%</title></circle>
+<text x="1.0" y="263.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">India</text>
+<line x1="223.3" y1="258.0" x2="248.6" y2="258.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="223.3" cy="258.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>India others 13.5%</title></circle>
+<circle cx="248.6" cy="258.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>India builders 16.7%</title></circle>
+<text x="1.0" y="284.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Vietnam</text>
+<line x1="222.8" y1="279.0" x2="267.1" y2="279.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="222.8" cy="279.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Vietnam others 13.4%</title></circle>
+<circle cx="267.1" cy="279.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Vietnam builders 19.1%</title></circle>
+<text x="1.0" y="305.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Peru</text>
+<line x1="221.0" y1="300.0" x2="248.4" y2="300.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="221.0" cy="300.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Peru others 13.2%</title></circle>
+<circle cx="248.4" cy="300.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Peru builders 16.7%</title></circle>
+<text x="1.0" y="326.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Turkey</text>
+<line x1="216.6" y1="321.0" x2="237.8" y2="321.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="216.6" cy="321.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Turkey others 12.7%</title></circle>
+<circle cx="237.8" cy="321.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Turkey builders 15.4%</title></circle>
+<text x="1.0" y="347.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Brazil</text>
+<line x1="210.2" y1="342.0" x2="248.0" y2="342.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="210.2" cy="342.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Brazil others 11.8%</title></circle>
+<circle cx="248.0" cy="342.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Brazil builders 16.7%</title></circle>
+<text x="1.0" y="368.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Indonesia</text>
+<line x1="208.6" y1="363.0" x2="269.2" y2="363.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="208.6" cy="363.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Indonesia others 11.6%</title></circle>
+<circle cx="269.2" cy="363.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Indonesia builders 19.4%</title></circle>
+<text x="1.0" y="389.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">South Africa</text>
+<line x1="205.3" y1="384.0" x2="215.5" y2="384.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="205.3" cy="384.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>South Africa others 11.2%</title></circle>
+<circle cx="215.5" cy="384.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Africa builders 12.5%</title></circle>
+<text x="1.0" y="410.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Saudi Arabia</text>
+<line x1="203.7" y1="405.0" x2="276.2" y2="405.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="203.7" cy="405.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Saudi Arabia others 11.0%</title></circle>
+<circle cx="276.2" cy="405.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Saudi Arabia builders 20.2%</title></circle>
+<text x="1.0" y="431.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Colombia</text>
+<line x1="193.6" y1="426.0" x2="226.7" y2="426.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="193.6" cy="426.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Colombia others 9.7%</title></circle>
+<circle cx="226.7" cy="426.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Colombia builders 13.9%</title></circle>
+<text x="1.0" y="452.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Mexico</text>
+<line x1="188.7" y1="447.0" x2="216.9" y2="447.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="188.7" cy="447.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Mexico others 9.1%</title></circle>
+<circle cx="216.9" cy="447.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico builders 12.7%</title></circle>
+<text x="1.0" y="473.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Argentina</text>
+<line x1="185.6" y1="468.0" x2="198.6" y2="468.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="185.6" cy="468.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Argentina others 8.7%</title></circle>
+<circle cx="198.6" cy="468.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Argentina builders 10.4%</title></circle>
+<text x="1.0" y="494.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Singapore</text>
+<line x1="185.0" y1="489.0" x2="192.2" y2="489.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="185.0" cy="489.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Singapore others 8.6%</title></circle>
+<circle cx="192.2" cy="489.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Singapore builders 9.6%</title></circle>
+<text x="1.0" y="515.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Germany</text>
+<line x1="166.1" y1="510.0" x2="192.9" y2="510.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="166.1" cy="510.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>Germany others 6.2%</title></circle>
+<circle cx="192.9" cy="510.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>Germany builders 9.6%</title></circle>
+<text x="1.0" y="536.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">UK</text>
+<line x1="158.8" y1="531.0" x2="182.1" y2="531.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="158.8" cy="531.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>UK others 5.3%</title></circle>
+<circle cx="182.1" cy="531.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>UK builders 8.3%</title></circle>
+<text x="1.0" y="557.0" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">United States</text>
+<line x1="152.9" y1="552.0" x2="172.9" y2="552.0" stroke="#625d51" stroke-width="1.4"/>
+<circle cx="152.9" cy="552.0" r="4.1" fill="white" stroke="#29261f" stroke-width="1.8"><title>United States others 4.6%</title></circle>
+<circle cx="172.9" cy="552.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States builders 7.1%</title></circle>
+<text x="1.0" y="635.0" text-anchor="start" font-size="22" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-weight="bold">Use of Chinese models</text>
+<text x="1.0" y="660.0" text-anchor="start" font-size="14" fill="#625d51" >Share using at least one Chinese model vendor</text>
+<text x="1.0" y="681.0" text-anchor="start" font-size="14" fill="#625d51" >Developers in 53 countries, one dot per country.</text>
+<line x1="43.0" y1="990.0" x2="349.0" y2="990.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="34.0" y="994.0" text-anchor="end" font-size="13" fill="#625d51" >0%</text>
+<line x1="43.0" y1="910.9" x2="349.0" y2="910.9" stroke="#d8d2c4" stroke-width="1"/>
+<text x="34.0" y="914.9" text-anchor="end" font-size="13" fill="#625d51" >20%</text>
+<line x1="43.0" y1="831.7" x2="349.0" y2="831.7" stroke="#d8d2c4" stroke-width="1"/>
+<text x="34.0" y="835.7" text-anchor="end" font-size="13" fill="#625d51" >40%</text>
+<line x1="43.0" y1="752.6" x2="349.0" y2="752.6" stroke="#d8d2c4" stroke-width="1"/>
+<text x="34.0" y="756.6" text-anchor="end" font-size="13" fill="#625d51" >60%</text>
+<line x1="43.0" y1="990.0" x2="349.0" y2="990.0" stroke="#625d51" stroke-width="1"/>
+<line x1="43.0" y1="990.0" x2="43.0" y2="995.0" stroke="#625d51" stroke-width="1"/>
+<text x="43.0" y="1011.0" text-anchor="middle" font-size="13" fill="#625d51" >0.1%</text>
+<line x1="196.0" y1="990.0" x2="196.0" y2="995.0" stroke="#625d51" stroke-width="1"/>
+<text x="196.0" y="1011.0" text-anchor="middle" font-size="13" fill="#625d51" >1%</text>
+<line x1="349.0" y1="990.0" x2="349.0" y2="995.0" stroke="#625d51" stroke-width="1"/>
+<text x="349.0" y="1011.0" text-anchor="middle" font-size="13" fill="#625d51" >10%</text>
+<circle cx="141.1" cy="820.4" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>UAE: 43% of 28</title></circle>
+<circle cx="162.1" cy="894.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Argentina: 24% of 62</title></circle>
+<circle cx="133.9" cy="919.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Austria: 18% of 146</title></circle>
+<circle cx="100.3" cy="906.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Australia: 21% of 283</title></circle>
+<circle cx="279.2" cy="730.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Bangladesh: 66% of 35</title></circle>
+<circle cx="144.2" cy="883.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Belgium: 27% of 138</title></circle>
+<circle cx="161.0" cy="836.7" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Bulgaria: 39% of 80</title></circle>
+<circle cx="177.7" cy="829.4" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Brazil: 41% of 207</title></circle>
+<circle cx="98.4" cy="909.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Canada: 20% of 500</title></circle>
+<circle cx="91.6" cy="876.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Switzerland: 29% of 203</title></circle>
+<circle cx="170.0" cy="858.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Chile: 33% of 30</title></circle>
+<circle cx="193.5" cy="875.7" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Colombia: 29% of 45</title></circle>
+<circle cx="147.5" cy="904.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Czechia: 22% of 172</title></circle>
+<circle cx="129.3" cy="900.2" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Germany: 23% of 1194</title></circle>
+<circle cx="118.5" cy="930.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Denmark: 15% of 99</title></circle>
+<circle cx="247.4" cy="792.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Egypt: 50% of 28</title></circle>
+<circle cx="151.2" cy="875.4" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Spain: 29% of 252</title></circle>
+<circle cx="136.3" cy="932.8" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Finland: 14% of 83</title></circle>
+<circle cx="150.0" cy="900.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>France: 23% of 419</title></circle>
+<circle cx="124.2" cy="930.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>UK: 15% of 706</title></circle>
+<circle cx="173.9" cy="879.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Greece: 28% of 82</title></circle>
+<circle cx="167.9" cy="843.4" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Croatia: 37% of 27</title></circle>
+<circle cx="170.7" cy="903.6" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Hungary: 22% of 87</title></circle>
+<circle cx="277.8" cy="759.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Indonesia: 58% of 43</title></circle>
+<circle cx="110.6" cy="916.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ireland: 19% of 75</title></circle>
+<circle cx="86.4" cy="912.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Israel: 20% of 97</title></circle>
+<circle cx="217.8" cy="865.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>India: 32% of 545</title></circle>
+<circle cx="167.9" cy="886.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Italy: 26% of 259</title></circle>
+<circle cx="133.1" cy="921.6" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Japan: 17% of 81</title></circle>
+<circle cx="225.1" cy="755.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya: 59% of 27</title></circle>
+<circle cx="144.2" cy="946.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Lithuania: 11% of 36</title></circle>
+<circle cx="158.6" cy="946.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Latvia: 11% of 27</title></circle>
+<circle cx="186.3" cy="832.7" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico: 40% of 78</title></circle>
+<circle cx="326.8" cy="801.6" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Nigeria: 48% of 84</title></circle>
+<circle cx="133.7" cy="906.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Netherlands: 21% of 312</title></circle>
+<circle cx="124.5" cy="929.8" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Norway: 15% of 92</title></circle>
+<circle cx="121.1" cy="917.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>New Zealand: 18% of 98</title></circle>
+<circle cx="215.6" cy="876.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Philippines: 29% of 35</title></circle>
+<circle cx="266.1" cy="802.2" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Pakistan: 47% of 59</title></circle>
+<circle cx="153.3" cy="892.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Poland: 25% of 312</title></circle>
+<circle cx="155.2" cy="880.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Portugal: 28% of 101</title></circle>
+<circle cx="147.7" cy="880.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Romania: 28% of 90</title></circle>
+<circle cx="185.1" cy="844.2" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Serbia: 37% of 38</title></circle>
+<circle cx="139.4" cy="942.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Sweden: 12% of 223</title></circle>
+<circle cx="108.5" cy="858.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Singapore: 33% of 33</title></circle>
+<circle cx="154.5" cy="854.0" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Slovenia: 34% of 32</title></circle>
+<circle cx="166.0" cy="885.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Slovakia: 26% of 53</title></circle>
+<circle cx="158.3" cy="837.8" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Thailand: 38% of 26</title></circle>
+<circle cx="198.3" cy="828.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Turkey: 41% of 66</title></circle>
+<circle cx="181.2" cy="919.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Ukraine: 18% of 254</title></circle>
+<circle cx="74.2" cy="919.2" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States: 18% of 2721</title></circle>
+<circle cx="243.0" cy="878.7" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Vietnam: 28% of 32</title></circle>
+<circle cx="161.0" cy="915.1" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Africa: 19% of 74</title></circle>
+<text x="238.4" y="796.1" text-anchor="end" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">Egypt</text>
+<text x="124.2" y="950.0" text-anchor="middle" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">UK</text>
+<text x="277.8" y="749.9" text-anchor="middle" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">Indonesia</text>
+<text x="226.8" y="869.1" text-anchor="start" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">India</text>
+<text x="216.1" y="759.5" text-anchor="end" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">Kenya</text>
+<text x="317.8" y="805.6" text-anchor="end" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">Nigeria</text>
+<text x="243.0" y="898.7" text-anchor="middle" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-style="italic" stroke="white" stroke-width="3" paint-order="stroke">Vietnam</text>
+<text x="185.0" y="1037.0" text-anchor="middle" font-size="14" fill="#29261f" font-family="Georgia, Times New Roman, serif">Plus as a share of monthly developer pay (log scale)</text>
+<line x1="1.0" y1="1058.0" x2="373.0" y2="1058.0" stroke="#d8d2c4" stroke-width="1"/>
+<text x="1.0" y="1080.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">Anthropic public interviews with at least 50 people per</text>
+<text x="1.0" y="1098.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">group in each country. Stack Overflow Developer Survey</text>
+<text x="1.0" y="1116.0" text-anchor="start" font-size="13" fill="#625d51" font-family="Helvetica Neue, Arial, sans-serif">2026, at least 25 responses per country. OpenAI prices.</text>
+</svg>

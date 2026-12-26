@@ -1,0 +1,302 @@
+{
+ "sources": [
+  {
+   "id": "tok_udhr",
+   "title": "UDHR in Unicode (XML files, unicode-org/udhr)",
+   "author_org": "Unicode Consortium",
+   "date_published": "NA",
+   "url": "https://raw.githubusercontent.com/unicode-org/udhr/main/data/udhr/udhr_eng.xml",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "tokenizer.csv parallel text, Articles 1-30 <para> only; files udhr_<key>.xml",
+   "key_quote": "<udhr iso639-3='eng' ... n='English' dir='ltr' iso15924='Latn'>"
+  },
+  {
+   "id": "tok_flores",
+   "title": "FLORES-200 dataset (flores200_dataset.tar.gz), dev+devtest",
+   "author_org": "Meta AI / NLLB",
+   "date_published": "2022",
+   "url": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "tokenizer.csv parallel text, 2009 sentences/language",
+   "key_quote": "dev/ and devtest/ contains the sentences in same order for each language."
+  },
+  {
+   "id": "tok_tiktoken",
+   "title": "tiktoken 0.12.0 encodings cl100k_base, o200k_base, o200k_harmony (installed locally)",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://github.com/openai/tiktoken",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "token counts",
+   "key_quote": "list_encoding_names() includes cl100k_base, o200k_base, o200k_harmony"
+  },
+  {
+   "id": "tok_qwen",
+   "title": "Qwen3-8B tokenizer.json",
+   "author_org": "Qwen",
+   "date_published": "NA",
+   "url": "https://huggingface.co/Qwen/Qwen3-8B/resolve/main/tokenizer.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "token counts (qwen3-8b rows)",
+   "key_quote": "\"normalizer\": {\"type\": \"NFC\"}; model type BPE"
+  },
+  {
+   "id": "tok_deepseek",
+   "title": "DeepSeek-V3 tokenizer.json",
+   "author_org": "DeepSeek",
+   "date_published": "NA",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3/resolve/main/tokenizer.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "token counts (deepseek-v3 rows)",
+   "key_quote": "model type BPE; three Split pretokenizers then ByteLevel"
+  },
+  {
+   "id": "tok_petrov",
+   "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+   "author_org": "Petrov, La Malfa, Torr, Bibi (Oxford)",
+   "date_published": "2023-05-17",
+   "url": "https://arxiv.org/pdf/2305.15425",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "differences up to 15 times in some cases"
+  },
+  {
+   "id": "tok_ahia",
+   "title": "Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models",
+   "author_org": "Ahia et al.",
+   "date_published": "2023-05-23",
+   "url": "https://arxiv.org/html/2305.13707",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "we see close to a 5x increase in cost compared to English"
+  },
+  {
+   "id": "tok_parity",
+   "title": "Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization (v3 2026-07-02)",
+   "author_org": "Foroutan, Meister, Paul, Niklaus et al.",
+   "date_published": "2025-08",
+   "url": "https://arxiv.org/html/2508.04796",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "reduces tokenization inequality ... by up to 89% relative to Classical BPE"
+  },
+  {
+   "id": "tok_arnett",
+   "title": "Explaining and Mitigating Crosslingual Tokenizer Inequities",
+   "author_org": "Arnett, Chang, Biderman, Bergen",
+   "date_published": "2025-10-24",
+   "url": "https://arxiv.org/html/2510.21909",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "intervening on the vocabulary size or the pre-tokenizer significantly reduces crosslingual token premium effects."
+  },
+  {
+   "id": "tok_shani",
+   "title": "The Roots of Performance Disparity in Multilingual Language Models (v3 2026-04-10, survey)",
+   "author_org": "Shani, Reif, Roll, Jurafsky et al.",
+   "date_published": "2026-01",
+   "url": "https://arxiv.org/html/2601.07220",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature (byte-level models)",
+   "key_quote": "byte premiums still lengthen sequences even for tokenizer-free models"
+  },
+  {
+   "id": "tok_tea",
+   "title": "Measuring the Tokenization Premium: A Cost Audit for Underserved Language Communities (preprint)",
+   "author_org": "Roy, Roy, Patel",
+   "date_published": "2026-08-10",
+   "url": "https://arxiv.org/html/2608.09046",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "Yoruba, despite using Latin script, shows the highest GPT-4o penalty at 2.37x"
+  },
+  {
+   "id": "tok_camara",
+   "title": "Inherited Weights: Measuring the Tokenization Premium and the Sovereignty Cost... (single-author company preprint, not peer reviewed)",
+   "author_org": "Paulo Camara, LUA Vision",
+   "date_published": "2026-09-22",
+   "url": "https://arxiv.org/pdf/2611.13441",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "literature",
+   "key_quote": "Premiums reach 10x for Amharic in older tokenizers and remain at 6.8x in the newest commercial one"
+  },
+  {
+   "id": "tok_bolmo",
+   "title": "Bolmo (byte-level models) announcement",
+   "author_org": "Ai2",
+   "date_published": "2025-12-15",
+   "url": "https://allenai.org/blog/bolmo",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "byte-level models",
+   "key_quote": "Bolmo decodes at around 125 bytes per second"
+  },
+  {
+   "id": "tok_claude_pricing",
+   "title": "Pricing",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Claude tokenizer",
+   "key_quote": "Claude 4.7 and later models and Claude Mythos Preview use a newer tokenizer ... This tokenizer produces approximately 30% more tokens for the same text."
+  },
+  {
+   "id": "tok_claude_count",
+   "title": "Token counting",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Claude tokenizer",
+   "key_quote": "The same input text produces approximately 30 percent more tokens than on earlier models. The exact increase depends on the content and workload shape."
+  },
+  {
+   "id": "tok_claude_multi",
+   "title": "Multilingual support",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/multilingual-support",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "checked for multilingual token counts: none given (accuracy table only)",
+   "key_quote": "Claude demonstrates robust multilingual capabilities"
+  },
+  {
+   "id": "tok_claude_limits",
+   "title": "How do usage and length limits work?",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "usage-limit metering",
+   "key_quote": "Your usage is affected by several factors, including the length and complexity of your conversations, ... Higher effort uses more tokens."
+  },
+  {
+   "id": "tok_claude_code_limits",
+   "title": "Use Claude Code with your Pro, Max, or Ultra plan",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "shared limits",
+   "key_quote": "These limits are shared across Claude and Claude Code"
+  },
+  {
+   "id": "tok_openai_limits",
+   "title": "Understanding ChatGPT and Codex shared usage limits",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "usage-limit metering",
+   "key_quote": "Your usage for ChatGPT and Codex will be measured in tokens, the units of information a model processes and generates."
+  },
+  {
+   "id": "tok_openai_pricing",
+   "title": "Codex / ChatGPT pricing",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://learn.chatgpt.com/docs/pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "usage-limit metering",
+   "key_quote": "Model choice, context, reasoning, tool use, retrieval, and caching all affect usage"
+  },
+  {
+   "id": "tok_openai_ratecard",
+   "title": "ChatGPT/Codex rate card",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://help.openai.com/en/articles/20001106-codex-rate-card",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "per-token credits",
+   "key_quote": "multiply the token count for each applicable category by its listed rate, add the results, and divide by 1 million."
+  }
+ ],
+ "gaps": [
+  {
+   "item": "Claude token counts per language",
+   "reason": "Tokenizer not public offline; docs give only an overall ~30% increase for the newer tokenizer, no per-language figures; no API key used, so Claude is absent from tokenizer.csv",
+   "tries": [
+    "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+    "https://platform.claude.com/docs/en/build-with-claude/multilingual-support"
+   ]
+  },
+  {
+   "item": "FLORES+",
+   "reason": "gated (401); FLORES-200 from Meta used instead",
+   "tries": [
+    "https://datasets-server.huggingface.co/rows?dataset=openlanguagedata%2Fflores_plus&config=eng_Latn&split=dev&offset=0&length=1"
+   ]
+  },
+  {
+   "item": "Gemma tokenizer",
+   "reason": "HF returns 401 (login required)",
+   "tries": [
+    "https://huggingface.co/google/gemma-3-4b-it/resolve/main/tokenizer.json"
+   ]
+  },
+  {
+   "item": "Byte-level models: measured per-language compute/quality parity",
+   "reason": "Bolmo announcement gives no cross-language efficiency figures; no primary number on byte-level parity beyond Petrov 2023 and the Shani survey statement",
+   "tries": [
+    "https://allenai.org/blog/bolmo"
+   ]
+  },
+  {
+   "item": "Claude subscription metering unit",
+   "reason": "Support pages list length/model/effort as usage factors but publish no token formula or allowance size",
+   "tries": [
+    "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+    "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan"
+   ]
+  },
+  {
+   "item": "Exact publication dates of OpenAI/Anthropic help pages",
+   "reason": "Pages show only relative 'Updated' stamps or none",
+   "tries": [
+    "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+   ]
+  }
+ ]
+}

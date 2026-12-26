@@ -1,0 +1,230 @@
+iso3,year,metric,n,value_pct,denominator,source_id
+ARG,2024,uses_ai_tools,203,67.49,respondents in country answering this question; professional developers only,devpay_so2024
+BRA,2024,uses_ai_tools,918,67.54,respondents in country answering this question; professional developers only,devpay_so2024
+COL,2024,uses_ai_tools,125,72.0,respondents in country answering this question; professional developers only,devpay_so2024
+DEU,2024,uses_ai_tools,2813,57.13,respondents in country answering this question; professional developers only,devpay_so2024
+EGY,2024,uses_ai_tools,110,80.91,respondents in country answering this question; professional developers only,devpay_so2024
+ETH,2024,uses_ai_tools,24,87.5,respondents in country answering this question; professional developers only,devpay_so2024
+GBR,2024,uses_ai_tools,2075,53.59,respondents in country answering this question; professional developers only,devpay_so2024
+IDN,2024,uses_ai_tools,174,72.41,respondents in country answering this question; professional developers only,devpay_so2024
+IND,2024,uses_ai_tools,2465,68.15,respondents in country answering this question; professional developers only,devpay_so2024
+KEN,2024,uses_ai_tools,60,86.67,respondents in country answering this question; professional developers only,devpay_so2024
+MAR,2024,uses_ai_tools,42,83.33,respondents in country answering this question; professional developers only,devpay_so2024
+MDG,2024,uses_ai_tools,8,87.5,respondents in country answering this question; professional developers only,devpay_so2024
+MEX,2024,uses_ai_tools,241,66.39,respondents in country answering this question; professional developers only,devpay_so2024
+NGA,2024,uses_ai_tools,109,77.06,respondents in country answering this question; professional developers only,devpay_so2024
+NPL,2024,uses_ai_tools,72,79.17,respondents in country answering this question; professional developers only,devpay_so2024
+PAK,2024,uses_ai_tools,233,79.4,respondents in country answering this question; professional developers only,devpay_so2024
+PER,2024,uses_ai_tools,39,76.92,respondents in country answering this question; professional developers only,devpay_so2024
+SAU,2024,uses_ai_tools,28,67.86,respondents in country answering this question; professional developers only,devpay_so2024
+SGP,2024,uses_ai_tools,113,62.83,respondents in country answering this question; professional developers only,devpay_so2024
+TUR,2024,uses_ai_tools,306,71.24,respondents in country answering this question; professional developers only,devpay_so2024
+USA,2024,uses_ai_tools,7188,56.46,respondents in country answering this question; professional developers only,devpay_so2024
+VNM,2024,uses_ai_tools,156,75.64,respondents in country answering this question; professional developers only,devpay_so2024
+ZAF,2024,uses_ai_tools,228,66.67,respondents in country answering this question; professional developers only,devpay_so2024
+ARG,2025,uses_ai_tools,106,84.91,respondents in country answering this question; professional developers only,devpay_so2025
+ARG,2025,uses_ai_tools_daily,106,58.49,respondents in country answering this question; professional developers only,devpay_so2025
+BRA,2025,uses_ai_tools,487,89.12,respondents in country answering this question; professional developers only,devpay_so2025
+BRA,2025,uses_ai_tools_daily,487,59.14,respondents in country answering this question; professional developers only,devpay_so2025
+COL,2025,uses_ai_tools,94,93.62,respondents in country answering this question; professional developers only,devpay_so2025
+COL,2025,uses_ai_tools_daily,94,60.64,respondents in country answering this question; professional developers only,devpay_so2025
+DEU,2025,uses_ai_tools,1865,78.23,respondents in country answering this question; professional developers only,devpay_so2025
+DEU,2025,uses_ai_tools_daily,1865,44.83,respondents in country answering this question; professional developers only,devpay_so2025
+EGY,2025,uses_ai_tools,60,95.0,respondents in country answering this question; professional developers only,devpay_so2025
+EGY,2025,uses_ai_tools_daily,60,88.33,respondents in country answering this question; professional developers only,devpay_so2025
+ETH,2025,uses_ai_tools,8,87.5,respondents in country answering this question; professional developers only,devpay_so2025
+ETH,2025,uses_ai_tools_daily,8,75.0,respondents in country answering this question; professional developers only,devpay_so2025
+GBR,2025,uses_ai_tools,1268,71.29,respondents in country answering this question; professional developers only,devpay_so2025
+GBR,2025,uses_ai_tools_daily,1268,41.17,respondents in country answering this question; professional developers only,devpay_so2025
+IDN,2025,uses_ai_tools,86,89.53,respondents in country answering this question; professional developers only,devpay_so2025
+IDN,2025,uses_ai_tools_daily,86,67.44,respondents in country answering this question; professional developers only,devpay_so2025
+IND,2025,uses_ai_tools,1377,89.76,respondents in country answering this question; professional developers only,devpay_so2025
+IND,2025,uses_ai_tools_daily,1377,64.42,respondents in country answering this question; professional developers only,devpay_so2025
+KEN,2025,uses_ai_tools,40,100.0,respondents in country answering this question; professional developers only,devpay_so2025
+KEN,2025,uses_ai_tools_daily,40,77.5,respondents in country answering this question; professional developers only,devpay_so2025
+MAR,2025,uses_ai_tools,21,95.24,respondents in country answering this question; professional developers only,devpay_so2025
+MAR,2025,uses_ai_tools_daily,21,66.67,respondents in country answering this question; professional developers only,devpay_so2025
+MDG,2025,uses_ai_tools,5,100.0,respondents in country answering this question; professional developers only,devpay_so2025
+MDG,2025,uses_ai_tools_daily,5,40.0,respondents in country answering this question; professional developers only,devpay_so2025
+MEX,2025,uses_ai_tools,162,86.42,respondents in country answering this question; professional developers only,devpay_so2025
+MEX,2025,uses_ai_tools_daily,162,53.09,respondents in country answering this question; professional developers only,devpay_so2025
+NGA,2025,uses_ai_tools,51,98.04,respondents in country answering this question; professional developers only,devpay_so2025
+NGA,2025,uses_ai_tools_daily,51,78.43,respondents in country answering this question; professional developers only,devpay_so2025
+NPL,2025,uses_ai_tools,38,97.37,respondents in country answering this question; professional developers only,devpay_so2025
+NPL,2025,uses_ai_tools_daily,38,84.21,respondents in country answering this question; professional developers only,devpay_so2025
+PAK,2025,uses_ai_tools,117,96.58,respondents in country answering this question; professional developers only,devpay_so2025
+PAK,2025,uses_ai_tools_daily,117,78.63,respondents in country answering this question; professional developers only,devpay_so2025
+PER,2025,uses_ai_tools,25,92.0,respondents in country answering this question; professional developers only,devpay_so2025
+PER,2025,uses_ai_tools_daily,25,64.0,respondents in country answering this question; professional developers only,devpay_so2025
+SAU,2025,uses_ai_tools,19,89.47,respondents in country answering this question; professional developers only,devpay_so2025
+SAU,2025,uses_ai_tools_daily,19,84.21,respondents in country answering this question; professional developers only,devpay_so2025
+SGP,2025,uses_ai_tools,56,89.29,respondents in country answering this question; professional developers only,devpay_so2025
+SGP,2025,uses_ai_tools_daily,56,42.86,respondents in country answering this question; professional developers only,devpay_so2025
+TUR,2025,uses_ai_tools,154,87.01,respondents in country answering this question; professional developers only,devpay_so2025
+TUR,2025,uses_ai_tools_daily,154,64.94,respondents in country answering this question; professional developers only,devpay_so2025
+USA,2025,uses_ai_tools,4419,76.24,respondents in country answering this question; professional developers only,devpay_so2025
+USA,2025,uses_ai_tools_daily,4419,43.38,respondents in country answering this question; professional developers only,devpay_so2025
+VNM,2025,uses_ai_tools,62,96.77,respondents in country answering this question; professional developers only,devpay_so2025
+VNM,2025,uses_ai_tools_daily,62,82.26,respondents in country answering this question; professional developers only,devpay_so2025
+ZAF,2025,uses_ai_tools,148,81.76,respondents in country answering this question; professional developers only,devpay_so2025
+ZAF,2025,uses_ai_tools_daily,148,54.73,respondents in country answering this question; professional developers only,devpay_so2025
+ARG,2026,llm_vendor_anthropic,62,69.35,respondents in country answering this question,devpay_so2026
+ARG,2026,llm_vendor_any_chinese,62,24.19,respondents in country answering this question,devpay_so2026
+ARG,2026,llm_vendor_deepseek,62,20.97,respondents in country answering this question,devpay_so2026
+ARG,2026,llm_vendor_openai,62,72.58,respondents in country answering this question,devpay_so2026
+ARG,2026,switched_tool_any_reason,72,55.56,respondents in country answering this question,devpay_so2026
+ARG,2026,switched_tool_mainly_for_cost,72,11.11,respondents in country answering this question,devpay_so2026
+ARG,2026,uses_ai_tools_at_work,46,95.65,respondents in country answering this question; professional developers only,devpay_so2026
+BRA,2026,llm_vendor_anthropic,207,76.33,respondents in country answering this question,devpay_so2026
+BRA,2026,llm_vendor_any_chinese,207,40.58,respondents in country answering this question,devpay_so2026
+BRA,2026,llm_vendor_deepseek,207,35.27,respondents in country answering this question,devpay_so2026
+BRA,2026,llm_vendor_openai,207,85.02,respondents in country answering this question,devpay_so2026
+BRA,2026,switched_tool_any_reason,244,71.31,respondents in country answering this question,devpay_so2026
+BRA,2026,switched_tool_mainly_for_cost,244,11.48,respondents in country answering this question,devpay_so2026
+BRA,2026,uses_ai_tools_at_work,167,91.02,respondents in country answering this question; professional developers only,devpay_so2026
+COL,2026,llm_vendor_anthropic,45,82.22,respondents in country answering this question,devpay_so2026
+COL,2026,llm_vendor_any_chinese,45,28.89,respondents in country answering this question,devpay_so2026
+COL,2026,llm_vendor_deepseek,45,24.44,respondents in country answering this question,devpay_so2026
+COL,2026,llm_vendor_openai,45,66.67,respondents in country answering this question,devpay_so2026
+COL,2026,switched_tool_any_reason,54,72.22,respondents in country answering this question,devpay_so2026
+COL,2026,switched_tool_mainly_for_cost,54,22.22,respondents in country answering this question,devpay_so2026
+COL,2026,uses_ai_tools_at_work,37,97.3,respondents in country answering this question; professional developers only,devpay_so2026
+DEU,2026,llm_vendor_anthropic,1194,71.27,respondents in country answering this question,devpay_so2026
+DEU,2026,llm_vendor_any_chinese,1194,22.7,respondents in country answering this question,devpay_so2026
+DEU,2026,llm_vendor_deepseek,1194,16.0,respondents in country answering this question,devpay_so2026
+DEU,2026,llm_vendor_openai,1194,77.72,respondents in country answering this question,devpay_so2026
+DEU,2026,switched_tool_any_reason,1260,60.95,respondents in country answering this question,devpay_so2026
+DEU,2026,switched_tool_mainly_for_cost,1260,7.62,respondents in country answering this question,devpay_so2026
+DEU,2026,uses_ai_tools_at_work,1024,87.4,respondents in country answering this question; professional developers only,devpay_so2026
+EGY,2026,llm_vendor_anthropic,28,89.29,respondents in country answering this question,devpay_so2026
+EGY,2026,llm_vendor_any_chinese,28,50.0,respondents in country answering this question,devpay_so2026
+EGY,2026,llm_vendor_deepseek,28,50.0,respondents in country answering this question,devpay_so2026
+EGY,2026,llm_vendor_openai,28,89.29,respondents in country answering this question,devpay_so2026
+EGY,2026,switched_tool_any_reason,33,84.85,respondents in country answering this question,devpay_so2026
+EGY,2026,switched_tool_mainly_for_cost,33,21.21,respondents in country answering this question,devpay_so2026
+EGY,2026,uses_ai_tools_at_work,13,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+ETH,2026,llm_vendor_anthropic,6,50.0,respondents in country answering this question,devpay_so2026
+ETH,2026,llm_vendor_any_chinese,6,33.33,respondents in country answering this question,devpay_so2026
+ETH,2026,llm_vendor_deepseek,6,33.33,respondents in country answering this question,devpay_so2026
+ETH,2026,llm_vendor_openai,6,83.33,respondents in country answering this question,devpay_so2026
+ETH,2026,switched_tool_any_reason,9,100.0,respondents in country answering this question,devpay_so2026
+ETH,2026,switched_tool_mainly_for_cost,9,22.22,respondents in country answering this question,devpay_so2026
+ETH,2026,uses_ai_tools_at_work,3,66.67,respondents in country answering this question; professional developers only,devpay_so2026
+GBR,2026,llm_vendor_anthropic,706,70.11,respondents in country answering this question,devpay_so2026
+GBR,2026,llm_vendor_any_chinese,706,15.16,respondents in country answering this question,devpay_so2026
+GBR,2026,llm_vendor_deepseek,706,11.33,respondents in country answering this question,devpay_so2026
+GBR,2026,llm_vendor_openai,706,68.13,respondents in country answering this question,devpay_so2026
+GBR,2026,switched_tool_any_reason,800,56.12,respondents in country answering this question,devpay_so2026
+GBR,2026,switched_tool_mainly_for_cost,800,7.75,respondents in country answering this question,devpay_so2026
+GBR,2026,uses_ai_tools_at_work,692,80.64,respondents in country answering this question; professional developers only,devpay_so2026
+IDN,2026,llm_vendor_anthropic,43,74.42,respondents in country answering this question,devpay_so2026
+IDN,2026,llm_vendor_any_chinese,43,58.14,respondents in country answering this question,devpay_so2026
+IDN,2026,llm_vendor_deepseek,43,51.16,respondents in country answering this question,devpay_so2026
+IDN,2026,llm_vendor_openai,43,79.07,respondents in country answering this question,devpay_so2026
+IDN,2026,switched_tool_any_reason,62,80.65,respondents in country answering this question,devpay_so2026
+IDN,2026,switched_tool_mainly_for_cost,62,20.97,respondents in country answering this question,devpay_so2026
+IDN,2026,uses_ai_tools_at_work,32,96.88,respondents in country answering this question; professional developers only,devpay_so2026
+IND,2026,llm_vendor_anthropic,545,80.92,respondents in country answering this question,devpay_so2026
+IND,2026,llm_vendor_any_chinese,545,31.56,respondents in country answering this question,devpay_so2026
+IND,2026,llm_vendor_deepseek,545,28.07,respondents in country answering this question,devpay_so2026
+IND,2026,llm_vendor_openai,545,86.61,respondents in country answering this question,devpay_so2026
+IND,2026,switched_tool_any_reason,715,81.26,respondents in country answering this question,devpay_so2026
+IND,2026,switched_tool_mainly_for_cost,715,11.61,respondents in country answering this question,devpay_so2026
+IND,2026,uses_ai_tools_at_work,434,98.39,respondents in country answering this question; professional developers only,devpay_so2026
+KEN,2026,llm_vendor_anthropic,27,77.78,respondents in country answering this question,devpay_so2026
+KEN,2026,llm_vendor_any_chinese,27,59.26,respondents in country answering this question,devpay_so2026
+KEN,2026,llm_vendor_deepseek,27,59.26,respondents in country answering this question,devpay_so2026
+KEN,2026,llm_vendor_openai,27,85.19,respondents in country answering this question,devpay_so2026
+KEN,2026,switched_tool_any_reason,38,84.21,respondents in country answering this question,devpay_so2026
+KEN,2026,switched_tool_mainly_for_cost,38,10.53,respondents in country answering this question,devpay_so2026
+KEN,2026,uses_ai_tools_at_work,14,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+MAR,2026,llm_vendor_anthropic,14,92.86,respondents in country answering this question,devpay_so2026
+MAR,2026,llm_vendor_any_chinese,14,50.0,respondents in country answering this question,devpay_so2026
+MAR,2026,llm_vendor_deepseek,14,50.0,respondents in country answering this question,devpay_so2026
+MAR,2026,llm_vendor_openai,14,100.0,respondents in country answering this question,devpay_so2026
+MAR,2026,switched_tool_any_reason,18,88.89,respondents in country answering this question,devpay_so2026
+MAR,2026,switched_tool_mainly_for_cost,18,11.11,respondents in country answering this question,devpay_so2026
+MAR,2026,uses_ai_tools_at_work,12,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+MDG,2026,llm_vendor_anthropic,2,100.0,respondents in country answering this question,devpay_so2026
+MDG,2026,llm_vendor_any_chinese,2,50.0,respondents in country answering this question,devpay_so2026
+MDG,2026,llm_vendor_deepseek,2,50.0,respondents in country answering this question,devpay_so2026
+MDG,2026,llm_vendor_openai,2,100.0,respondents in country answering this question,devpay_so2026
+MDG,2026,switched_tool_any_reason,4,25.0,respondents in country answering this question,devpay_so2026
+MDG,2026,switched_tool_mainly_for_cost,4,25.0,respondents in country answering this question,devpay_so2026
+MEX,2026,llm_vendor_anthropic,78,65.38,respondents in country answering this question,devpay_so2026
+MEX,2026,llm_vendor_any_chinese,78,39.74,respondents in country answering this question,devpay_so2026
+MEX,2026,llm_vendor_deepseek,78,34.62,respondents in country answering this question,devpay_so2026
+MEX,2026,llm_vendor_openai,78,82.05,respondents in country answering this question,devpay_so2026
+MEX,2026,switched_tool_any_reason,104,74.04,respondents in country answering this question,devpay_so2026
+MEX,2026,switched_tool_mainly_for_cost,104,14.42,respondents in country answering this question,devpay_so2026
+MEX,2026,uses_ai_tools_at_work,65,96.92,respondents in country answering this question; professional developers only,devpay_so2026
+NGA,2026,llm_vendor_anthropic,84,73.81,respondents in country answering this question,devpay_so2026
+NGA,2026,llm_vendor_any_chinese,84,47.62,respondents in country answering this question,devpay_so2026
+NGA,2026,llm_vendor_deepseek,84,41.67,respondents in country answering this question,devpay_so2026
+NGA,2026,llm_vendor_openai,84,84.52,respondents in country answering this question,devpay_so2026
+NGA,2026,switched_tool_any_reason,107,82.24,respondents in country answering this question,devpay_so2026
+NGA,2026,switched_tool_mainly_for_cost,107,8.41,respondents in country answering this question,devpay_so2026
+NGA,2026,uses_ai_tools_at_work,37,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+NPL,2026,llm_vendor_anthropic,14,57.14,respondents in country answering this question,devpay_so2026
+NPL,2026,llm_vendor_any_chinese,14,42.86,respondents in country answering this question,devpay_so2026
+NPL,2026,llm_vendor_deepseek,14,42.86,respondents in country answering this question,devpay_so2026
+NPL,2026,llm_vendor_openai,14,71.43,respondents in country answering this question,devpay_so2026
+NPL,2026,switched_tool_any_reason,16,62.5,respondents in country answering this question,devpay_so2026
+NPL,2026,switched_tool_mainly_for_cost,16,6.25,respondents in country answering this question,devpay_so2026
+NPL,2026,uses_ai_tools_at_work,7,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+PAK,2026,llm_vendor_anthropic,59,62.71,respondents in country answering this question,devpay_so2026
+PAK,2026,llm_vendor_any_chinese,59,47.46,respondents in country answering this question,devpay_so2026
+PAK,2026,llm_vendor_deepseek,59,45.76,respondents in country answering this question,devpay_so2026
+PAK,2026,llm_vendor_openai,59,88.14,respondents in country answering this question,devpay_so2026
+PAK,2026,switched_tool_any_reason,73,91.78,respondents in country answering this question,devpay_so2026
+PAK,2026,switched_tool_mainly_for_cost,73,19.18,respondents in country answering this question,devpay_so2026
+PAK,2026,uses_ai_tools_at_work,42,97.62,respondents in country answering this question; professional developers only,devpay_so2026
+PER,2026,llm_vendor_anthropic,6,83.33,respondents in country answering this question,devpay_so2026
+PER,2026,llm_vendor_any_chinese,6,33.33,respondents in country answering this question,devpay_so2026
+PER,2026,llm_vendor_deepseek,6,16.67,respondents in country answering this question,devpay_so2026
+PER,2026,llm_vendor_openai,6,83.33,respondents in country answering this question,devpay_so2026
+PER,2026,switched_tool_any_reason,11,72.73,respondents in country answering this question,devpay_so2026
+PER,2026,switched_tool_mainly_for_cost,11,0.0,respondents in country answering this question,devpay_so2026
+PER,2026,uses_ai_tools_at_work,2,50.0,respondents in country answering this question; professional developers only,devpay_so2026
+SAU,2026,llm_vendor_anthropic,8,87.5,respondents in country answering this question,devpay_so2026
+SAU,2026,llm_vendor_any_chinese,8,62.5,respondents in country answering this question,devpay_so2026
+SAU,2026,llm_vendor_deepseek,8,62.5,respondents in country answering this question,devpay_so2026
+SAU,2026,llm_vendor_openai,8,62.5,respondents in country answering this question,devpay_so2026
+SAU,2026,switched_tool_any_reason,7,57.14,respondents in country answering this question,devpay_so2026
+SAU,2026,switched_tool_mainly_for_cost,7,0.0,respondents in country answering this question,devpay_so2026
+SAU,2026,uses_ai_tools_at_work,3,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+SGP,2026,llm_vendor_anthropic,33,78.79,respondents in country answering this question,devpay_so2026
+SGP,2026,llm_vendor_any_chinese,33,33.33,respondents in country answering this question,devpay_so2026
+SGP,2026,llm_vendor_deepseek,33,24.24,respondents in country answering this question,devpay_so2026
+SGP,2026,llm_vendor_openai,33,75.76,respondents in country answering this question,devpay_so2026
+SGP,2026,switched_tool_any_reason,35,85.71,respondents in country answering this question,devpay_so2026
+SGP,2026,switched_tool_mainly_for_cost,35,2.86,respondents in country answering this question,devpay_so2026
+SGP,2026,uses_ai_tools_at_work,20,95.0,respondents in country answering this question; professional developers only,devpay_so2026
+TUR,2026,llm_vendor_anthropic,66,74.24,respondents in country answering this question,devpay_so2026
+TUR,2026,llm_vendor_any_chinese,66,40.91,respondents in country answering this question,devpay_so2026
+TUR,2026,llm_vendor_deepseek,66,37.88,respondents in country answering this question,devpay_so2026
+TUR,2026,llm_vendor_openai,66,72.73,respondents in country answering this question,devpay_so2026
+TUR,2026,switched_tool_any_reason,75,73.33,respondents in country answering this question,devpay_so2026
+TUR,2026,switched_tool_mainly_for_cost,75,21.33,respondents in country answering this question,devpay_so2026
+TUR,2026,uses_ai_tools_at_work,49,93.88,respondents in country answering this question; professional developers only,devpay_so2026
+USA,2026,llm_vendor_anthropic,2721,80.93,respondents in country answering this question,devpay_so2026
+USA,2026,llm_vendor_any_chinese,2721,17.9,respondents in country answering this question,devpay_so2026
+USA,2026,llm_vendor_deepseek,2721,12.72,respondents in country answering this question,devpay_so2026
+USA,2026,llm_vendor_openai,2721,73.13,respondents in country answering this question,devpay_so2026
+USA,2026,switched_tool_any_reason,2927,64.84,respondents in country answering this question,devpay_so2026
+USA,2026,switched_tool_mainly_for_cost,2927,8.51,respondents in country answering this question,devpay_so2026
+USA,2026,uses_ai_tools_at_work,2392,84.32,respondents in country answering this question; professional developers only,devpay_so2026
+VNM,2026,llm_vendor_anthropic,32,65.62,respondents in country answering this question,devpay_so2026
+VNM,2026,llm_vendor_any_chinese,32,28.12,respondents in country answering this question,devpay_so2026
+VNM,2026,llm_vendor_deepseek,32,21.88,respondents in country answering this question,devpay_so2026
+VNM,2026,llm_vendor_openai,32,87.5,respondents in country answering this question,devpay_so2026
+VNM,2026,switched_tool_any_reason,43,81.4,respondents in country answering this question,devpay_so2026
+VNM,2026,switched_tool_mainly_for_cost,43,13.95,respondents in country answering this question,devpay_so2026
+VNM,2026,uses_ai_tools_at_work,20,100.0,respondents in country answering this question; professional developers only,devpay_so2026
+ZAF,2026,llm_vendor_anthropic,74,68.92,respondents in country answering this question,devpay_so2026
+ZAF,2026,llm_vendor_any_chinese,74,18.92,respondents in country answering this question,devpay_so2026
+ZAF,2026,llm_vendor_deepseek,74,17.57,respondents in country answering this question,devpay_so2026
+ZAF,2026,llm_vendor_openai,74,70.27,respondents in country answering this question,devpay_so2026
+ZAF,2026,switched_tool_any_reason,88,75.0,respondents in country answering this question,devpay_so2026
+ZAF,2026,switched_tool_mainly_for_cost,88,11.36,respondents in country answering this question,devpay_so2026
+ZAF,2026,uses_ai_tools_at_work,62,93.55,respondents in country answering this question; professional developers only,devpay_so2026

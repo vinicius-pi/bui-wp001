@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-25, before any dataset was fetched in this run",
+ "price_ratio_definition": "PWR = lowest-priced ~$20-class plan (ChatGPT Plus), tax-inclusive where documented, in USD per month / skilled (software developer) monthly wage in USD, nominal",
+ "identification_note": "Because the USD price is nearly uniform, PWR is close to a rescaled inverse wage. PWR and income are therefore nearly collinear by construction. A bivariate association cannot separate a price effect from an income/development effect. Only tax, local-currency price lists and low-cost tiers add independent price variation.",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "claim": "Per-capita Claude usage (AUI) falls as PWR rises",
+   "expected_sign": -1,
+   "role": "primary"
+  },
+  {
+   "id": "H2",
+   "claim": "Share of respondents asking for access / lower prices rises with PWR",
+   "expected_sign": 1,
+   "role": "primary"
+  },
+  {
+   "id": "H3",
+   "claim": "Share of respondents prioritising safety falls as PWR rises",
+   "expected_sign": -1,
+   "role": "primary"
+  },
+  {
+   "id": "H4",
+   "claim": "Coding / technical share of usage rises with PWR (selection of technical users where usage is thin)",
+   "expected_sign": 1,
+   "role": "primary"
+  }
+ ],
+ "test": "Spearman rho with 20,000-draw permutation p (fixed seed), Holm correction across the four primary tests, leave-one-country-out range; then partial Spearman controlling for log GDP per capita, and the same bivariate test with log GDP per capita in place of PWR",
+ "kill_rules": [
+  "If GDP per capita predicts the outcome as well as or better than PWR, the paper must say price is not separately identified",
+  "If the Holm-adjusted p exceeds 0.05 the hypothesis is reported as not supported",
+  "If a needed variable is unavailable at country level, the hypothesis is reported as untested, not proxied silently"
+ ],
+ "addendum_exploratory": {
+  "written": "2026-12-25, after collection of the Anthropic data and prices, before the regressions below were run. I had already seen the published income gradient for safety and cost requests and the raw software/non-software split for 23 countries, so E2 is confirmatory of nothing: it is exploratory.",
+  "E1": "Wide cross-section (all countries with survey, checkout price and GDP data): share asking for access mainly because of cost, on log GDP per capita and log tax-inclusive USD price of ChatGPT Plus and of ChatGPT Go. Question: does price add anything once income is held fixed? HC1 standard errors.",
+  "E2": "Within-country: do respondents whose last use was software ask for lower prices more often? Mantel-Haenszel risk difference stratified by country.",
+  "E3": "Within-country: are asking for lower prices and asking for safer AI substitutes among individuals? Mantel-Haenszel odds ratio stratified by country.",
+  "E4": "Wide versions of H1-H4 using price / monthly GDP per capita, with the same GDP-only comparison.",
+  "E5": "Added after E1-E4: 12-month change in Claude usage index against PWR (a level variable that barely moved).",
+  "E6": "Added after E1-E4: Chinese-vendor use and cost-driven tool switching among developers against PWR; minimum 25 answers per country, with 15 and 40 as robustness.",
+  "E7": "Written before the run: English-language public interviews only. Do respondents who ask for lower prices, or who live in countries with GDP per capita under USD 13,000, mention (a) regional pricing, (b) public provision/subsidy/right to AI, (c) UBI, (d) taxing AI more often? Keyword match on respondent turns. The governance link predicts (b) is higher among price-complainers, within country.",
+  "E7_revision": "After the first run I read 40 random matches for (b) public provision: about 11 of 40 on target. A stricter pattern written after reading them came to about 28 of 40. The regional-pricing pattern had the same fault (it matched any mention of developing countries), so it also got a strict version, written after reading 30 matches. Broad and strict counts are both reported. The strict regional pattern was then checked on 40 random matches (seed 11): about 34 on target; misses were the word PPP in another sense, translated ambiguity, and general remarks on developing countries.",
+  "E8": "Added after H4 failed on October 2026 data: monthly path of the same correlation within release v1.0, to see whether H4 held earlier. Descriptive only.",
+  "H4_month": "The plan did not name a month for H1 or H4. The analysis used the latest available (October 2026). For H4 that choice matters: see E8.",
+  "H2_measure": "The plan said 'access / lower prices'. The measure used is the published share wanting better access mainly because of cost; the published access share and the lower-prices share in public interviews are reported as alternatives."
+ }
+}

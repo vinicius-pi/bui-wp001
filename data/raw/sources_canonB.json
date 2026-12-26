@@ -1,0 +1,678 @@
+{
+ "sources": [
+  {
+   "id": "canonB_ic",
+   "title": "The Intelligence Curse: an essay series",
+   "author_org": "L Rudolf L; Luke Drago",
+   "date_published": "2025-04-24",
+   "url": "https://www.lesswrong.com/posts/LCFgLY3EWb3Gqqxyi/the-intelligence-curse-an-essay-series",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon d",
+   "key_quote": "Powerful actors—like states and companies—will no longer have an incentive to care about regular people."
+  },
+  {
+   "id": "canonB_greenblatt",
+   "title": "The best approaches for mitigating \"the intelligence curse\" (or gradual disempowerment); my quick guesses at the best object-level interventions",
+   "author_org": "Ryan Greenblatt",
+   "date_published": "2025-05-31",
+   "url": "https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon d",
+   "key_quote": "Localized AI capabilities and open source seems very hard to make happen in a way which is competitive with big AI companies."
+  },
+  {
+   "id": "canonB_kim",
+   "title": "What Will AI Do To Global Inequality?",
+   "author_org": "Oliver Kim; Karthik Tadepalli; Joseph Levine",
+   "date_published": "2026-08-12",
+   "url": "https://forum.effectivealtruism.org/posts/oZy86oCmANNJzfwpu/what-will-ai-do-to-global-inequality",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon d",
+   "key_quote": "inequality will arise from the unequal distribution of AI ownership and its concentration in rich countries."
+  },
+  {
+   "id": "canonB_mousa",
+   "title": "AI won't be the next leapfrog miracle",
+   "author_org": "Deena Mousa",
+   "date_published": "2026-06-10",
+   "url": "https://forum.effectivealtruism.org/posts/KfGAA2xoYmHzSwAfC/ai-won-t-be-the-next-leapfrog-miracle",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon d",
+   "key_quote": "About 600 million people in sub-Saharan Africa lack access to electricity, roughly half the region"
+  },
+  {
+   "id": "canonB_epoch26",
+   "title": "The plunging price of thought",
+   "author_org": "Luke Emberson; David Roodman",
+   "date_published": "2026-09-22",
+   "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "The cost of achieving a given level of AI performance has fallen about 47% per quarter since 2023, or 13× per year."
+  },
+  {
+   "id": "canonB_gundlach",
+   "title": "The Price of Progress: Price Performance and the Future of AI",
+   "author_org": "Hans Gundlach; Jayson Lynch; Matthias Mertens",
+   "date_published": "2026-03-23",
+   "url": "https://arxiv.org/abs/2511.23455",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "at the same time, the price of running frontier models is rising between"
+  },
+  {
+   "id": "canonB_v3",
+   "title": "DeepSeek-V3 Technical Report",
+   "author_org": "DeepSeek-AI",
+   "date_published": "2024-12-27",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token."
+  },
+  {
+   "id": "canonB_bitnet",
+   "title": "BitNet b1.58 2B4T Technical Report",
+   "author_org": "Shuming Ma; Hongyu Wang; Shaohan Huang",
+   "date_published": "2025-04-16",
+   "url": "https://arxiv.org/abs/2504.12285",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "achieves performance on par with leading open-weight, full-precision LLMs of similar size, while offering significant advantages in computational efficiency"
+  },
+  {
+   "id": "canonB_r1",
+   "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+   "author_org": "DeepSeek-AI; Daya Guo; Dejian Yang",
+   "date_published": "2025-01-22",
+   "url": "https://arxiv.org/abs/2501.12948",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "DeepSeek-R1-Distill-Qwen-32B scores 72.6% on AIME 2024, 94.3% on MATH-500, and 57.2% on LiveCodeBench."
+  },
+  {
+   "id": "canonB_openrouter",
+   "title": "State of AI: An Empirical 100 Trillion Token Study with OpenRouter",
+   "author_org": "Malika Aubakirova; Alex Atallah; Chris Clark",
+   "date_published": "2026-01-15",
+   "url": "https://arxiv.org/abs/2601.10088",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "There is some evidence of Jevons Paradox: making some models very cheap (and fast) led to people using them for far more tasks, ultimately consuming more total tokens."
+  },
+  {
+   "id": "canonB_bai",
+   "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+   "author_org": "Longju Bai; Zhemin Huang; Huimin Zeng",
+   "date_published": "2026-04-24",
+   "url": "https://arxiv.org/abs/2604.22750",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "canon e",
+   "key_quote": "an agentic coding task consumes hundreds to thousands of times as many tokens as a code chat or reasoning task"
+  },
+  {
+   "id": "canonB_weekly",
+   "title": "A quote from Anthropic (28 July 2025 weekly limits)",
+   "author_org": "Anthropic, quoted by Simon Willison",
+   "date_published": "2025-07-28",
+   "url": "https://simonwillison.net/2025/Jul/28/anthropic/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "For example, one user consumed tens of thousands in model usage on a $200 plan."
+  },
+  {
+   "id": "canonB_tessl",
+   "title": "Why Claude Code is capping power users",
+   "author_org": "Tessl",
+   "date_published": "2025",
+   "url": "https://tessl.io/blog/why-claude-code-is-capping-power-users-and-what-it-means/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "policy violations such as account sharing and reselling access"
+  },
+  {
+   "id": "canonB_altman",
+   "title": "Sam Altman says OpenAI is losing money on Pro subscriptions",
+   "author_org": "Fortune",
+   "date_published": "2025-01-07",
+   "url": "https://fortune.com/2025/01/07/sam-altman-openai-chatgpt-pro-subscription-losing-money-tech/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman (original: Altman on X)",
+   "key_quote": "insane thing: we are currently losing money on openai pro subscriptions! people use it much more than we expected."
+  },
+  {
+   "id": "canonB_ghc",
+   "title": "GitHub Copilot is moving to usage-based billing",
+   "author_org": "GitHub",
+   "date_published": "2026-04-27",
+   "url": "https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "GitHub has absorbed much of the escalating inference cost behind that usage, but the current premium request model is no longer sustainable."
+  },
+  {
+   "id": "canonB_cursor",
+   "title": "Clarifying our pricing",
+   "author_org": "Cursor",
+   "date_published": "2025-07-04",
+   "url": "https://cursor.com/blog/june-2025-pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "the hardest requests cost an order of magnitude more than simple ones"
+  },
+  {
+   "id": "canonB_s1fool",
+   "title": "Anthropic's Gross Margin Rocketed to 85% From 12% in a Year",
+   "author_org": "Motley Fool via Yahoo",
+   "date_published": "2026-10-31",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-gross-margin-rocketed-85-110500052.html",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman (original: Anthropic S-1); superseded in the paper by canonB_s1_424b4, kept as a cross-check",
+   "key_quote": "the numbers from the first half of this year imply a gross margin of 85%, up from 12% a year earlier"
+  },
+  {
+   "id": "canonB_s1wolf",
+   "title": "Anthropic Gross Margin: What the S-1/A Shows and Leaves Out",
+   "author_org": "WOLF Financial",
+   "date_published": "2026-11-18",
+   "url": "https://wolf.financial/blog/anthropic-gross-margin",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman (original: Anthropic S-1/A); superseded in the paper by canonB_s1_424b4, kept as a cross-check",
+   "key_quote": "implies a gross margin of about 85.5%"
+  },
+  {
+   "id": "canonB_oaimargin",
+   "title": "OpenAI gross margin and inference spend: what has been reported",
+   "author_org": "Safeguard (summarising The Information)",
+   "date_published": "2026-10-19",
+   "url": "https://safeguard.sh/resources/blog/openai-gross-margin-and-inference-spend-what-has-been-reported",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman (original: The Information, paywalled)",
+   "key_quote": "OpenAI's gross margin was about 33% in 2025, down from 40% in 2024"
+  },
+  {
+   "id": "canonB_fortunecm",
+   "title": "OpenAI sees better margins on business sales, report says",
+   "author_org": "Fortune (citing The Information)",
+   "date_published": "2025-12-21",
+   "url": "https://fortune.com/2025/12/21/openai-compute-margins-revenue-chatgpt-earnings-sam-altman/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "compute margins reached 70%, up from 52% at the end of 2024"
+  },
+  {
+   "id": "canonB_zitron",
+   "title": "Exclusive: Here's How Much OpenAI Spends On Inference",
+   "author_org": "Where's Your Ed At",
+   "date_published": "2025-11",
+   "url": "https://wheresyoured.at/oai_docs",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman (unverified leaked documents)",
+   "key_quote": "By that point in CY2025 — three months later — OpenAI had spent $8.67 billion on inference."
+  },
+  {
+   "id": "canonB_sec_msft",
+   "title": "Microsoft XBRL PaymentsToAcquirePropertyPlantAndEquipment",
+   "author_org": "Microsoft / SEC EDGAR",
+   "date_published": "2026",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "capex",
+   "key_quote": "XBRL concept PaymentsToAcquirePropertyPlantAndEquipment"
+  },
+  {
+   "id": "canonB_sec_goog",
+   "title": "Alphabet XBRL PaymentsToAcquirePropertyPlantAndEquipment",
+   "author_org": "Alphabet / SEC EDGAR",
+   "date_published": "2026",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "capex",
+   "key_quote": "XBRL concept PaymentsToAcquirePropertyPlantAndEquipment"
+  },
+  {
+   "id": "canonB_sec_amzn",
+   "title": "Amazon XBRL PaymentsToAcquireProductiveAssets",
+   "author_org": "Amazon / SEC EDGAR",
+   "date_published": "2026",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "capex",
+   "key_quote": "XBRL concept PaymentsToAcquireProductiveAssets"
+  },
+  {
+   "id": "canonB_sec_meta",
+   "title": "Meta XBRL PaymentsToAcquirePropertyPlantAndEquipment",
+   "author_org": "Meta / SEC EDGAR",
+   "date_published": "2026",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "capex",
+   "key_quote": "XBRL concept PaymentsToAcquirePropertyPlantAndEquipment"
+  },
+  {
+   "id": "canonB_sec_orcl",
+   "title": "Oracle XBRL PaymentsToAcquirePropertyPlantAndEquipment",
+   "author_org": "Oracle / SEC EDGAR",
+   "date_published": "2026",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "capex",
+   "key_quote": "XBRL concept PaymentsToAcquirePropertyPlantAndEquipment"
+  },
+  {
+   "id": "canonB_distill",
+   "title": "Detecting and preventing distillation attacks",
+   "author_org": "Anthropic",
+   "date_published": "2026-02-23",
+   "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "These labs generated over 16 million exchanges with Claude through approximately 24,000 fraudulent accounts"
+  },
+  {
+   "id": "canonB_oaimemo",
+   "title": "OpenAI says China's DeepSeek trained its AI by distilling US models, memo shows",
+   "author_org": "Reuters via Yahoo",
+   "date_published": "2026-02-12",
+   "url": "https://finance.yahoo.com/news/openai-accuses-deepseek-distilling-us-221629899.html",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "steelman",
+   "key_quote": "through obfuscated third-party routers"
+  },
+  {
+   "id": "canonB_aup",
+   "title": "Usage Policy",
+   "author_org": "Anthropic",
+   "date_published": "2026",
+   "url": "https://www.anthropic.com/legal/aup",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "vendor terms",
+   "key_quote": "Resell, proxy, or otherwise provide access to Claude through unauthorized means, including services that route requests through consumer subscriptions"
+  },
+  {
+   "id": "canonB_terms",
+   "title": "Consumer Terms of Service",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://www.anthropic.com/legal/consumer-terms",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "vendor terms",
+   "key_quote": "You may not share your Account login information, Anthropic API key, or Account credentials with anyone else."
+  },
+  {
+   "id": "canonB_oaisc",
+   "title": "ChatGPT and OpenAI API supported countries and territories",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "vendor terms",
+   "key_quote": "Accessing or offering access to our services outside of the countries and territories listed below may result in your account being blocked or suspended."
+  },
+  {
+   "id": "canonB_steam",
+   "title": "Valve is dropping local currency support for Turkey and Argentina",
+   "author_org": "PC Gamer",
+   "date_published": "2023-10-25",
+   "url": "https://www.pcgamer.com/valve-is-dropping-local-currency-support-for-turkey-and-argentina-amid-exchange-rate-volatility-moving-to-regionalized-usd-pricing-for-25-countries",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "precedent",
+   "key_quote": "Exchange rate volatility in Argentina and Turkey in recent years has made it hard for game developers to choose appropriate prices"
+  },
+  {
+   "id": "canonB_steam2020",
+   "title": "Steam Updates Pricing Restrictions to Combat VPN-based Exploitation of Regional Pricing",
+   "author_org": "TechPowerUp",
+   "date_published": "2020-07-30",
+   "url": "https://www.techpowerup.com/270490/steam-updates-pricing-restrictions-to-combat-vpn-based-exploitation-of-regional-pricing",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "precedent",
+   "key_quote": "in wake of continued abuse from users exploiting regional price-differences via VPN"
+  },
+  {
+   "id": "canonB_yt",
+   "title": "VPN workarounds for cheaper YouTube Premium subscriptions failing",
+   "author_org": "Android Authority (Google statement)",
+   "date_published": "2024-06-21",
+   "url": "https://www.androidauthority.com/youtube-premium-vpn-cheap-subscription-clampdown-3452674/",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "precedent",
+   "key_quote": "we have systems in place to determine the country of our users"
+  },
+  {
+   "id": "canonB_go",
+   "title": "OpenAI rolls out cheapest ChatGPT plan at $4.6 in India",
+   "author_org": "Reuters via Yahoo",
+   "date_published": "2025-08-19",
+   "url": "https://finance.yahoo.com/news/openai-rolls-cheapest-chatgpt-plan-032620295.html",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "regional pricing exists",
+   "key_quote": "priced at 399 rupees ($4.57) per month"
+  },
+  {
+   "id": "canonB_asp",
+   "title": "AI Subscription FAQ: ChatGPT and Claude via Cheap App Store Regions",
+   "author_org": "App Store Price Tracker (sells gift cards)",
+   "date_published": "2026",
+   "url": "https://www.appstoreprice.org/en/blog/ai-subscription-faq",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "regional arbitrage (commercially interested source)",
+   "key_quote": "Nigeria is no longer cheaper for Claude"
+  },
+  {
+   "id": "canonB_chinatalk",
+   "title": "How to Buy Cheap Claude Tokens in China",
+   "author_org": "Zilan Qian, ChinaTalk",
+   "date_published": "2026-05-05",
+   "url": "https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "grey market",
+   "key_quote": "lets Chinese developers access Anthropic"
+  },
+  {
+   "id": "canonB_shadow",
+   "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+   "author_org": "Zhang et al., arXiv:2603.01919",
+   "date_published": "2026-03-02",
+   "url": "https://arxiv.org/abs/2603.01919",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "grey market",
+   "key_quote": "is often hindered by high pricing, payment barriers, and regional restrictions."
+  },
+  {
+   "id": "canonB_atom",
+   "title": "The ATOM Report: Measuring the Open Language Model Ecosystem",
+   "author_org": "Lambert & Brand, arXiv:2604.07190",
+   "date_published": "2026-04-08",
+   "url": "https://arxiv.org/abs/2604.07190",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "open-weight adoption",
+   "key_quote": "China overtook the U.S. in late July 2025 and reached 1.15B cumulative downloads versus 723M by March 2026"
+  },
+  {
+   "id": "canonB_cnbc",
+   "title": "Chinese AI models surge in global adoption",
+   "author_org": "CNBC (OpenRouter, Vercel data)",
+   "date_published": "2026-09-26",
+   "url": "https://www.cnbc.com/2026/09/26/china-ai-global-adoption.html",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "adoption",
+   "key_quote": "they accounted for 57%-67% of tokens used in the week of Sept. 14, up from 6%-13% in February"
+  },
+  {
+   "id": "canonB_msap",
+   "title": "DeepSeek's AI gains traction in developing nations, Microsoft report says",
+   "author_org": "AP via Yahoo",
+   "date_published": "2026-01-08",
+   "url": "https://finance.yahoo.com/news/deepseeks-ai-gains-traction-developing-155326571.html",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "adoption (original: Microsoft AI Economy Institute, refused 403)",
+   "key_quote": "lowered the barrier for millions of users, especially in price"
+  },
+  {
+   "id": "canonB_casado",
+   "title": "80% of startups using open-source models are using Chinese models",
+   "author_org": "OfficeChai",
+   "date_published": "2025-11-18",
+   "url": "https://officechai.com/ai/80-chance-that-startups-we-see-are-using-chinese-ai-models-andreessen-horowitz-partner",
+   "accessed": "2026-12-25",
+   "source_type": "secondary",
+   "evidence_level": "fetched",
+   "used_for": "a16z adoption",
+   "key_quote": "the quoted stat was referring to 80% of the 20-30% of new applicants running open source models"
+  },
+  {
+   "id": "canonB_prism",
+   "title": "The PRISM Alignment Dataset",
+   "author_org": "Kirk et al., arXiv:2404.16019",
+   "date_published": "2024-04-24",
+   "url": "https://arxiv.org/abs/2404.16019",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "preference skew",
+   "key_quote": "Prism still skews White, Educated, and Western."
+  },
+  {
+   "id": "canonB_opinionqa",
+   "title": "Whose Opinions Do Language Models Reflect?",
+   "author_org": "Santurkar et al., arXiv:2303.17548",
+   "date_published": "2023-03-30",
+   "url": "https://arxiv.org/abs/2303.17548",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "preference skew",
+   "key_quote": "we find substantial misalignment between the views reflected by current LMs and those of US demographic groups"
+  },
+  {
+   "id": "canonB_goqa",
+   "title": "Towards Measuring the Representation of Subjective Global Opinions in Language Models",
+   "author_org": "Durmus et al. (Anthropic), arXiv:2306.16388",
+   "date_published": "2023-06-28",
+   "url": "https://arxiv.org/abs/2306.16388",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "preference skew",
+   "key_quote": "By default, LLM responses tend to be more similar to the opinions of certain populations, such as those from the USA"
+  },
+  {
+   "id": "canonB_p_openai",
+   "title": "OpenAI API pricing",
+   "author_org": "OpenAI",
+   "date_published": "NA",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "api prices",
+   "key_quote": "price table"
+  },
+  {
+   "id": "canonB_p_anthropic",
+   "title": "Claude pricing",
+   "author_org": "Claude",
+   "date_published": "NA",
+   "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "api prices",
+   "key_quote": "price table"
+  },
+  {
+   "id": "canonB_p_deepseek",
+   "title": "DeepSeek Models & Pricing",
+   "author_org": "DeepSeek",
+   "date_published": "NA",
+   "url": "https://api-docs.deepseek.com/quick_start/pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "api prices",
+   "key_quote": "price table"
+  },
+  {
+   "id": "canonB_p_qwen",
+   "title": "Alibaba Cloud Model Studio model prices",
+   "author_org": "Alibaba",
+   "date_published": "NA",
+   "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "api prices",
+   "key_quote": "price table"
+  },
+  {
+   "id": "canonB_epoch25",
+   "title": "LLM inference prices have fallen rapidly but unequally across tasks",
+   "author_org": "Cottier et al., Epoch AI",
+   "date_published": "2025-03-12",
+   "url": "https://epoch.ai/data-insights/llm-inference-price-trends",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "price decline context",
+   "key_quote": "we found prices declining between 9x per year and 900x per year, with a median of 50x per year"
+  },
+  {
+   "id": "canonB_a16z",
+   "title": "Welcome to LLMflation",
+   "author_org": "Appenzeller, a16z",
+   "date_published": "2024-11-12",
+   "url": "https://a16z.com/llmflation-llm-inference-cost/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "price decline context (pre-2025)",
+   "key_quote": "For an LLM of equivalent performance, the cost is decreasing by 10x every year."
+  }
+ ],
+ "gaps": [
+  {
+   "item": "Anthropic S-1/A primary text (gross margin, compute commitments)",
+   "reason": "CLOSED 2026-12-25 for the accounts: read from the table file of the final prospectus (canonB_s1_424b4_xls). Note 8 and the statement of operations were then read in full in S-1/A No. 2 (canonB_s1a2). Earlier note: www.sec.gov Archives returned 403 to generic User-Agent twice; margins taken from secondary calculations",
+   "tries": [
+    "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
+   ]
+  },
+  {
+   "item": "Microsoft Global AI Adoption 2025 primary page (DeepSeek Africa share, Global North/South rates)",
+   "reason": "403; only AP summary used; the Africa multiplier is NA",
+   "tries": [
+    "https://blogs.microsoft.com/on-the-issues/2026/01/08/global-ai-adoption-in-2025/",
+    "https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-adoption-2025/"
+   ]
+  },
+  {
+   "item": "Original Anthropic weekly-limits post and TechCrunch coverage",
+   "reason": "No first-party URL found; TechCrunch 403. Quote taken from Simon Willison",
+   "tries": [
+    "https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/"
+   ]
+  },
+  {
+   "item": "Evidence of cheap-region abuse of AI subscriptions at measurable scale (Turkey/India etc.)",
+   "reason": "No vendor statement or study found; only a commercially interested how-to blog. Steam/YouTube are non-AI precedents",
+   "tries": [
+    "https://www.appstoreprice.org/en/blog/ai-subscription-faq",
+    "https://en.shiftdelete.net/?p=725015"
+   ]
+  },
+  {
+   "item": "Direct evidence that exclusion costs labs telemetry or training signal",
+   "reason": "None found; argument only",
+   "tries": [
+    "web search: data flywheel / lost users",
+    "https://www.cnbc.com/2026/09/26/china-ai-global-adoption.html"
+   ]
+  },
+  {
+   "item": "RLHF cultural bias attributable to who can pay",
+   "reason": "PRISM/OpinionQA/GlobalOpinionQA show skew but none links it to subscription pricing",
+   "tries": [
+    "https://arxiv.org/abs/2404.16019",
+    "https://arxiv.org/abs/2306.16388"
+   ]
+  },
+  {
+   "item": "LessWrong/EA post specifically on universal basic compute or consumer AI price exclusion",
+   "reason": "None found by search; chosen threads address disempowerment and inequality, not subscription prices",
+   "tries": [
+    "web search: lesswrong universal basic compute"
+   ]
+  },
+  {
+   "item": "Qwen cached-input price",
+   "reason": "Page says context cache discounts apply but no per-model figure extracted",
+   "tries": [
+    "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "sources": [
+  {
+   "id": "devpay_so2024",
+   "title": "Stack Overflow Developer Survey 2024, public response data",
+   "author_org": "Stack Overflow",
+   "date_published": "2024",
+   "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2024/results.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "developer pay (gross, nominal, USD) and AI-tool answers by country",
+   "key_quote": "Column ConvertedCompYearly: Annual compensation converted to USD"
+  },
+  {
+   "id": "devpay_so2025",
+   "title": "Stack Overflow Developer Survey 2025, public response data",
+   "author_org": "Stack Overflow",
+   "date_published": "2025",
+   "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "developer pay (gross, nominal, USD) and AI-tool answers by country",
+   "key_quote": "Column ConvertedCompYearly: Annual compensation converted to USD"
+  },
+  {
+   "id": "devpay_so2026",
+   "title": "Stack Overflow Developer Survey 2026, public response data",
+   "author_org": "Stack Overflow",
+   "date_published": "2026-10",
+   "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_public.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "developer pay (gross, nominal, USD) and AI-tool answers by country",
+   "key_quote": "Column ConvertedCompYearly: Annual compensation converted to USD; sha256 ad520b4d5d71f240141e63f0d6f81a3b1898cbdc69efe9ea985496533b15fc2c verified against the repository's LFS pointer"
+  },
+  {
+   "id": "devpay_so2026q",
+   "title": "Stack Overflow Developer Survey 2026, schema (question wording)",
+   "author_org": "Stack Overflow",
+   "date_published": "2026-10",
+   "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_schema.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "question wording",
+   "key_quote": "In the past year, have you switched from one AI tool to another for work? If yes, what was the primary reason?"
+  }
+ ],
+ "gaps": [
+  {
+   "item": "National occupational pay for software developers (BLS, ONS, Destatis, MOM and others)",
+   "reason": "collector stalled before reaching these; ILO earnings of professionals used as the second wage source instead",
+   "tries": []
+  },
+  {
+   "item": "Share of developers who pay for AI tools, by country",
+   "reason": "not asked in the 2024-2026 surveys; the 2026 AICost item concerns limits and has only 1,033 answers worldwide",
+   "tries": [
+    "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_schema.csv"
+   ]
+  },
+  {
+   "item": "Usable developer pay for MDG, ETH, SAU, PER 2026 alone",
+   "reason": "n<30 in every year; pooled 2024-2026 used and flagged",
+   "tries": []
+  }
+ ]
+}

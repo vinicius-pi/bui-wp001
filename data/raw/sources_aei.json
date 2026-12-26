@@ -1,0 +1,199 @@
+{
+ "sources": [
+  {
+   "id": "aei_v1",
+   "title": "Anthropic Economic Index data, release-2026-10 v1.0 (claude_ai.csv, streamed in full; README; manifest.json)",
+   "author_org": "Anthropic",
+   "date_published": "2026-12-15",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/claude_ai.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Monthly country rows 2024-04..2026-10; all_countries cross-section (Oct 2026)",
+   "key_quote": "A location is not treated as reliable when the IP address belongs to, for example, a VPN, proxy or data center. Conversations without a reliable location count toward global values but not toward any country or subregion, and `usage_per_capita_index` uses located conversations only."
+  },
+  {
+   "id": "aei_r0626",
+   "title": "AEI release_2026_06_26 (aei_claude_ai_2026-06-26.csv; data_documentation.md)",
+   "author_org": "Anthropic",
+   "date_published": "2026-06-26",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "April and May 2026 country rows (superseded by v1.0)",
+   "key_quote": "A cell is only published if it meets both the aggregation thresholds and the geography sample floor for the given row."
+  },
+  {
+   "id": "aei_r0324",
+   "title": "AEI release_2026_03_24 raw Claude.ai (2026-02-05..02-12)",
+   "author_org": "Anthropic",
+   "date_published": "2026-03-24",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_03_24/data/aei_raw_claude_ai_2026-02-05_to_2026-02-12.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Feb 2026 week country rows",
+   "key_quote": "platform_and_product: Claude AI (Free, Pro, and Max)"
+  },
+  {
+   "id": "aei_r0115",
+   "title": "AEI release_2026_01_15 raw Claude.ai (2025-11-13..11-20)",
+   "author_org": "Anthropic",
+   "date_published": "2026-01-15",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2026_01_15/data/intermediate/aei_raw_claude_ai_2025-11-13_to_2025-11-20.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Nov 2025 week country rows",
+   "key_quote": "Minimum Observations: 200 conversations per country, 100 per country-state region (applied in enrichment step, not raw preprocessing)"
+  },
+  {
+   "id": "aei_r0915",
+   "title": "AEI release_2025_09_15 enriched Claude.ai (2025-08-04..08-11) and data_documentation.md",
+   "author_org": "Anthropic",
+   "date_published": "2025-09-15",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2025_09_15/data/output/aei_enriched_claude_ai_2025-08-04_to_2025-08-11.csv",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Aug 2025 rows: usage count, tier, AUI, working-age population, GDP per working-age capita",
+   "key_quote": "Minimum Observations: 200 conversations per country, 100 per US state (applied in enrichment step, not raw preprocessing)"
+  },
+  {
+   "id": "aei_r0915_popcode",
+   "title": "AEI release_2025_09_15 code/preprocess_population.py",
+   "author_org": "Anthropic",
+   "date_published": "2025-09-15",
+   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2025_09_15/code/preprocess_population.py",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Excluded-country list",
+   "key_quote": "# Countries where Claude AI service is not available / # These will be excluded from all population data"
+  },
+  {
+   "id": "aei_report_sep25",
+   "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
+   "author_org": "Anthropic",
+   "date_published": "2025-09-15",
+   "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Income elasticity, coding concentration, automation, VPN and privacy filters",
+   "key_quote": "We see a strong positive correlation between Claude adoption and Gross Domestic Product per working-age capita (see Figure 2.4), with a 1% increase in GDP per capita being associated with a 0.7% increase in Claude usage per capita. | Countries with lower AI adoption per capita concentrate overwhelmingly on coding tasks—over half of all usage in India, compared to roughly a third globally. | After controlling for task mix by country, low AUI countries are more likely to delegate complete tasks (automation), while high-adoption areas tend toward greater learning and human-AI iteration (augmentation). | We exclude conversations originating from VPN, anycast, or hosting services, as determined by our IP geolocation provider. | fewer than 15 conversations and 5 unique user accounts"
+  },
+  {
+   "id": "aei_report_jan26",
+   "title": "Anthropic Economic Index report: Economic primitives",
+   "author_org": "Anthropic",
+   "date_published": "2026-01-15",
+   "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Elasticity, use case by income, ability to pay",
+   "key_quote": "At the country level, a 1% increase in GDP per capita is associated with a 0.7% increase in Claude usage per capita. | coursework use is highest in countries with the lowest GDP per capita, while rich countries show the highest rates of personal use. | Countries differ in their ability to pay for Claude, and coursework use cases may be better suited to free Claude usage than complex use cases in work areas such as software engineering."
+  },
+  {
+   "id": "aei_report_mar26",
+   "title": "Anthropic Economic Index report: Learning curves",
+   "author_org": "Anthropic",
+   "date_published": "2026-03-24",
+   "url": "https://www.anthropic.com/research/economic-index-march-2026-report",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Cross-country concentration",
+   "key_quote": "Usage remains heavily concentrated: the top 20 countries account for 48% of all per-capita usage, up from 45%, underscoring a persistent gap in global adoption. | Low-adoption countries fell slightly further behind."
+  },
+  {
+   "id": "aei_report_jun26",
+   "title": "Anthropic Economic Index report: Cadences",
+   "author_org": "Anthropic",
+   "date_published": "2026-06-26",
+   "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Survey perceptions by country GDP",
+   "key_quote": "perceptions of AI’s capabilities are negatively correlated with country GDP"
+  },
+  {
+   "id": "aei_report_dec26",
+   "title": "Anthropic Economic Index, 7th report (December 2026)",
+   "author_org": "Anthropic",
+   "date_published": "2026-12-15",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Checked for country findings (US-focused; none used)",
+   "key_quote": "invited a new random sample of Claude users on personal subscription plans to answer questions"
+  },
+  {
+   "id": "aei_supported",
+   "title": "Supported countries and regions",
+   "author_org": "Anthropic",
+   "date_published": "NA",
+   "url": "https://www.anthropic.com/supported-countries",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Current supported list (read through WebFetch summariser)",
+   "key_quote": "Ethiopia is listed as supported; China, Russia, Belarus, Iran, North Korea, Cuba, Venezuela, Myanmar, Afghanistan, Syria, Yemen are not listed (collector paraphrase)"
+  }
+ ],
+ "gaps": [
+  {
+   "item": "Country-level paid subscription status / paid share",
+   "reason": "No metric in any release documentation or metric list; claude_ai pools Free, Pro, Max with no plan breakdown",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/README.md",
+    "https://www.anthropic.com/research/economic-index-june-2026-report"
+   ]
+  },
+  {
+   "item": "Ethiopia (ETH), any metric",
+   "reason": "No ETH rows in any release; listed in Sept 2025 EXCLUDED_COUNTRIES, although the current supported-countries page lists it",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/claude_ai.csv"
+   ]
+  },
+  {
+   "item": "Country-level 1P API and Claude Code / Cowork surface split",
+   "reason": "1p_api.csv and claude_code.csv are global only; chat and Cowork are pooled",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/README.md"
+   ]
+  },
+  {
+   "item": "Country task success after Feb 2026",
+   "reason": "Metric absent from June 2026 and v1.0 releases",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/README.md"
+   ]
+  },
+  {
+   "item": "Numeric minimum-sample floor for v1.0",
+   "reason": "Docs name aggregation thresholds and a per-geography floor without numbers; June appendix PDF text not extractable",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/README.md",
+    "https://assets.claude.com/8eb31e1d187ff18146d248bbef8b2754971f0f5a.pdf"
+   ]
+  },
+  {
+   "item": "usage count, usage tier, population, GDP after Aug 2025",
+   "reason": "Not published as rows in later releases read here; Aug 2025 values carried in separate columns",
+   "tries": [
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/README.md"
+   ]
+  },
+  {
+   "item": "Coding (SOC) share for Nov 2025 and Feb 2026 weekly releases",
+   "reason": "Raw files carry O*NET task shares only; v1.0 monthly series covers those months",
+   "tries": []
+  }
+ ]
+}

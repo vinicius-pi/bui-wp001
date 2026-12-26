@@ -1,0 +1,19 @@
+plan,vendor,us_price_month,ads,key_gating,source_id
+ChatGPT Go,OpenAI,8,yes,"Unlimited everyday text chats; more images/uploads/data analysis than Free; reasoning via GPT-5.6 Luna, no GPT-5.6 Sol; Limited Codex (desktop); no API; ads 'may' appear (tested with eligible users in select regions)",price_oa_go
+ChatGPT Go (ads),OpenAI,8,yes,Ads on Free and Go only,price_oa_ads
+ChatGPT Plus,OpenAI,20,no,"GPT-6.3 reasoning, expanded Codex desktop/web/mobile, Dots agent, deep research; Codex local messages per 5h: GPT-6.3 Astra 18-150, GPT-6.2 Sol 17-180, GPT-6 Luna 350-3,000; 256K reasoning context",price_cg_pricing
+ChatGPT Plus (Codex limits),OpenAI,20,no,Ranges per five-hour window; weekly limits may also apply,price_codex
+ChatGPT Pro 100,OpenAI,100,no,Frontier Pro model; more weekly usage than Plus; no 5h limit; $100/mo API credits; no Ultrafast,price_oa_pro
+ChatGPT Pro 200,OpenAI,200,no,More usage; Ultrafast GPT-6.2 Sol Work; $200 API credits,price_oa_pro
+ChatGPT Pro 500,OpenAI,500,no,Highest usage; Ultrafast on up to 3 more models; $500 API credits,price_oa_pro
+Claude Pro,Anthropic,20,no,"Claude Code, Cowork, Opus/Sonnet/Haiku; Fable via usage credits; Research; 1x usage per 5h and week; $17/mo annual",price_claude_pricing
+Claude Max 5x,Anthropic,100,no,5x Pro usage (5h and weekly); Fable up to half weekly limit; $100 API credits; priority access; Claude Code,price_claude_max
+Claude Ultra (ex Max 20x),Anthropic,200,no,"10x Pro weekly usage, no 5h limit (verified accounts); $200 API credits; Fable 50% of weekly; Claude Code",price_claude_ultra
+Claude (ads policy),Anthropic,NA,no,All Claude plans ad-free,price_claude_adfree
+Google AI Plus,Google,4.99,unknown,2x free usage limits; Gemini in Gmail/Vids; 200 Flow credits; 400 GB storage; ads status not stated on page,price_gem_features
+Google AI Pro,Google,19.99,unknown,"4x free limits; all three model tiers in Search; Antigravity entry rate limits; 1,000 Flow credits; 5 TB; YouTube Premium Lite",price_gem_features
+Google AI Ultra 5x,Google,99.99,unknown,5x Pro limits; highest model access; higher Antigravity limits; 20 TB; YouTube Premium,price_gem_features
+Google AI Ultra 20x,Google,199.99,unknown,20x Pro limits; highest Antigravity limits; 30 TB,price_gem_features
+SuperGrok Lite / SuperGrok / Plus / Heavy,xAI,10 / 30 / 100 / 300,unknown,US App Store prices only; features not fetched (x.ai returned 403),price_as_grok_us
+Kimi Plus / Pro / Max / Ultra,Moonshot,19 / 39 / 99 / 199,unknown,US App Store prices only; features not fetched,price_as_kimi_us
+DeepSeek app,DeepSeek,0,unknown,No in-app purchases listed on US storefront,price_as_deepseek_note

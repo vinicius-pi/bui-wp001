@@ -1,0 +1,804 @@
+iso3,vendor,plan,channel,period,local_price,currency,usd_list_price_if_stated,tax_treatment,as_of,ambiguous_flag,raw_label,source_id
+USA,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | $19.99,price_as_chatgpt_us
+USA,OpenAI,ChatGPT Go,app_store_ios,month,8,USD,,unknown,2026-12-25,no,ChatGPT Go | $8.00,price_as_chatgpt_us
+USA,OpenAI,ChatGPT Pro 100,app_store_ios,month,100,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | $100.00,price_as_chatgpt_us
+USA,OpenAI,ChatGPT Pro 200,app_store_ios,month,200,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | $200.00,price_as_chatgpt_us
+USA,OpenAI,ChatGPT Plus,app_store_ios,unknown,200,USD,,unknown,2026-12-25,yes,ChatGPT Plus | $200.00,price_as_chatgpt_us
+USA,OpenAI,ChatGPT Pro 500,app_store_ios,month,500,USD,,unknown,2026-12-25,no,ChatGPT Pro 500 | $500.00,price_as_chatgpt_us
+USA,Anthropic,Claude Pro,app_store_ios,month,20,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | $20.00,price_as_claude_us
+USA,Anthropic,Claude Max 5x,app_store_ios,month,124.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | $124.99,price_as_claude_us
+USA,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,249.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | $249.99,price_as_claude_us
+USA,Anthropic,Claude Pro,app_store_ios,year,214.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | $214.99,price_as_claude_us
+USA,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro (5 TB) | $19.99 [Gemini app],price_as_gemini_us
+USA,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus (400 GB) | $4.99 [Gemini app],price_as_gemini_us
+USA,Google,Google AI Ultra,app_store_ios,month,199.99,USD,,unknown,2026-12-25,no,Google AI Ultra (30 TB) | $199.99 [Gemini app],price_as_gemini_us
+USA,xAI,SuperGrok,app_store_ios,month,30,USD,,unknown,2026-12-25,yes,SuperGrok | $30.00,price_as_grok_us
+USA,xAI,SuperGrok Lite,app_store_ios,month,10,USD,,unknown,2026-12-25,no,SuperGrok Lite | $10.00,price_as_grok_us
+USA,xAI,SuperGrok Heavy,app_store_ios,month,300,USD,,unknown,2026-12-25,no,SuperGrok Heavy | $300.00,price_as_grok_us
+USA,xAI,SuperGrok Plus,app_store_ios,month,100,USD,,unknown,2026-12-25,no,SuperGrok Plus | $100.00,price_as_grok_us
+USA,xAI,SuperGrok,app_store_ios,unknown,300,USD,,unknown,2026-12-25,yes,SuperGrok | $300.00,price_as_grok_us
+USA,Moonshot (Kimi),Plus,app_store_ios,month,19,USD,,unknown,2026-12-25,no,Plus | $19.00,price_as_kimi_us
+USA,Moonshot (Kimi),Pro,app_store_ios,month,39,USD,,unknown,2026-12-25,no,Pro | $39.00,price_as_kimi_us
+USA,Moonshot (Kimi),Max,app_store_ios,month,99,USD,,unknown,2026-12-25,no,Max | $99.00,price_as_kimi_us
+USA,Moonshot (Kimi),Plus,app_store_ios,year,180.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | $180.99,price_as_kimi_us
+USA,Moonshot (Kimi),Ultra,app_store_ios,month,199,USD,,unknown,2026-12-25,no,Ultra | $199.00,price_as_kimi_us
+USA,Moonshot (Kimi),Ultra,app_store_ios,year,1999,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | $1,999.00",price_as_kimi_us
+USA,Moonshot (Kimi),Max,app_store_ios,year,949,USD,,unknown,2026-12-25,no,Max Annual Plan | $949.00,price_as_kimi_us
+USA,Moonshot (Kimi),Pro,app_store_ios,year,374.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | $374.99,price_as_kimi_us
+USA,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | $9.99 [Google One app],price_as_googleone_us
+GBR,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,GBP,,unknown,2026-12-25,yes,ChatGPT Plus | £19.99,price_as_chatgpt_gb
+GBR,OpenAI,ChatGPT Go,app_store_ios,month,6.99,GBP,,unknown,2026-12-25,no,ChatGPT Go | £6.99,price_as_chatgpt_gb
+GBR,OpenAI,ChatGPT Pro 100,app_store_ios,month,88.9,GBP,,unknown,2026-12-25,no,ChatGPT Pro 100 | £88.90,price_as_chatgpt_gb
+GBR,OpenAI,ChatGPT Pro 200,app_store_ios,month,200,GBP,,unknown,2026-12-25,no,ChatGPT Pro 200 | £200.00,price_as_chatgpt_gb
+GBR,OpenAI,ChatGPT Plus,app_store_ios,unknown,200,GBP,,unknown,2026-12-25,yes,ChatGPT Plus | £200.00,price_as_chatgpt_gb
+GBR,Anthropic,Claude Pro,app_store_ios,month,20,GBP,,unknown,2026-12-25,no,Claude Pro - Monthly | £20.00,price_as_claude_gb
+GBR,Anthropic,Claude Max 5x,app_store_ios,month,119.99,GBP,,unknown,2026-12-25,yes,Claude Max - Monthly | £119.99,price_as_claude_gb
+GBR,Anthropic,Claude Pro,app_store_ios,year,199.99,GBP,,unknown,2026-12-25,no,Claude Pro - Annual | £199.99,price_as_claude_gb
+GBR,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,249.99,GBP,,unknown,2026-12-25,yes,Claude Ultra - Monthly | £249.99,price_as_claude_gb
+GBR,Google,Google AI Pro,app_store_ios,month,18.99,GBP,,unknown,2026-12-25,no,Google AI Pro (5 TB) | £18.99 [Gemini app],price_as_gemini_gb
+GBR,Google,Google AI Plus,app_store_ios,month,4.49,GBP,,unknown,2026-12-25,no,Google AI Plus (400 GB) | £4.49 [Gemini app],price_as_gemini_gb
+GBR,Google,Google AI Ultra,app_store_ios,month,189.99,GBP,,unknown,2026-12-25,no,Google AI Ultra (30 TB) | £189.99 [Gemini app],price_as_gemini_gb
+GBR,xAI,SuperGrok,app_store_ios,month,30,GBP,,unknown,2026-12-25,yes,SuperGrok | £30.00,price_as_grok_gb
+GBR,xAI,SuperGrok Lite,app_store_ios,month,10,GBP,,unknown,2026-12-25,no,SuperGrok Lite | £10.00,price_as_grok_gb
+GBR,xAI,SuperGrok Heavy,app_store_ios,month,300,GBP,,unknown,2026-12-25,no,SuperGrok Heavy | £300.00,price_as_grok_gb
+GBR,xAI,SuperGrok Plus,app_store_ios,month,100,GBP,,unknown,2026-12-25,no,SuperGrok Plus | £100.00,price_as_grok_gb
+GBR,xAI,SuperGrok,app_store_ios,unknown,300,GBP,,unknown,2026-12-25,yes,SuperGrok | £300.00,price_as_grok_gb
+GBR,Moonshot (Kimi),Plus,app_store_ios,month,19,GBP,,unknown,2026-12-25,no,Plus | £19.00,price_as_kimi_gb
+GBR,Moonshot (Kimi),Ultra,app_store_ios,year,1999,GBP,,unknown,2026-12-25,no,"Ultra Annual Plan | £1,999.00",price_as_kimi_gb
+GBR,Moonshot (Kimi),Ultra,app_store_ios,month,199,GBP,,unknown,2026-12-25,no,Ultra | £199.00,price_as_kimi_gb
+GBR,Moonshot (Kimi),Max,app_store_ios,year,999,GBP,,unknown,2026-12-25,no,Max Annual Plan | £999.00,price_as_kimi_gb
+GBR,Moonshot (Kimi),Max,app_store_ios,month,99,GBP,,unknown,2026-12-25,no,Max | £99.00,price_as_kimi_gb
+GBR,Moonshot (Kimi),Pro,app_store_ios,year,399.99,GBP,,unknown,2026-12-25,no,Pro Annual Plan | £399.99,price_as_kimi_gb
+GBR,Moonshot (Kimi),Pro,app_store_ios,month,39,GBP,,unknown,2026-12-25,no,Pro | £39.00,price_as_kimi_gb
+GBR,Moonshot (Kimi),Plus,app_store_ios,year,179.99,GBP,,unknown,2026-12-25,no,Plus Annual Plan | £179.99,price_as_kimi_gb
+GBR,Google,Google AI Plus,app_store_ios,month,7.99,GBP,,unknown,2026-12-25,no,Google AI Plus (2 TB) | £7.99 [Google One app],price_as_googleone_gb
+DEU,OpenAI,ChatGPT Plus,app_store_ios,month,22.99,EUR,,unknown,2026-12-25,yes,"ChatGPT Plus | 22,99 €",price_as_chatgpt_de
+DEU,OpenAI,ChatGPT Go,app_store_ios,month,7.99,EUR,,unknown,2026-12-25,no,"ChatGPT Go | 7,99 €",price_as_chatgpt_de
+DEU,OpenAI,ChatGPT Pro 100,app_store_ios,month,102.99,EUR,,unknown,2026-12-25,no,"ChatGPT Pro 100 | 102,99 €",price_as_chatgpt_de
+DEU,OpenAI,ChatGPT Pro 200,app_store_ios,month,229,EUR,,unknown,2026-12-25,no,"ChatGPT Pro 200 | 229,00 €",price_as_chatgpt_de
+DEU,OpenAI,ChatGPT Plus,app_store_ios,unknown,229,EUR,,unknown,2026-12-25,yes,"ChatGPT Plus | 229,00 €",price_as_chatgpt_de
+DEU,Anthropic,Claude Pro,app_store_ios,month,22,EUR,,unknown,2026-12-25,no,"Claude Pro - Monthly | 22,00 €",price_as_claude_de
+DEU,Anthropic,Claude Max 5x,app_store_ios,month,149.99,EUR,,unknown,2026-12-25,yes,"Claude Max - Monthly | 149,99 €",price_as_claude_de
+DEU,Anthropic,Claude Pro,app_store_ios,year,249.99,EUR,,unknown,2026-12-25,no,"Claude Pro - Annual | 249,99 €",price_as_claude_de
+DEU,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,299.99,EUR,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | 299,99 €",price_as_claude_de
+DEU,Google,Google AI Pro,app_store_ios,month,21.99,EUR,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | 21,99 € [Gemini app]",price_as_gemini_de
+DEU,Google,Google AI Plus,app_store_ios,month,4.99,EUR,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | 4,99 € [Gemini app]",price_as_gemini_de
+DEU,Google,Google AI Plus,app_store_ios,month,9.99,EUR,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | 9,99 € [Gemini app]",price_as_gemini_de
+DEU,Google,Google AI Ultra,app_store_ios,month,219.99,EUR,,unknown,2026-12-25,no,"Google AI Ultra (30 TB) | 219,99 € [Gemini app]",price_as_gemini_de
+DEU,xAI,SuperGrok,app_store_ios,month,35,EUR,,unknown,2026-12-25,yes,"SuperGrok | 35,00 €",price_as_grok_de
+DEU,xAI,SuperGrok Lite,app_store_ios,month,10,EUR,,unknown,2026-12-25,no,"SuperGrok Lite | 10,00 €",price_as_grok_de
+DEU,xAI,SuperGrok Heavy,app_store_ios,month,349,EUR,,unknown,2026-12-25,no,"SuperGrok Heavy | 349,00 €",price_as_grok_de
+DEU,xAI,SuperGrok Plus,app_store_ios,month,100,EUR,,unknown,2026-12-25,no,"SuperGrok Plus | 100,00 €",price_as_grok_de
+DEU,xAI,SuperGrok,app_store_ios,unknown,349,EUR,,unknown,2026-12-25,yes,"SuperGrok | 349,00 €",price_as_grok_de
+DEU,Moonshot (Kimi),Plus,app_store_ios,month,22,EUR,,unknown,2026-12-25,no,"Plus | 22,00 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Pro,app_store_ios,month,45,EUR,,unknown,2026-12-25,no,"Pro | 45,00 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Ultra,app_store_ios,year,2299.99,EUR,,unknown,2026-12-25,no,"Ultra Annual Plan | 2.299,99 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Ultra,app_store_ios,month,229,EUR,,unknown,2026-12-25,no,"Ultra | 229,00 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Max,app_store_ios,year,999,EUR,,unknown,2026-12-25,no,"Max Annual Plan | 999,00 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Max,app_store_ios,month,99,EUR,,unknown,2026-12-25,no,"Max | 99,00 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Pro,app_store_ios,year,399.99,EUR,,unknown,2026-12-25,no,"Pro Annual Plan | 399,99 €",price_as_kimi_de
+DEU,Moonshot (Kimi),Plus,app_store_ios,year,199.99,EUR,,unknown,2026-12-25,no,"Plus Annual Plan | 199,99 €",price_as_kimi_de
+DEU,Google,Google AI Plus,app_store_ios,month,9.99,EUR,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | 9,99 € [Google One app]",price_as_googleone_de
+SGP,OpenAI,ChatGPT Plus,app_store_ios,month,29.98,SGD,,unknown,2026-12-25,yes,ChatGPT Plus | S$ 29.98,price_as_chatgpt_sg
+SGP,OpenAI,ChatGPT Go,app_store_ios,month,10.98,SGD,,unknown,2026-12-25,no,ChatGPT Go | S$ 10.98,price_as_chatgpt_sg
+SGP,OpenAI,ChatGPT Pro 100,app_store_ios,month,137.98,SGD,,unknown,2026-12-25,no,ChatGPT Pro 100 | S$ 137.98,price_as_chatgpt_sg
+SGP,OpenAI,ChatGPT Pro 200,app_store_ios,month,299.98,SGD,,unknown,2026-12-25,no,ChatGPT Pro 200 | S$ 299.98,price_as_chatgpt_sg
+SGP,OpenAI,ChatGPT Plus,app_store_ios,unknown,299.98,SGD,,unknown,2026-12-25,yes,ChatGPT Plus | S$ 299.98,price_as_chatgpt_sg
+SGP,OpenAI,ChatGPT Pro 500,app_store_ios,month,689.98,SGD,,unknown,2026-12-25,no,ChatGPT Pro 500 | S$ 689.98,price_as_chatgpt_sg
+SGP,Anthropic,Claude Pro,app_store_ios,month,29.98,SGD,,unknown,2026-12-25,no,Claude Pro - Monthly | S$ 29.98,price_as_claude_sg
+SGP,Anthropic,Claude Max 5x,app_store_ios,month,179.98,SGD,,unknown,2026-12-25,yes,Claude Max - Monthly | S$ 179.98,price_as_claude_sg
+SGP,Anthropic,Claude Pro,app_store_ios,year,299.98,SGD,,unknown,2026-12-25,no,Claude Pro - Annual | S$ 299.98,price_as_claude_sg
+SGP,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,349.98,SGD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | S$ 349.98,price_as_claude_sg
+SGP,Google,Google AI Pro,app_store_ios,month,28.9,SGD,,unknown,2026-12-25,yes,Google AI Pro (5 TB) | S$ 28.90 [Gemini app],price_as_gemini_sg
+SGP,Google,Google AI Plus,app_store_ios,month,6.98,SGD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | S$ 6.98 [Gemini app],price_as_gemini_sg
+SGP,Google,Google AI Ultra,app_store_ios,month,289.98,SGD,,unknown,2026-12-25,no,Google AI Ultra (30 TB) | S$ 289.98 [Gemini app],price_as_gemini_sg
+SGP,Google,Google AI Plus,app_store_ios,unknown,69.98,SGD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | S$ 69.98 [Gemini app],price_as_gemini_sg
+SGP,Google,Google AI Pro,app_store_ios,unknown,289.98,SGD,,unknown,2026-12-25,yes,Google AI Pro (5 TB) | S$ 289.98 [Gemini app],price_as_gemini_sg
+SGP,xAI,SuperGrok,app_store_ios,month,39.98,SGD,,unknown,2026-12-25,yes,SuperGrok | S$ 39.98,price_as_grok_sg
+SGP,xAI,SuperGrok Lite,app_store_ios,month,14.98,SGD,,unknown,2026-12-25,no,SuperGrok Lite | S$ 14.98,price_as_grok_sg
+SGP,xAI,SuperGrok Heavy,app_store_ios,month,399.98,SGD,,unknown,2026-12-25,no,SuperGrok Heavy | S$ 399.98,price_as_grok_sg
+SGP,xAI,SuperGrok Plus,app_store_ios,month,149.98,SGD,,unknown,2026-12-25,no,SuperGrok Plus | S$ 149.98,price_as_grok_sg
+SGP,xAI,SuperGrok,app_store_ios,unknown,399.98,SGD,,unknown,2026-12-25,yes,SuperGrok | S$ 399.98,price_as_grok_sg
+SGP,Moonshot (Kimi),Plus,app_store_ios,month,29.98,SGD,,unknown,2026-12-25,no,Plus | S$ 29.98,price_as_kimi_sg
+SGP,Moonshot (Kimi),Max,app_store_ios,month,149.98,SGD,,unknown,2026-12-25,no,Max | S$ 149.98,price_as_kimi_sg
+SGP,Moonshot (Kimi),Pro,app_store_ios,month,59.98,SGD,,unknown,2026-12-25,no,Pro | S$ 59.98,price_as_kimi_sg
+SGP,Moonshot (Kimi),Ultra,app_store_ios,year,2999,SGD,,unknown,2026-12-25,no,"Ultra Annual Plan | S$ 2,999.00",price_as_kimi_sg
+SGP,Moonshot (Kimi),Ultra,app_store_ios,month,299.98,SGD,,unknown,2026-12-25,no,Ultra | S$ 299.98,price_as_kimi_sg
+SGP,Moonshot (Kimi),Max,app_store_ios,year,1299,SGD,,unknown,2026-12-25,no,"Max Annual Plan | S$ 1,299.00",price_as_kimi_sg
+SGP,Moonshot (Kimi),Pro,app_store_ios,year,499.98,SGD,,unknown,2026-12-25,no,Pro Annual Plan | S$ 499.98,price_as_kimi_sg
+SGP,Moonshot (Kimi),Plus,app_store_ios,year,249.98,SGD,,unknown,2026-12-25,no,Plus Annual Plan | S$ 249.98,price_as_kimi_sg
+SGP,Google,Google AI Plus,app_store_ios,month,13.98,SGD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | S$ 13.98 [Google One app],price_as_googleone_sg
+IND,OpenAI,ChatGPT Go,app_store_ios,month,399,INR,,unknown,2026-12-25,no,ChatGPT Go | ₹ 399,price_as_chatgpt_in
+IND,OpenAI,ChatGPT Plus,app_store_ios,month,1999,INR,,unknown,2026-12-25,yes,"ChatGPT Plus | ₹ 1,999",price_as_chatgpt_in
+IND,OpenAI,ChatGPT Pro 100,app_store_ios,month,10699,INR,,unknown,2026-12-25,no,"ChatGPT Pro 100 | ₹ 10,699",price_as_chatgpt_in
+IND,OpenAI,ChatGPT Pro 200,app_store_ios,month,19900,INR,,unknown,2026-12-25,no,"ChatGPT Pro 200 | ₹ 19,900",price_as_chatgpt_in
+IND,OpenAI,ChatGPT Plus,app_store_ios,unknown,19900,INR,,unknown,2026-12-25,yes,"ChatGPT Plus | ₹ 19,900",price_as_chatgpt_in
+IND,OpenAI,ChatGPT Pro 500,app_store_ios,month,52900,INR,,unknown,2026-12-25,no,"ChatGPT Pro 500 | ₹ 52,900",price_as_chatgpt_in
+IND,Anthropic,Claude Pro,app_store_ios,month,1999,INR,,unknown,2026-12-25,no,"Claude Pro - Monthly | ₹ 1,999",price_as_claude_in
+IND,Anthropic,Claude Max 5x,app_store_ios,month,12900,INR,,unknown,2026-12-25,yes,"Claude Max - Monthly | ₹ 12,900",price_as_claude_in
+IND,Anthropic,Claude Pro,app_store_ios,year,19900,INR,,unknown,2026-12-25,no,"Claude Pro - Annual | ₹ 19,900",price_as_claude_in
+IND,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,24900,INR,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | ₹ 24,900",price_as_claude_in
+IND,Google,Google AI Pro,app_store_ios,month,1950,INR,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | ₹ 1,950 [Gemini app]",price_as_gemini_in
+IND,Google,Google AI Plus,app_store_ios,month,479,INR,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | ₹ 479 [Gemini app],price_as_gemini_in
+IND,Google,Google AI Plus,app_store_ios,unknown,4800,INR,,unknown,2026-12-25,yes,"Google AI Plus (400 GB) | ₹ 4,800 [Gemini app]",price_as_gemini_in
+IND,xAI,SuperGrok,app_store_ios,month,2900,INR,,unknown,2026-12-25,yes,"SuperGrok | ₹ 2,900",price_as_grok_in
+IND,xAI,SuperGrok,app_store_ios,unknown,29000,INR,,unknown,2026-12-25,yes,"SuperGrok | ₹ 29,000",price_as_grok_in
+IND,xAI,SuperGrok Plus,app_store_ios,month,9900,INR,,unknown,2026-12-25,yes,"SuperGrok Plus | ₹ 9,900",price_as_grok_in
+IND,xAI,SuperGrok Heavy,app_store_ios,month,29900,INR,,unknown,2026-12-25,no,"SuperGrok Heavy | ₹ 29,900",price_as_grok_in
+IND,xAI,SuperGrok Plus,app_store_ios,unknown,99900,INR,,unknown,2026-12-25,yes,"SuperGrok Plus | ₹ 99,900",price_as_grok_in
+IND,Moonshot (Kimi),Plus,app_store_ios,month,1999,INR,,unknown,2026-12-25,no,"Plus | ₹ 1,999",price_as_kimi_in
+IND,Moonshot (Kimi),Ultra,app_store_ios,year,199900,INR,,unknown,2026-12-25,no,"Ultra Annual Plan | ₹ 199,900",price_as_kimi_in
+IND,Moonshot (Kimi),Ultra,app_store_ios,month,19900,INR,,unknown,2026-12-25,no,"Ultra | ₹ 19,900",price_as_kimi_in
+IND,Moonshot (Kimi),Max,app_store_ios,year,99900,INR,,unknown,2026-12-25,no,"Max Annual Plan | ₹ 99,900",price_as_kimi_in
+IND,Moonshot (Kimi),Max,app_store_ios,month,9900,INR,,unknown,2026-12-25,no,"Max | ₹ 9,900",price_as_kimi_in
+IND,Moonshot (Kimi),Pro,app_store_ios,year,39900,INR,,unknown,2026-12-25,no,"Pro Annual Plan | ₹ 39,900",price_as_kimi_in
+IND,Moonshot (Kimi),Pro,app_store_ios,month,3999,INR,,unknown,2026-12-25,no,"Pro | ₹ 3,999",price_as_kimi_in
+IND,Moonshot (Kimi),Plus,app_store_ios,year,19900,INR,,unknown,2026-12-25,no,"Plus Annual Plan | ₹ 19,900",price_as_kimi_in
+IND,Google,Google AI Plus,app_store_ios,month,950,INR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | ₹ 950 [Google One app],price_as_googleone_in
+BRA,OpenAI,ChatGPT Plus,app_store_ios,month,99.9,BRL,,unknown,2026-12-25,yes,"ChatGPT Plus | R$ 99,90",price_as_chatgpt_br
+BRA,OpenAI,ChatGPT Go,app_store_ios,month,39.9,BRL,,unknown,2026-12-25,no,"ChatGPT Go | R$ 39,90",price_as_chatgpt_br
+BRA,OpenAI,ChatGPT Pro 100,app_store_ios,month,524.9,BRL,,unknown,2026-12-25,no,"ChatGPT Pro 100 | R$ 524,90",price_as_chatgpt_br
+BRA,OpenAI,ChatGPT Pro 200,app_store_ios,month,999.9,BRL,,unknown,2026-12-25,no,"ChatGPT Pro 200 | R$ 999,90",price_as_chatgpt_br
+BRA,OpenAI,ChatGPT Plus,app_store_ios,unknown,999.9,BRL,,unknown,2026-12-25,yes,"ChatGPT Plus | R$ 999,90",price_as_chatgpt_br
+BRA,OpenAI,ChatGPT Pro 500,app_store_ios,month,2599.9,BRL,,unknown,2026-12-25,no,"ChatGPT Pro 500 | R$ 2.599,90",price_as_chatgpt_br
+BRA,Anthropic,Claude Pro,app_store_ios,month,129.9,BRL,,unknown,2026-12-25,no,"Claude Pro - Monthly | R$ 129,90",price_as_claude_br
+BRA,Anthropic,Claude Max 5x,app_store_ios,month,799.9,BRL,,unknown,2026-12-25,yes,"Claude Max - Monthly | R$ 799,90",price_as_claude_br
+BRA,Anthropic,Claude Pro,app_store_ios,year,1299.9,BRL,,unknown,2026-12-25,no,"Claude Pro - Annual | R$ 1.299,90",price_as_claude_br
+BRA,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,1499.9,BRL,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | R$ 1.499,90",price_as_claude_br
+BRA,Google,Google AI Pro,app_store_ios,month,96.9,BRL,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | R$ 96,90 [Gemini app]",price_as_gemini_br
+BRA,Google,Google AI Plus,app_store_ios,month,24.99,BRL,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | R$ 24,99 [Gemini app]",price_as_gemini_br
+BRA,Google,Google AI Plus,app_store_ios,month,49.99,BRL,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | R$ 49,99 [Gemini app]",price_as_gemini_br
+BRA,xAI,SuperGrok,app_store_ios,month,149.9,BRL,,unknown,2026-12-25,yes,"SuperGrok | R$ 149,90",price_as_grok_br
+BRA,xAI,SuperGrok Lite,app_store_ios,month,59.9,BRL,,unknown,2026-12-25,no,"SuperGrok Lite | R$ 59,90",price_as_grok_br
+BRA,xAI,SuperGrok Heavy,app_store_ios,month,1999.9,BRL,,unknown,2026-12-25,no,"SuperGrok Heavy | R$ 1.999,90",price_as_grok_br
+BRA,xAI,SuperGrok Plus,app_store_ios,month,599.9,BRL,,unknown,2026-12-25,no,"SuperGrok Plus | R$ 599,90",price_as_grok_br
+BRA,xAI,SuperGrok,app_store_ios,unknown,1499.9,BRL,,unknown,2026-12-25,yes,"SuperGrok | R$ 1.499,90",price_as_grok_br
+BRA,Moonshot (Kimi),Plus,app_store_ios,month,119.9,BRL,,unknown,2026-12-25,no,"Plus | R$ 119,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Ultra,app_store_ios,year,12999,BRL,,unknown,2026-12-25,no,"Ultra Annual Plan | R$ 12.999,00",price_as_kimi_br
+BRA,Moonshot (Kimi),Ultra,app_store_ios,month,1299.9,BRL,,unknown,2026-12-25,no,"Ultra | R$ 1.299,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Max,app_store_ios,year,5999.9,BRL,,unknown,2026-12-25,no,"Max Annual Plan | R$ 5.999,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Max,app_store_ios,month,599.9,BRL,,unknown,2026-12-25,no,"Max | R$ 599,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Pro,app_store_ios,year,2499.9,BRL,,unknown,2026-12-25,no,"Pro Annual Plan | R$ 2.499,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Pro,app_store_ios,month,249.9,BRL,,unknown,2026-12-25,no,"Pro | R$ 249,90",price_as_kimi_br
+BRA,Moonshot (Kimi),Plus,app_store_ios,year,1199.9,BRL,,unknown,2026-12-25,no,"Plus Annual Plan | R$ 1.199,90",price_as_kimi_br
+BRA,Google,Google AI Plus,app_store_ios,month,49.99,BRL,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | R$ 49,99 [Google One app]",price_as_googleone_br
+MEX,OpenAI,ChatGPT Plus,app_store_ios,month,399,MXN,,unknown,2026-12-25,yes,ChatGPT Plus | $399.00,price_as_chatgpt_mx
+MEX,OpenAI,ChatGPT Go,app_store_ios,month,129,MXN,,unknown,2026-12-25,no,ChatGPT Go | $129.00,price_as_chatgpt_mx
+MEX,OpenAI,ChatGPT Pro 100,app_store_ios,month,1989,MXN,,unknown,2026-12-25,no,"ChatGPT Pro 100 | $1,989.00",price_as_chatgpt_mx
+MEX,OpenAI,ChatGPT Pro 200,app_store_ios,month,3999,MXN,,unknown,2026-12-25,no,"ChatGPT Pro 200 | $3,999.00",price_as_chatgpt_mx
+MEX,OpenAI,ChatGPT Plus,app_store_ios,unknown,3999,MXN,,unknown,2026-12-25,yes,"ChatGPT Plus | $3,999.00",price_as_chatgpt_mx
+MEX,OpenAI,ChatGPT Pro 500,app_store_ios,month,9899,MXN,,unknown,2026-12-25,no,"ChatGPT Pro 500 | $9,899.00",price_as_chatgpt_mx
+MEX,Anthropic,Claude Pro,app_store_ios,month,399,MXN,,unknown,2026-12-25,no,Claude Pro - Monthly | $399.00,price_as_claude_mx
+MEX,Anthropic,Claude Max 5x,app_store_ios,month,2499,MXN,,unknown,2026-12-25,yes,"Claude Max - Monthly | $2,499.00",price_as_claude_mx
+MEX,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,4999,MXN,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | $4,999.00",price_as_claude_mx
+MEX,Anthropic,Claude Pro,app_store_ios,year,4999,MXN,,unknown,2026-12-25,no,"Claude Pro - Annual | $4,999.00",price_as_claude_mx
+MEX,Google,Google AI Plus,app_store_ios,month,99,MXN,,unknown,2026-12-25,no,Google AI Plus (400 GB) | $99.00 [Gemini app],price_as_gemini_mx
+MEX,Google,Google AI Pro,app_store_ios,month,395,MXN,,unknown,2026-12-25,no,Google AI Pro (5 TB) | $395.00 [Gemini app],price_as_gemini_mx
+MEX,Google,Google AI Ultra,app_store_ios,month,3949,MXN,,unknown,2026-12-25,no,"Google AI Ultra (30 TB) | $3,949.00 [Gemini app]",price_as_gemini_mx
+MEX,xAI,SuperGrok,app_store_ios,month,599,MXN,,unknown,2026-12-25,yes,SuperGrok | $599.00,price_as_grok_mx
+MEX,xAI,SuperGrok Lite,app_store_ios,month,199,MXN,,unknown,2026-12-25,no,SuperGrok Lite | $199.00,price_as_grok_mx
+MEX,xAI,SuperGrok Heavy,app_store_ios,month,5999,MXN,,unknown,2026-12-25,no,"SuperGrok Heavy | $5,999.00",price_as_grok_mx
+MEX,xAI,SuperGrok Plus,app_store_ios,month,1999,MXN,,unknown,2026-12-25,no,"SuperGrok Plus | $1,999.00",price_as_grok_mx
+MEX,xAI,SuperGrok,app_store_ios,unknown,5999,MXN,,unknown,2026-12-25,yes,"SuperGrok | $5,999.00",price_as_grok_mx
+MEX,Moonshot (Kimi),Plus,app_store_ios,month,399,MXN,,unknown,2026-12-25,no,Plus | $399.00,price_as_kimi_mx
+MEX,Moonshot (Kimi),Ultra,app_store_ios,year,39999,MXN,,unknown,2026-12-25,no,"Ultra Annual Plan | $39,999.00",price_as_kimi_mx
+MEX,Moonshot (Kimi),Ultra,app_store_ios,month,3999,MXN,,unknown,2026-12-25,no,"Ultra | $3,999.00",price_as_kimi_mx
+MEX,Moonshot (Kimi),Max,app_store_ios,year,19999,MXN,,unknown,2026-12-25,no,"Max Annual Plan | $19,999.00",price_as_kimi_mx
+MEX,Moonshot (Kimi),Max,app_store_ios,month,1999,MXN,,unknown,2026-12-25,no,"Max | $1,999.00",price_as_kimi_mx
+MEX,Moonshot (Kimi),Pro,app_store_ios,year,7999,MXN,,unknown,2026-12-25,no,"Pro Annual Plan | $7,999.00",price_as_kimi_mx
+MEX,Moonshot (Kimi),Pro,app_store_ios,month,799,MXN,,unknown,2026-12-25,no,Pro | $799.00,price_as_kimi_mx
+MEX,Moonshot (Kimi),Plus,app_store_ios,year,3999,MXN,,unknown,2026-12-25,no,"Plus Annual Plan | $3,999.00",price_as_kimi_mx
+MEX,Google,Google AI Plus,app_store_ios,month,199,MXN,,unknown,2026-12-25,no,Google AI Plus (2 TB) | $199.00 [Google One app],price_as_googleone_mx
+IDN,OpenAI,ChatGPT Go,app_store_ios,month,75000,IDR,,unknown,2026-12-25,no,ChatGPT Go | Rp 75ribu,price_as_chatgpt_id
+IDN,OpenAI,ChatGPT Plus,app_store_ios,month,349000,IDR,,unknown,2026-12-25,yes,ChatGPT Plus | Rp 349ribu,price_as_chatgpt_id
+IDN,OpenAI,ChatGPT Pro 100,app_store_ios,month,1889000.0,IDR,,unknown,2026-12-25,no,"ChatGPT Pro 100 | Rp 1,889juta",price_as_chatgpt_id
+IDN,OpenAI,ChatGPT Pro 200,app_store_ios,month,3499000.0,IDR,,unknown,2026-12-25,no,"ChatGPT Pro 200 | Rp 3,499juta",price_as_chatgpt_id
+IDN,OpenAI,ChatGPT Plus,app_store_ios,unknown,3499000.0,IDR,,unknown,2026-12-25,yes,"ChatGPT Plus | Rp 3,499juta",price_as_chatgpt_id
+IDN,OpenAI,ChatGPT Pro 500,app_store_ios,month,9399000.0,IDR,,unknown,2026-12-25,no,"ChatGPT Pro 500 | Rp 9,399juta",price_as_chatgpt_id
+IDN,Anthropic,Claude Pro,app_store_ios,month,349000,IDR,,unknown,2026-12-25,no,Claude Pro - Monthly | Rp 349ribu,price_as_claude_id
+IDN,Anthropic,Claude Max 5x,app_store_ios,month,1999000.0,IDR,,unknown,2026-12-25,yes,"Claude Max - Monthly | Rp 1,999juta",price_as_claude_id
+IDN,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,3999000.0,IDR,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | Rp 3,999juta",price_as_claude_id
+IDN,Anthropic,Claude Pro,app_store_ios,year,3999000.0,IDR,,unknown,2026-12-25,no,"Claude Pro - Annual | Rp 3,999juta",price_as_claude_id
+IDN,Google,Google AI Pro,app_store_ios,month,359000,IDR,,unknown,2026-12-25,no,Google AI Pro (5 TB) | Rp 359ribu [Gemini app],price_as_gemini_id
+IDN,Google,Google AI Plus,app_store_ios,month,91000,IDR,,unknown,2026-12-25,no,Google AI Plus (400 GB) | Rp 91ribu [Gemini app],price_as_gemini_id
+IDN,xAI,SuperGrok,app_store_ios,month,499000,IDR,,unknown,2026-12-25,yes,SuperGrok | Rp 499ribu,price_as_grok_id
+IDN,xAI,SuperGrok Lite,app_store_ios,month,169000,IDR,,unknown,2026-12-25,no,SuperGrok Lite | Rp 169ribu,price_as_grok_id
+IDN,xAI,SuperGrok Heavy,app_store_ios,month,4999000.0,IDR,,unknown,2026-12-25,no,"SuperGrok Heavy | Rp 4,999juta",price_as_grok_id
+IDN,xAI,SuperGrok Plus,app_store_ios,month,1699000.0,IDR,,unknown,2026-12-25,no,"SuperGrok Plus | Rp 1,699juta",price_as_grok_id
+IDN,xAI,SuperGrok,app_store_ios,unknown,4999000.0,IDR,,unknown,2026-12-25,yes,"SuperGrok | Rp 4,999juta",price_as_grok_id
+IDN,Moonshot (Kimi),Plus,app_store_ios,month,399000,IDR,,unknown,2026-12-25,no,Plus | Rp 399ribu,price_as_kimi_id
+IDN,Moonshot (Kimi),Pro,app_store_ios,month,799000,IDR,,unknown,2026-12-25,no,Pro | Rp 799ribu,price_as_kimi_id
+IDN,Moonshot (Kimi),Ultra,app_store_ios,year,39999000.0,IDR,,unknown,2026-12-25,no,"Ultra Annual Plan | Rp 39,999juta",price_as_kimi_id
+IDN,Moonshot (Kimi),Ultra,app_store_ios,month,3999000.0,IDR,,unknown,2026-12-25,no,"Ultra | Rp 3,999juta",price_as_kimi_id
+IDN,Moonshot (Kimi),Max,app_store_ios,year,19999000.0,IDR,,unknown,2026-12-25,no,"Max Annual Plan | Rp 19,999juta",price_as_kimi_id
+IDN,Moonshot (Kimi),Max,app_store_ios,month,1999000.0,IDR,,unknown,2026-12-25,no,"Max | Rp 1,999juta",price_as_kimi_id
+IDN,Moonshot (Kimi),Pro,app_store_ios,year,6999000.0,IDR,,unknown,2026-12-25,no,"Pro Annual Plan | Rp 6,999juta",price_as_kimi_id
+IDN,Moonshot (Kimi),Plus,app_store_ios,year,3999000.0,IDR,,unknown,2026-12-25,no,"Plus Annual Plan | Rp 3,999juta",price_as_kimi_id
+IDN,Google,Google AI Plus,app_store_ios,month,179000,IDR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | Rp 179ribu [Google One app],price_as_googleone_id
+VNM,OpenAI,ChatGPT Go,app_store_ios,month,132000,VND,,unknown,2026-12-25,no,ChatGPT Go | 132.000đ,price_as_chatgpt_vn
+VNM,OpenAI,ChatGPT Plus,app_store_ios,month,499000,VND,,unknown,2026-12-25,yes,ChatGPT Plus | 499.000đ,price_as_chatgpt_vn
+VNM,OpenAI,ChatGPT Pro 100,app_store_ios,month,2849000,VND,,unknown,2026-12-25,no,ChatGPT Pro 100 | 2.849.000đ,price_as_chatgpt_vn
+VNM,OpenAI,ChatGPT Pro 200,app_store_ios,month,4999000,VND,,unknown,2026-12-25,no,ChatGPT Pro 200 | 4.999.000đ,price_as_chatgpt_vn
+VNM,OpenAI,ChatGPT Plus,app_store_ios,unknown,4999000,VND,,unknown,2026-12-25,yes,ChatGPT Plus | 4.999.000đ,price_as_chatgpt_vn
+VNM,OpenAI,ChatGPT Pro 500,app_store_ios,month,14199000,VND,,unknown,2026-12-25,no,ChatGPT Pro 500 | 14.199.000đ,price_as_chatgpt_vn
+VNM,Anthropic,Claude Pro,app_store_ios,month,599000,VND,,unknown,2026-12-25,no,Claude Pro - Monthly | 599.000đ,price_as_claude_vn
+VNM,Anthropic,Claude Max 5x,app_store_ios,month,3999000,VND,,unknown,2026-12-25,yes,Claude Max - Monthly | 3.999.000đ,price_as_claude_vn
+VNM,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,7999000,VND,,unknown,2026-12-25,yes,Claude Ultra - Monthly | 7.999.000đ,price_as_claude_vn
+VNM,Anthropic,Claude Pro,app_store_ios,year,6999000,VND,,unknown,2026-12-25,no,Claude Pro - Annual | 6.999.000đ,price_as_claude_vn
+VNM,Google,Google AI Pro,app_store_ios,month,489000,VND,,unknown,2026-12-25,no,Google AI Pro (5 TB) | 489.000đ [Gemini app],price_as_gemini_vn
+VNM,Google,Google AI Plus,app_store_ios,month,132000,VND,,unknown,2026-12-25,no,Google AI Plus (400 GB) | 132.000đ [Gemini app],price_as_gemini_vn
+VNM,xAI,SuperGrok,app_store_ios,month,799000,VND,,unknown,2026-12-25,yes,SuperGrok | 799.000đ,price_as_grok_vn
+VNM,xAI,SuperGrok Lite,app_store_ios,month,299000,VND,,unknown,2026-12-25,no,SuperGrok Lite | 299.000đ,price_as_grok_vn
+VNM,xAI,SuperGrok Heavy,app_store_ios,month,7999000,VND,,unknown,2026-12-25,no,SuperGrok Heavy | 7.999.000đ,price_as_grok_vn
+VNM,xAI,SuperGrok Plus,app_store_ios,month,2999000,VND,,unknown,2026-12-25,no,SuperGrok Plus | 2.999.000đ,price_as_grok_vn
+VNM,xAI,SuperGrok,app_store_ios,unknown,7999000,VND,,unknown,2026-12-25,yes,SuperGrok | 7.999.000đ,price_as_grok_vn
+VNM,Moonshot (Kimi),Ultra,app_store_ios,year,59999000,VND,,unknown,2026-12-25,no,Ultra Annual Plan | 59.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Ultra,app_store_ios,month,5999000,VND,,unknown,2026-12-25,no,Ultra | 5.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Max,app_store_ios,year,29999000,VND,,unknown,2026-12-25,no,Max Annual Plan | 29.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Max,app_store_ios,month,2999000,VND,,unknown,2026-12-25,no,Max | 2.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Pro,app_store_ios,year,9999000,VND,,unknown,2026-12-25,no,Pro Annual Plan | 9.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Pro,app_store_ios,month,1199000,VND,,unknown,2026-12-25,no,Pro | 1.199.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Plus,app_store_ios,year,5999000,VND,,unknown,2026-12-25,no,Plus Annual Plan | 5.999.000đ,price_as_kimi_vn
+VNM,Moonshot (Kimi),Plus,app_store_ios,month,599000,VND,,unknown,2026-12-25,no,Plus | 599.000đ,price_as_kimi_vn
+VNM,Google,Google AI Plus,app_store_ios,month,259000,VND,,unknown,2026-12-25,no,Google AI Plus (2 TB) | 259.000đ [Google One app],price_as_googleone_vn
+PAK,OpenAI,ChatGPT Go,app_store_ios,month,1400,PKR,,unknown,2026-12-25,no,"ChatGPT Go | Rs 1,400.00",price_as_chatgpt_pk
+PAK,OpenAI,ChatGPT Plus,app_store_ios,month,4900,PKR,,unknown,2026-12-25,yes,"ChatGPT Plus | Rs 4,900.00",price_as_chatgpt_pk
+PAK,OpenAI,ChatGPT Pro 100,app_store_ios,month,27999,PKR,,unknown,2026-12-25,no,"ChatGPT Pro 100 | Rs 27,999.00",price_as_chatgpt_pk
+PAK,OpenAI,ChatGPT Pro 200,app_store_ios,month,49900,PKR,,unknown,2026-12-25,no,"ChatGPT Pro 200 | Rs 49,900.00",price_as_chatgpt_pk
+PAK,OpenAI,ChatGPT Plus,app_store_ios,unknown,49900,PKR,,unknown,2026-12-25,yes,"ChatGPT Plus | Rs 49,900.00",price_as_chatgpt_pk
+PAK,OpenAI,ChatGPT Pro 500,app_store_ios,month,139999,PKR,,unknown,2026-12-25,no,"ChatGPT Pro 500 | Rs 139,999.00",price_as_chatgpt_pk
+PAK,Anthropic,Claude Pro,app_store_ios,month,4900,PKR,,unknown,2026-12-25,no,"Claude Pro - Monthly | Rs 4,900.00",price_as_claude_pk
+PAK,Anthropic,Claude Max 5x,app_store_ios,month,34900,PKR,,unknown,2026-12-25,yes,"Claude Max - Monthly | Rs 34,900.00",price_as_claude_pk
+PAK,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,69900,PKR,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | Rs 69,900.00",price_as_claude_pk
+PAK,Anthropic,Claude Pro,app_store_ios,year,59900,PKR,,unknown,2026-12-25,no,"Claude Pro - Annual | Rs 59,900.00",price_as_claude_pk
+PAK,Google,Google AI Pro,app_store_ios,month,5600,PKR,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | Rs 5,600.00 [Gemini app]",price_as_gemini_pk
+PAK,Google,Google AI Plus,app_store_ios,month,1400,PKR,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | Rs 1,400.00 [Gemini app]",price_as_gemini_pk
+PAK,Google,Google AI Plus,app_store_ios,month,2800,PKR,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | Rs 2,800.00 [Gemini app]",price_as_gemini_pk
+PAK,xAI,SuperGrok,app_store_ios,month,7900,PKR,,unknown,2026-12-25,yes,"SuperGrok | Rs 7,900.00",price_as_grok_pk
+PAK,xAI,SuperGrok Lite,app_store_ios,month,2900,PKR,,unknown,2026-12-25,no,"SuperGrok Lite | Rs 2,900.00",price_as_grok_pk
+PAK,xAI,SuperGrok Plus,app_store_ios,month,24900,PKR,,unknown,2026-12-25,no,"SuperGrok Plus | Rs 24,900.00",price_as_grok_pk
+PAK,xAI,SuperGrok Heavy,app_store_ios,month,79900,PKR,,unknown,2026-12-25,no,"SuperGrok Heavy | Rs 79,900.00",price_as_grok_pk
+PAK,xAI,SuperGrok,app_store_ios,unknown,79900,PKR,,unknown,2026-12-25,yes,"SuperGrok | Rs 79,900.00",price_as_grok_pk
+PAK,Moonshot (Kimi),Ultra,app_store_ios,year,499900,PKR,,unknown,2026-12-25,no,"Ultra Annual Plan | Rs 499,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Ultra,app_store_ios,month,49900,PKR,,unknown,2026-12-25,no,"Ultra | Rs 49,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Max,app_store_ios,year,249900,PKR,,unknown,2026-12-25,no,"Max Annual Plan | Rs 249,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Max,app_store_ios,month,24900,PKR,,unknown,2026-12-25,no,"Max | Rs 24,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Pro,app_store_ios,year,99900,PKR,,unknown,2026-12-25,no,"Pro Annual Plan | Rs 99,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Pro,app_store_ios,month,9900,PKR,,unknown,2026-12-25,no,"Pro | Rs 9,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Plus,app_store_ios,year,49900,PKR,,unknown,2026-12-25,no,"Plus Annual Plan | Rs 49,900.00",price_as_kimi_pk
+PAK,Moonshot (Kimi),Plus,app_store_ios,month,4900,PKR,,unknown,2026-12-25,no,"Plus | Rs 4,900.00",price_as_kimi_pk
+PAK,Google,Google AI Plus,app_store_ios,month,2800,PKR,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | Rs 2,800.00 [Google One app]",price_as_googleone_pk
+ARG,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 19.99,price_as_chatgpt_ar
+ARG,OpenAI,ChatGPT Go,app_store_ios,month,5.99,USD,,unknown,2026-12-25,no,ChatGPT Go | USD 5.99,price_as_chatgpt_ar
+ARG,OpenAI,ChatGPT Pro 100,app_store_ios,month,100,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | USD 100.00,price_as_chatgpt_ar
+ARG,OpenAI,ChatGPT Pro 200,app_store_ios,month,200,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | USD 200.00,price_as_chatgpt_ar
+ARG,OpenAI,ChatGPT Plus,app_store_ios,unknown,200,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 200.00,price_as_chatgpt_ar
+ARG,OpenAI,ChatGPT Pro 500,app_store_ios,month,500,USD,,unknown,2026-12-25,no,ChatGPT Pro 500 | USD 500.00,price_as_chatgpt_ar
+ARG,Anthropic,Claude Pro,app_store_ios,month,20,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | USD 20.00,price_as_claude_ar
+ARG,Anthropic,Claude Max 5x,app_store_ios,month,124.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | USD 124.99,price_as_claude_ar
+ARG,Anthropic,Claude Pro,app_store_ios,year,214.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | USD 214.99,price_as_claude_ar
+ARG,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,249.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | USD 249.99,price_as_claude_ar
+ARG,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus (400 GB) | USD 4.99 [Gemini app],price_as_gemini_ar
+ARG,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro (5 TB) | USD 19.99 [Gemini app],price_as_gemini_ar
+ARG,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | USD 9.99 [Gemini app],price_as_gemini_ar
+ARG,xAI,SuperGrok,app_store_ios,month,30,USD,,unknown,2026-12-25,yes,SuperGrok | USD 30.00,price_as_grok_ar
+ARG,xAI,SuperGrok Lite,app_store_ios,month,10,USD,,unknown,2026-12-25,no,SuperGrok Lite | USD 10.00,price_as_grok_ar
+ARG,xAI,SuperGrok Heavy,app_store_ios,month,300,USD,,unknown,2026-12-25,no,SuperGrok Heavy | USD 300.00,price_as_grok_ar
+ARG,xAI,SuperGrok Plus,app_store_ios,month,100,USD,,unknown,2026-12-25,no,SuperGrok Plus | USD 100.00,price_as_grok_ar
+ARG,xAI,SuperGrok,app_store_ios,unknown,300,USD,,unknown,2026-12-25,yes,SuperGrok | USD 300.00,price_as_grok_ar
+ARG,Moonshot (Kimi),Ultra,app_store_ios,year,1999,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | USD 1,999.00",price_as_kimi_ar
+ARG,Moonshot (Kimi),Ultra,app_store_ios,month,199,USD,,unknown,2026-12-25,no,Ultra | USD 199.00,price_as_kimi_ar
+ARG,Moonshot (Kimi),Max,app_store_ios,year,949,USD,,unknown,2026-12-25,no,Max Annual Plan | USD 949.00,price_as_kimi_ar
+ARG,Moonshot (Kimi),Max,app_store_ios,month,99,USD,,unknown,2026-12-25,no,Max | USD 99.00,price_as_kimi_ar
+ARG,Moonshot (Kimi),Pro,app_store_ios,year,374.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | USD 374.99,price_as_kimi_ar
+ARG,Moonshot (Kimi),Pro,app_store_ios,month,39,USD,,unknown,2026-12-25,no,Pro | USD 39.00,price_as_kimi_ar
+ARG,Moonshot (Kimi),Plus,app_store_ios,year,180.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | USD 180.99,price_as_kimi_ar
+ARG,Moonshot (Kimi),Plus,app_store_ios,month,19,USD,,unknown,2026-12-25,no,Plus | USD 19.00,price_as_kimi_ar
+ARG,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | USD 9.99 [Google One app],price_as_googleone_ar
+COL,OpenAI,ChatGPT Go,app_store_ios,month,24900,COP,,unknown,2026-12-25,no,"ChatGPT Go | $ 24.900,00",price_as_chatgpt_co
+COL,OpenAI,ChatGPT Plus,app_store_ios,month,99900,COP,,unknown,2026-12-25,yes,"ChatGPT Plus | $ 99.900,00",price_as_chatgpt_co
+COL,OpenAI,ChatGPT Pro 100,app_store_ios,month,364900,COP,,unknown,2026-12-25,no,"ChatGPT Pro 100 | $ 364.900,00",price_as_chatgpt_co
+COL,OpenAI,ChatGPT Pro 200,app_store_ios,month,999900,COP,,unknown,2026-12-25,no,"ChatGPT Pro 200 | $ 999.900,00",price_as_chatgpt_co
+COL,OpenAI,ChatGPT Plus,app_store_ios,unknown,999900,COP,,unknown,2026-12-25,yes,"ChatGPT Plus | $ 999.900,00",price_as_chatgpt_co
+COL,OpenAI,ChatGPT Pro 500,app_store_ios,month,1819900,COP,,unknown,2026-12-25,no,"ChatGPT Pro 500 | $ 1.819.900,00",price_as_chatgpt_co
+COL,Anthropic,Claude Pro,app_store_ios,month,99900,COP,,unknown,2026-12-25,no,"Claude Pro - Monthly | $ 99.900,00",price_as_claude_co
+COL,Anthropic,Claude Max 5x,app_store_ios,month,599900,COP,,unknown,2026-12-25,yes,"Claude Max - Monthly | $ 599.900,00",price_as_claude_co
+COL,Anthropic,Claude Pro,app_store_ios,year,999900,COP,,unknown,2026-12-25,no,"Claude Pro - Annual | $ 999.900,00",price_as_claude_co
+COL,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,1199900,COP,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | $ 1.199.900,00",price_as_claude_co
+COL,Google,Google AI Plus,app_store_ios,month,19900,COP,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | $ 19.900,00 [Gemini app]",price_as_gemini_co
+COL,Google,Google AI Pro,app_store_ios,month,79000,COP,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | $ 79.000,00 [Gemini app]",price_as_gemini_co
+COL,xAI,SuperGrok,app_store_ios,month,129900,COP,,unknown,2026-12-25,yes,"SuperGrok | $ 129.900,00",price_as_grok_co
+COL,xAI,SuperGrok Lite,app_store_ios,month,49900,COP,,unknown,2026-12-25,no,"SuperGrok Lite | $ 49.900,00",price_as_grok_co
+COL,xAI,SuperGrok Heavy,app_store_ios,month,1299900,COP,,unknown,2026-12-25,no,"SuperGrok Heavy | $ 1.299.900,00",price_as_grok_co
+COL,xAI,SuperGrok,app_store_ios,unknown,1299900,COP,,unknown,2026-12-25,yes,"SuperGrok | $ 1.299.900,00",price_as_grok_co
+COL,xAI,SuperGrok Plus,app_store_ios,month,499900,COP,,unknown,2026-12-25,no,"SuperGrok Plus | $ 499.900,00",price_as_grok_co
+COL,Moonshot (Kimi),Ultra,app_store_ios,year,9999900,COP,,unknown,2026-12-25,no,"Ultra Annual Plan | $ 9.999.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Ultra,app_store_ios,month,999900,COP,,unknown,2026-12-25,no,"Ultra | $ 999.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Max,app_store_ios,year,3999900,COP,,unknown,2026-12-25,no,"Max Annual Plan | $ 3.999.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Max,app_store_ios,month,499900,COP,,unknown,2026-12-25,no,"Max | $ 499.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Pro,app_store_ios,year,1799900,COP,,unknown,2026-12-25,no,"Pro Annual Plan | $ 1.799.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Pro,app_store_ios,month,199900,COP,,unknown,2026-12-25,no,"Pro | $ 199.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Plus,app_store_ios,year,799900,COP,,unknown,2026-12-25,no,"Plus Annual Plan | $ 799.900,00",price_as_kimi_co
+COL,Moonshot (Kimi),Plus,app_store_ios,month,89900,COP,,unknown,2026-12-25,no,"Plus | $ 89.900,00",price_as_kimi_co
+COL,Google,Google AI Plus,app_store_ios,month,44900,COP,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | $ 44.900,00 [Google One app]",price_as_googleone_co
+PER,OpenAI,ChatGPT Go,app_store_ios,month,19.9,PEN,,unknown,2026-12-25,no,ChatGPT Go | S/ 19.90,price_as_chatgpt_pe
+PER,OpenAI,ChatGPT Plus,app_store_ios,month,79.9,PEN,,unknown,2026-12-25,yes,ChatGPT Plus | S/ 79.90,price_as_chatgpt_pe
+PER,OpenAI,ChatGPT Pro 100,app_store_ios,month,394.9,PEN,,unknown,2026-12-25,no,ChatGPT Pro 100 | S/ 394.90,price_as_chatgpt_pe
+PER,OpenAI,ChatGPT Pro 200,app_store_ios,month,799.9,PEN,,unknown,2026-12-25,no,ChatGPT Pro 200 | S/ 799.90,price_as_chatgpt_pe
+PER,OpenAI,ChatGPT Plus,app_store_ios,unknown,899.9,PEN,,unknown,2026-12-25,yes,ChatGPT Plus | S/ 899.90,price_as_chatgpt_pe
+PER,OpenAI,ChatGPT Pro 500,app_store_ios,month,1969.9,PEN,,unknown,2026-12-25,no,"ChatGPT Pro 500 | S/ 1,969.90",price_as_chatgpt_pe
+PER,Anthropic,Claude Pro,app_store_ios,month,89.9,PEN,,unknown,2026-12-25,no,Claude Pro - Monthly | S/ 89.90,price_as_claude_pe
+PER,Anthropic,Claude Max 5x,app_store_ios,month,599.9,PEN,,unknown,2026-12-25,yes,Claude Max - Monthly | S/ 599.90,price_as_claude_pe
+PER,Anthropic,Claude Pro,app_store_ios,year,999.9,PEN,,unknown,2026-12-25,no,Claude Pro - Annual | S/ 999.90,price_as_claude_pe
+PER,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,999.9,PEN,,unknown,2026-12-25,yes,Claude Ultra - Monthly | S/ 999.90,price_as_claude_pe
+PER,Google,Google AI Plus,app_store_ios,month,17.99,PEN,,unknown,2026-12-25,no,Google AI Plus (400 GB) | S/ 17.99 [Gemini app],price_as_gemini_pe
+PER,Google,Google AI Pro,app_store_ios,month,73.9,PEN,,unknown,2026-12-25,no,Google AI Pro (5 TB) | S/ 73.90 [Gemini app],price_as_gemini_pe
+PER,xAI,SuperGrok,app_store_ios,month,119.9,PEN,,unknown,2026-12-25,yes,SuperGrok | S/ 119.90,price_as_grok_pe
+PER,xAI,SuperGrok Lite,app_store_ios,month,44.9,PEN,,unknown,2026-12-25,yes,SuperGrok Lite | S/ 44.90,price_as_grok_pe
+PER,xAI,SuperGrok,app_store_ios,month,129.9,PEN,,unknown,2026-12-25,yes,SuperGrok | S/ 129.90,price_as_grok_pe
+PER,xAI,SuperGrok Plus,app_store_ios,month,449.9,PEN,,unknown,2026-12-25,no,SuperGrok Plus | S/ 449.90,price_as_grok_pe
+PER,xAI,SuperGrok Heavy,app_store_ios,month,1299.9,PEN,,unknown,2026-12-25,no,"SuperGrok Heavy | S/ 1,299.90",price_as_grok_pe
+PER,xAI,SuperGrok,app_store_ios,unknown,1199.9,PEN,,unknown,2026-12-25,yes,"SuperGrok | S/ 1,199.90",price_as_grok_pe
+PER,xAI,SuperGrok Lite,app_store_ios,unknown,449.9,PEN,,unknown,2026-12-25,yes,SuperGrok Lite | S/ 449.90,price_as_grok_pe
+PER,Moonshot (Kimi),Ultra,app_store_ios,year,8999.9,PEN,,unknown,2026-12-25,no,"Ultra Annual Plan | S/ 8,999.90",price_as_kimi_pe
+PER,Moonshot (Kimi),Ultra,app_store_ios,month,899.9,PEN,,unknown,2026-12-25,no,Ultra | S/ 899.90,price_as_kimi_pe
+PER,Moonshot (Kimi),Max,app_store_ios,year,3999.9,PEN,,unknown,2026-12-25,no,"Max Annual Plan | S/ 3,999.90",price_as_kimi_pe
+PER,Moonshot (Kimi),Max,app_store_ios,month,399.9,PEN,,unknown,2026-12-25,no,Max | S/ 399.90,price_as_kimi_pe
+PER,Moonshot (Kimi),Pro,app_store_ios,year,1799.9,PEN,,unknown,2026-12-25,no,"Pro Annual Plan | S/ 1,799.90",price_as_kimi_pe
+PER,Moonshot (Kimi),Pro,app_store_ios,month,179.9,PEN,,unknown,2026-12-25,no,Pro | S/ 179.90,price_as_kimi_pe
+PER,Moonshot (Kimi),Plus,app_store_ios,year,799.9,PEN,,unknown,2026-12-25,no,Plus Annual Plan | S/ 799.90,price_as_kimi_pe
+PER,Moonshot (Kimi),Plus,app_store_ios,month,79.9,PEN,,unknown,2026-12-25,no,Plus | S/ 79.90,price_as_kimi_pe
+PER,Google,Google AI Plus,app_store_ios,month,35.99,PEN,,unknown,2026-12-25,no,Google AI Plus (2 TB) | S/ 35.99 [Google One app],price_as_googleone_pe
+TUR,OpenAI,ChatGPT Plus,app_store_ios,month,999.99,TRY,,unknown,2026-12-25,yes,"ChatGPT Plus | ₺999,99",price_as_chatgpt_tr
+TUR,OpenAI,ChatGPT Go,app_store_ios,month,249.99,TRY,,unknown,2026-12-25,no,"ChatGPT Go | ₺249,99",price_as_chatgpt_tr
+TUR,OpenAI,ChatGPT Pro 100,app_store_ios,month,5299.99,TRY,,unknown,2026-12-25,no,"ChatGPT Pro 100 | ₺5.299,99",price_as_chatgpt_tr
+TUR,OpenAI,ChatGPT Pro 200,app_store_ios,month,9999.99,TRY,,unknown,2026-12-25,no,"ChatGPT Pro 200 | ₺9.999,99",price_as_chatgpt_tr
+TUR,OpenAI,ChatGPT Pro 500,app_store_ios,month,26499,TRY,,unknown,2026-12-25,no,"ChatGPT Pro 500 | ₺26.499,00",price_as_chatgpt_tr
+TUR,OpenAI,ChatGPT Plus,app_store_ios,unknown,9999.99,TRY,,unknown,2026-12-25,yes,"ChatGPT Plus | ₺9.999,99",price_as_chatgpt_tr
+TUR,Anthropic,Claude Pro,app_store_ios,month,999.99,TRY,,unknown,2026-12-25,no,"Claude Pro - Monthly | ₺999,99",price_as_claude_tr
+TUR,Anthropic,Claude Max 5x,app_store_ios,month,6999.99,TRY,,unknown,2026-12-25,yes,"Claude Max - Monthly | ₺6.999,99",price_as_claude_tr
+TUR,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,12999.99,TRY,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | ₺12.999,99",price_as_claude_tr
+TUR,Anthropic,Claude Pro,app_store_ios,year,11999.99,TRY,,unknown,2026-12-25,no,"Claude Pro - Annual | ₺11.999,99",price_as_claude_tr
+TUR,Google,Google AI Plus,app_store_ios,month,249.99,TRY,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | ₺249,99 [Gemini app]",price_as_gemini_tr
+TUR,Google,Google AI Pro,app_store_ios,month,999.99,TRY,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | ₺999,99 [Gemini app]",price_as_gemini_tr
+TUR,Google,Google AI Plus,app_store_ios,month,499.99,TRY,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | ₺499,99 [Gemini app]",price_as_gemini_tr
+TUR,xAI,SuperGrok,app_store_ios,month,1299.99,TRY,,unknown,2026-12-25,yes,"SuperGrok | ₺1.299,99",price_as_grok_tr
+TUR,xAI,SuperGrok Lite,app_store_ios,month,499.99,TRY,,unknown,2026-12-25,no,"SuperGrok Lite | ₺499,99",price_as_grok_tr
+TUR,xAI,SuperGrok Heavy,app_store_ios,month,12999.99,TRY,,unknown,2026-12-25,no,"SuperGrok Heavy | ₺12.999,99",price_as_grok_tr
+TUR,xAI,SuperGrok Plus,app_store_ios,month,4999.99,TRY,,unknown,2026-12-25,no,"SuperGrok Plus | ₺4.999,99",price_as_grok_tr
+TUR,xAI,SuperGrok,app_store_ios,unknown,12999.99,TRY,,unknown,2026-12-25,yes,"SuperGrok | ₺12.999,99",price_as_grok_tr
+TUR,Moonshot (Kimi),Plus,app_store_ios,month,999.99,TRY,,unknown,2026-12-25,no,"Plus | ₺999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Pro,app_store_ios,month,1999.99,TRY,,unknown,2026-12-25,no,"Pro | ₺1.999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Ultra,app_store_ios,year,99999,TRY,,unknown,2026-12-25,no,"Ultra Annual Plan | ₺99.999,00",price_as_kimi_tr
+TUR,Moonshot (Kimi),Ultra,app_store_ios,month,9999.99,TRY,,unknown,2026-12-25,no,"Ultra | ₺9.999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Max,app_store_ios,year,49999.99,TRY,,unknown,2026-12-25,no,"Max Annual Plan | ₺49.999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Max,app_store_ios,month,4999.99,TRY,,unknown,2026-12-25,no,"Max | ₺4.999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Pro,app_store_ios,year,19999.99,TRY,,unknown,2026-12-25,no,"Pro Annual Plan | ₺19.999,99",price_as_kimi_tr
+TUR,Moonshot (Kimi),Plus,app_store_ios,year,9999.99,TRY,,unknown,2026-12-25,no,"Plus Annual Plan | ₺9.999,99",price_as_kimi_tr
+TUR,Google,Google AI Ultra,app_store_ios,month,4999.99,TRY,,unknown,2026-12-25,no,"Google AI Ultra (20 TB) | ₺4.999,99 [Google One app]",price_as_googleone_tr
+TUR,Google,Google AI Plus,app_store_ios,month,499.99,TRY,,unknown,2026-12-25,yes,"Google AI Plus (2 TB) | ₺499,99 [Google One app]",price_as_googleone_tr
+TUR,Google,Google AI Pro,app_store_ios,month,999.99,TRY,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | ₺999,99 [Google One app]",price_as_googleone_tr
+TUR,Google,Google AI Plus,app_store_ios,unknown,4999.99,TRY,,unknown,2026-12-25,yes,"Google AI Plus (2 TB) | ₺4.999,99 [Google One app]",price_as_googleone_tr
+TUR,Google,Google AI Ultra,app_store_ios,month,8999.99,TRY,,unknown,2026-12-25,no,"Google AI Ultra (30 TB) | ₺8.999,99 [Google One app]",price_as_googleone_tr
+NGA,OpenAI,ChatGPT Plus,app_store_ios,month,31500,NGN,,unknown,2026-12-25,yes,"ChatGPT Plus | ₦ 31,500.00",price_as_chatgpt_ng
+NGA,OpenAI,ChatGPT Go,app_store_ios,month,6900,NGN,,unknown,2026-12-25,no,"ChatGPT Go | ₦ 6,900.00",price_as_chatgpt_ng
+NGA,OpenAI,ChatGPT Pro 100,app_store_ios,month,144900,NGN,,unknown,2026-12-25,no,"ChatGPT Pro 100 | ₦ 144,900.00",price_as_chatgpt_ng
+NGA,OpenAI,ChatGPT Pro 200,app_store_ios,month,299900,NGN,,unknown,2026-12-25,no,"ChatGPT Pro 200 | ₦ 299,900.00",price_as_chatgpt_ng
+NGA,OpenAI,ChatGPT Plus,app_store_ios,unknown,299900,NGN,,unknown,2026-12-25,yes,"ChatGPT Plus | ₦ 299,900.00",price_as_chatgpt_ng
+NGA,OpenAI,ChatGPT Pro 500,app_store_ios,month,699900,NGN,,unknown,2026-12-25,no,"ChatGPT Pro 500 | ₦ 699,900.00",price_as_chatgpt_ng
+NGA,Anthropic,Claude Pro,app_store_ios,month,29900,NGN,,unknown,2026-12-25,no,"Claude Pro - Monthly | ₦ 29,900.00",price_as_claude_ng
+NGA,Anthropic,Claude Max 5x,app_store_ios,month,199900,NGN,,unknown,2026-12-25,yes,"Claude Max - Monthly | ₦ 199,900.00",price_as_claude_ng
+NGA,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,399900,NGN,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | ₦ 399,900.00",price_as_claude_ng
+NGA,Anthropic,Claude Pro,app_store_ios,year,349900,NGN,,unknown,2026-12-25,no,"Claude Pro - Annual | ₦ 349,900.00",price_as_claude_ng
+NGA,Google,Google AI Pro,app_store_ios,month,28500,NGN,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | ₦ 28,500.00 [Gemini app]",price_as_gemini_ng
+NGA,Google,Google AI Plus,app_store_ios,month,7700,NGN,,unknown,2026-12-25,no,"Google AI Plus (400 GB) | ₦ 7,700.00 [Gemini app]",price_as_gemini_ng
+NGA,xAI,SuperGrok,app_store_ios,month,49900,NGN,,unknown,2026-12-25,yes,"SuperGrok | ₦ 49,900.00",price_as_grok_ng
+NGA,xAI,SuperGrok Lite,app_store_ios,month,14900,NGN,,unknown,2026-12-25,no,"SuperGrok Lite | ₦ 14,900.00",price_as_grok_ng
+NGA,xAI,SuperGrok Plus,app_store_ios,month,149900,NGN,,unknown,2026-12-25,no,"SuperGrok Plus | ₦ 149,900.00",price_as_grok_ng
+NGA,xAI,SuperGrok Heavy,app_store_ios,month,499900,NGN,,unknown,2026-12-25,no,"SuperGrok Heavy | ₦ 499,900.00",price_as_grok_ng
+NGA,xAI,SuperGrok,app_store_ios,unknown,499900,NGN,,unknown,2026-12-25,yes,"SuperGrok | ₦ 499,900.00",price_as_grok_ng
+NGA,Moonshot (Kimi),Plus,app_store_ios,month,29900,NGN,,unknown,2026-12-25,no,"Plus | ₦ 29,900.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Ultra,app_store_ios,year,3299000,NGN,,unknown,2026-12-25,no,"Ultra Annual Plan | ₦ 3,299,000.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Ultra,app_store_ios,month,299900,NGN,,unknown,2026-12-25,no,"Ultra | ₦ 299,900.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Max,app_store_ios,year,1499000,NGN,,unknown,2026-12-25,no,"Max Annual Plan | ₦ 1,499,000.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Max,app_store_ios,month,149900,NGN,,unknown,2026-12-25,no,"Max | ₦ 149,900.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Pro,app_store_ios,year,599900,NGN,,unknown,2026-12-25,no,"Pro Annual Plan | ₦ 599,900.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Pro,app_store_ios,month,59900,NGN,,unknown,2026-12-25,no,"Pro | ₦ 59,900.00",price_as_kimi_ng
+NGA,Moonshot (Kimi),Plus,app_store_ios,year,299900,NGN,,unknown,2026-12-25,no,"Plus Annual Plan | ₦ 299,900.00",price_as_kimi_ng
+NGA,Google,Google AI Plus,app_store_ios,month,15000,NGN,,unknown,2026-12-25,no,"Google AI Plus (2 TB) | ₦ 15,000.00 [Google One app]",price_as_googleone_ng
+ZAF,OpenAI,ChatGPT Plus,app_store_ios,month,399.99,ZAR,,unknown,2026-12-25,yes,ChatGPT Plus | R399.99,price_as_chatgpt_za
+ZAF,OpenAI,ChatGPT Go,app_store_ios,month,149.99,ZAR,,unknown,2026-12-25,no,ChatGPT Go | R149.99,price_as_chatgpt_za
+ZAF,OpenAI,ChatGPT Pro 100,app_store_ios,month,1839,ZAR,,unknown,2026-12-25,no,"ChatGPT Pro 100 | R1,839.00",price_as_chatgpt_za
+ZAF,OpenAI,ChatGPT Pro 200,app_store_ios,month,3999.99,ZAR,,unknown,2026-12-25,no,"ChatGPT Pro 200 | R3,999.99",price_as_chatgpt_za
+ZAF,OpenAI,ChatGPT Plus,app_store_ios,unknown,3999.99,ZAR,,unknown,2026-12-25,yes,"ChatGPT Plus | R3,999.99",price_as_chatgpt_za
+ZAF,OpenAI,ChatGPT Pro 500,app_store_ios,month,9199,ZAR,,unknown,2026-12-25,no,"ChatGPT Pro 500 | R9,199.00",price_as_chatgpt_za
+ZAF,Anthropic,Claude Pro,app_store_ios,month,399.99,ZAR,,unknown,2026-12-25,no,Claude Pro - Monthly | R399.99,price_as_claude_za
+ZAF,Anthropic,Claude Max 5x,app_store_ios,month,2499.99,ZAR,,unknown,2026-12-25,yes,"Claude Max - Monthly | R2,499.99",price_as_claude_za
+ZAF,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,4999.99,ZAR,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | R4,999.99",price_as_claude_za
+ZAF,Anthropic,Claude Pro,app_store_ios,year,4499.99,ZAR,,unknown,2026-12-25,no,"Claude Pro - Annual | R4,499.99",price_as_claude_za
+ZAF,Google,Google AI Plus,app_store_ios,month,104.99,ZAR,,unknown,2026-12-25,no,Google AI Plus (400 GB) | R104.99 [Gemini app],price_as_gemini_za
+ZAF,Google,Google AI Pro,app_store_ios,month,429.99,ZAR,,unknown,2026-12-25,no,Google AI Pro (5 TB) | R429.99 [Gemini app],price_as_gemini_za
+ZAF,Google,Google AI Plus,app_store_ios,month,184.99,ZAR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | R184.99 [Gemini app],price_as_gemini_za
+ZAF,Google,Google AI Ultra,app_store_ios,month,4299.99,ZAR,,unknown,2026-12-25,no,"Google AI Ultra (30 TB) | R4,299.99 [Gemini app]",price_as_gemini_za
+ZAF,xAI,SuperGrok,app_store_ios,month,599.99,ZAR,,unknown,2026-12-25,yes,SuperGrok | R599.99,price_as_grok_za
+ZAF,xAI,SuperGrok Lite,app_store_ios,month,199.99,ZAR,,unknown,2026-12-25,no,SuperGrok Lite | R199.99,price_as_grok_za
+ZAF,xAI,SuperGrok Heavy,app_store_ios,month,5999.99,ZAR,,unknown,2026-12-25,no,"SuperGrok Heavy | R5,999.99",price_as_grok_za
+ZAF,xAI,SuperGrok Plus,app_store_ios,month,1999.99,ZAR,,unknown,2026-12-25,no,"SuperGrok Plus | R1,999.99",price_as_grok_za
+ZAF,xAI,SuperGrok,app_store_ios,unknown,5999.99,ZAR,,unknown,2026-12-25,yes,"SuperGrok | R5,999.99",price_as_grok_za
+ZAF,Moonshot (Kimi),Plus,app_store_ios,month,399.99,ZAR,,unknown,2026-12-25,no,Plus | R399.99,price_as_kimi_za
+ZAF,Moonshot (Kimi),Ultra,app_store_ios,year,39999.99,ZAR,,unknown,2026-12-25,no,"Ultra Annual Plan | R39,999.99",price_as_kimi_za
+ZAF,Moonshot (Kimi),Ultra,app_store_ios,month,3999.99,ZAR,,unknown,2026-12-25,no,"Ultra | R3,999.99",price_as_kimi_za
+ZAF,Moonshot (Kimi),Max,app_store_ios,year,19999.99,ZAR,,unknown,2026-12-25,no,"Max Annual Plan | R19,999.99",price_as_kimi_za
+ZAF,Moonshot (Kimi),Max,app_store_ios,month,1999.99,ZAR,,unknown,2026-12-25,no,"Max | R1,999.99",price_as_kimi_za
+ZAF,Moonshot (Kimi),Pro,app_store_ios,year,7999.99,ZAR,,unknown,2026-12-25,no,"Pro Annual Plan | R7,999.99",price_as_kimi_za
+ZAF,Moonshot (Kimi),Pro,app_store_ios,month,799.99,ZAR,,unknown,2026-12-25,no,Pro | R799.99,price_as_kimi_za
+ZAF,Moonshot (Kimi),Plus,app_store_ios,year,3999.99,ZAR,,unknown,2026-12-25,no,"Plus Annual Plan | R3,999.99",price_as_kimi_za
+ZAF,Google,Google AI Plus,app_store_ios,month,184.99,ZAR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | R184.99 [Google One app],price_as_googleone_za
+EGY,OpenAI,ChatGPT Go,app_store_ios,month,249.99,EGP,,unknown,2026-12-25,no,ChatGPT Go | EGP 249.99,price_as_chatgpt_eg
+EGY,OpenAI,ChatGPT Plus,app_store_ios,month,999.99,EGP,,unknown,2026-12-25,yes,ChatGPT Plus | EGP 999.99,price_as_chatgpt_eg
+EGY,OpenAI,ChatGPT Pro 100,app_store_ios,month,5399.99,EGP,,unknown,2026-12-25,no,"ChatGPT Pro 100 | EGP 5,399.99",price_as_chatgpt_eg
+EGY,OpenAI,ChatGPT Pro 200,app_store_ios,month,9999.99,EGP,,unknown,2026-12-25,no,"ChatGPT Pro 200 | EGP 9,999.99",price_as_chatgpt_eg
+EGY,OpenAI,ChatGPT Plus,app_store_ios,unknown,9999.99,EGP,,unknown,2026-12-25,yes,"ChatGPT Plus | EGP 9,999.99",price_as_chatgpt_eg
+EGY,Anthropic,Claude Pro,app_store_ios,month,999.99,EGP,,unknown,2026-12-25,no,Claude Pro - Monthly | EGP 999.99,price_as_claude_eg
+EGY,Anthropic,Claude Max 5x,app_store_ios,month,6999.99,EGP,,unknown,2026-12-25,yes,"Claude Max - Monthly | EGP 6,999.99",price_as_claude_eg
+EGY,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,12999.99,EGP,,unknown,2026-12-25,yes,"Claude Ultra - Monthly | EGP 12,999.99",price_as_claude_eg
+EGY,Anthropic,Claude Pro,app_store_ios,year,9999.99,EGP,,unknown,2026-12-25,no,"Claude Pro - Annual | EGP 9,999.99",price_as_claude_eg
+EGY,Google,Google AI Pro,app_store_ios,month,1099.99,EGP,,unknown,2026-12-25,no,"Google AI Pro (5 TB) | EGP 1,099.99 [Gemini app]",price_as_gemini_eg
+EGY,Google,Google AI Plus,app_store_ios,month,279.99,EGP,,unknown,2026-12-25,no,Google AI Plus (400 GB) | EGP 279.99 [Gemini app],price_as_gemini_eg
+EGY,Google,Google AI Plus,app_store_ios,month,559.99,EGP,,unknown,2026-12-25,no,Google AI Plus (2 TB) | EGP 559.99 [Gemini app],price_as_gemini_eg
+EGY,xAI,SuperGrok,app_store_ios,month,1499.99,EGP,,unknown,2026-12-25,yes,"SuperGrok | EGP 1,499.99",price_as_grok_eg
+EGY,xAI,SuperGrok Lite,app_store_ios,month,499.99,EGP,,unknown,2026-12-25,no,SuperGrok Lite | EGP 499.99,price_as_grok_eg
+EGY,xAI,SuperGrok Heavy,app_store_ios,month,14999.99,EGP,,unknown,2026-12-25,no,"SuperGrok Heavy | EGP 14,999.99",price_as_grok_eg
+EGY,xAI,SuperGrok Plus,app_store_ios,month,4999.99,EGP,,unknown,2026-12-25,no,"SuperGrok Plus | EGP 4,999.99",price_as_grok_eg
+EGY,xAI,SuperGrok,app_store_ios,unknown,14999.99,EGP,,unknown,2026-12-25,yes,"SuperGrok | EGP 14,999.99",price_as_grok_eg
+EGY,Moonshot (Kimi),Plus,app_store_ios,month,999.99,EGP,,unknown,2026-12-25,no,Plus | EGP 999.99,price_as_kimi_eg
+EGY,Moonshot (Kimi),Ultra,app_store_ios,year,99999,EGP,,unknown,2026-12-25,no,"Ultra Annual Plan | EGP 99,999.00",price_as_kimi_eg
+EGY,Moonshot (Kimi),Ultra,app_store_ios,month,9999.99,EGP,,unknown,2026-12-25,no,"Ultra | EGP 9,999.99",price_as_kimi_eg
+EGY,Moonshot (Kimi),Max,app_store_ios,year,49999.99,EGP,,unknown,2026-12-25,no,"Max Annual Plan | EGP 49,999.99",price_as_kimi_eg
+EGY,Moonshot (Kimi),Max,app_store_ios,month,4999.99,EGP,,unknown,2026-12-25,no,"Max | EGP 4,999.99",price_as_kimi_eg
+EGY,Moonshot (Kimi),Pro,app_store_ios,year,19999.99,EGP,,unknown,2026-12-25,no,"Pro Annual Plan | EGP 19,999.99",price_as_kimi_eg
+EGY,Moonshot (Kimi),Pro,app_store_ios,month,1999.99,EGP,,unknown,2026-12-25,no,"Pro | EGP 1,999.99",price_as_kimi_eg
+EGY,Moonshot (Kimi),Plus,app_store_ios,year,9999.99,EGP,,unknown,2026-12-25,no,"Plus Annual Plan | EGP 9,999.99",price_as_kimi_eg
+EGY,Google,Google AI Plus,app_store_ios,month,559.99,EGP,,unknown,2026-12-25,no,Google AI Plus (2 TB) | EGP 559.99 [Google One app],price_as_googleone_eg
+MAR,OpenAI,ChatGPT Go,app_store_ios,month,5.99,USD,,unknown,2026-12-25,no,ChatGPT Go | $5.99,price_as_chatgpt_ma
+MAR,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | $19.99,price_as_chatgpt_ma
+MAR,OpenAI,ChatGPT Pro 100,app_store_ios,month,100,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | $100.00,price_as_chatgpt_ma
+MAR,OpenAI,ChatGPT Pro 200,app_store_ios,month,200,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | $200.00,price_as_chatgpt_ma
+MAR,OpenAI,ChatGPT Plus,app_store_ios,unknown,200,USD,,unknown,2026-12-25,yes,ChatGPT Plus | $200.00,price_as_chatgpt_ma
+MAR,OpenAI,ChatGPT Pro 500,app_store_ios,month,500,USD,,unknown,2026-12-25,no,ChatGPT Pro 500 | $500.00,price_as_chatgpt_ma
+MAR,Anthropic,Claude Pro,app_store_ios,month,20,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | $20.00,price_as_claude_ma
+MAR,Anthropic,Claude Max 5x,app_store_ios,month,124.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | $124.99,price_as_claude_ma
+MAR,Anthropic,Claude Pro,app_store_ios,year,214.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | $214.99,price_as_claude_ma
+MAR,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,249.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | $249.99,price_as_claude_ma
+MAR,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro (5 TB) | $19.99 [Gemini app],price_as_gemini_ma
+MAR,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus (400 GB) | $4.99 [Gemini app],price_as_gemini_ma
+MAR,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | $9.99 [Gemini app],price_as_gemini_ma
+MAR,xAI,SuperGrok,app_store_ios,month,30,USD,,unknown,2026-12-25,yes,SuperGrok | $30.00,price_as_grok_ma
+MAR,xAI,SuperGrok Lite,app_store_ios,month,10,USD,,unknown,2026-12-25,no,SuperGrok Lite | $10.00,price_as_grok_ma
+MAR,xAI,SuperGrok Heavy,app_store_ios,month,300,USD,,unknown,2026-12-25,no,SuperGrok Heavy | $300.00,price_as_grok_ma
+MAR,xAI,SuperGrok Plus,app_store_ios,month,100,USD,,unknown,2026-12-25,no,SuperGrok Plus | $100.00,price_as_grok_ma
+MAR,xAI,SuperGrok,app_store_ios,unknown,300,USD,,unknown,2026-12-25,yes,SuperGrok | $300.00,price_as_grok_ma
+MAR,Moonshot (Kimi),Ultra,app_store_ios,year,2299.99,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | $2,299.99",price_as_kimi_ma
+MAR,Moonshot (Kimi),Ultra,app_store_ios,month,229,USD,,unknown,2026-12-25,no,Ultra | $229.00,price_as_kimi_ma
+MAR,Moonshot (Kimi),Max,app_store_ios,year,999,USD,,unknown,2026-12-25,no,Max Annual Plan | $999.00,price_as_kimi_ma
+MAR,Moonshot (Kimi),Max,app_store_ios,month,119,USD,,unknown,2026-12-25,no,Max | $119.00,price_as_kimi_ma
+MAR,Moonshot (Kimi),Pro,app_store_ios,year,449.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | $449.99,price_as_kimi_ma
+MAR,Moonshot (Kimi),Pro,app_store_ios,month,49,USD,,unknown,2026-12-25,no,Pro | $49.00,price_as_kimi_ma
+MAR,Moonshot (Kimi),Plus,app_store_ios,year,199.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | $199.99,price_as_kimi_ma
+MAR,Moonshot (Kimi),Plus,app_store_ios,month,22,USD,,unknown,2026-12-25,no,Plus | $22.00,price_as_kimi_ma
+MAR,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | $9.99 [Google One app],price_as_googleone_ma
+SAU,OpenAI,ChatGPT Plus,app_store_ios,month,89.99,SAR,,unknown,2026-12-25,yes,ChatGPT Plus | SAR 89.99,price_as_chatgpt_sa
+SAU,OpenAI,ChatGPT Go,app_store_ios,month,35,SAR,,unknown,2026-12-25,no,ChatGPT Go | SAR 35.00,price_as_chatgpt_sa
+SAU,OpenAI,ChatGPT Pro 100,app_store_ios,month,429.99,SAR,,unknown,2026-12-25,no,ChatGPT Pro 100 | SAR 429.99,price_as_chatgpt_sa
+SAU,OpenAI,ChatGPT Pro 200,app_store_ios,month,899.99,SAR,,unknown,2026-12-25,no,ChatGPT Pro 200 | SAR 899.99,price_as_chatgpt_sa
+SAU,OpenAI,ChatGPT Plus,app_store_ios,unknown,899.99,SAR,,unknown,2026-12-25,yes,ChatGPT Plus | SAR 899.99,price_as_chatgpt_sa
+SAU,OpenAI,ChatGPT Pro 500,app_store_ios,month,2149.99,SAR,,unknown,2026-12-25,no,"ChatGPT Pro 500 | SAR 2,149.99",price_as_chatgpt_sa
+SAU,Anthropic,Claude Pro,app_store_ios,month,89.99,SAR,,unknown,2026-12-25,no,Claude Pro - Monthly | SAR 89.99,price_as_claude_sa
+SAU,Anthropic,Claude Max 5x,app_store_ios,month,499.99,SAR,,unknown,2026-12-25,yes,Claude Max - Monthly | SAR 499.99,price_as_claude_sa
+SAU,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,999.99,SAR,,unknown,2026-12-25,yes,Claude Ultra - Monthly | SAR 999.99,price_as_claude_sa
+SAU,Anthropic,Claude Pro,app_store_ios,year,999.99,SAR,,unknown,2026-12-25,no,Claude Pro - Annual | SAR 999.99,price_as_claude_sa
+SAU,Google,Google AI Pro,app_store_ios,month,85.99,SAR,,unknown,2026-12-25,no,Google AI Pro (5 TB) | SAR 85.99 [Gemini app],price_as_gemini_sa
+SAU,Google,Google AI Plus,app_store_ios,month,18.99,SAR,,unknown,2026-12-25,no,Google AI Plus (400 GB) | SAR 18.99 [Gemini app],price_as_gemini_sa
+SAU,Google,Google AI Plus,app_store_ios,month,34.99,SAR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | SAR 34.99 [Gemini app],price_as_gemini_sa
+SAU,Google,Google AI Ultra,app_store_ios,month,859.99,SAR,,unknown,2026-12-25,no,Google AI Ultra (30 TB) | SAR 859.99 [Gemini app],price_as_gemini_sa
+SAU,xAI,SuperGrok,app_store_ios,month,129.99,SAR,,unknown,2026-12-25,yes,SuperGrok | SAR 129.99,price_as_grok_sa
+SAU,xAI,SuperGrok Lite,app_store_ios,month,39.99,SAR,,unknown,2026-12-25,no,SuperGrok Lite | SAR 39.99,price_as_grok_sa
+SAU,xAI,SuperGrok Heavy,app_store_ios,month,1299.99,SAR,,unknown,2026-12-25,no,"SuperGrok Heavy | SAR 1,299.99",price_as_grok_sa
+SAU,xAI,SuperGrok Plus,app_store_ios,month,399.99,SAR,,unknown,2026-12-25,no,SuperGrok Plus | SAR 399.99,price_as_grok_sa
+SAU,xAI,SuperGrok,app_store_ios,unknown,1299.99,SAR,,unknown,2026-12-25,yes,"SuperGrok | SAR 1,299.99",price_as_grok_sa
+SAU,Moonshot (Kimi),Plus,app_store_ios,month,79.99,SAR,,unknown,2026-12-25,no,Plus | SAR 79.99,price_as_kimi_sa
+SAU,Moonshot (Kimi),Max,app_store_ios,month,399.99,SAR,,unknown,2026-12-25,no,Max | SAR 399.99,price_as_kimi_sa
+SAU,Moonshot (Kimi),Pro,app_store_ios,month,179.99,SAR,,unknown,2026-12-25,no,Pro | SAR 179.99,price_as_kimi_sa
+SAU,Moonshot (Kimi),Ultra,app_store_ios,year,8999.99,SAR,,unknown,2026-12-25,no,"Ultra Annual Plan | SAR 8,999.99",price_as_kimi_sa
+SAU,Moonshot (Kimi),Ultra,app_store_ios,month,899.99,SAR,,unknown,2026-12-25,no,Ultra | SAR 899.99,price_as_kimi_sa
+SAU,Moonshot (Kimi),Max,app_store_ios,year,3999.99,SAR,,unknown,2026-12-25,no,"Max Annual Plan | SAR 3,999.99",price_as_kimi_sa
+SAU,Moonshot (Kimi),Pro,app_store_ios,year,1499.99,SAR,,unknown,2026-12-25,no,"Pro Annual Plan | SAR 1,499.99",price_as_kimi_sa
+SAU,Moonshot (Kimi),Plus,app_store_ios,year,799.99,SAR,,unknown,2026-12-25,no,Plus Annual Plan | SAR 799.99,price_as_kimi_sa
+SAU,Google,Google AI Plus,app_store_ios,month,34.99,SAR,,unknown,2026-12-25,no,Google AI Plus (2 TB) | SAR 34.99 [Google One app],price_as_googleone_sa
+KEN,OpenAI,ChatGPT Go,app_store_ios,month,5.99,USD,,unknown,2026-12-25,no,ChatGPT Go | USD 5.99,price_as_chatgpt_ke
+KEN,OpenAI,ChatGPT Plus,app_store_ios,month,22.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 22.99,price_as_chatgpt_ke
+KEN,OpenAI,ChatGPT Pro 100,app_store_ios,month,115.99,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | USD 115.99,price_as_chatgpt_ke
+KEN,OpenAI,ChatGPT Pro 200,app_store_ios,month,250,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | USD 250.00,price_as_chatgpt_ke
+KEN,OpenAI,ChatGPT Plus,app_store_ios,unknown,250,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 250.00,price_as_chatgpt_ke
+KEN,OpenAI,ChatGPT Pro 500,app_store_ios,month,579.99,USD,,unknown,2026-12-25,no,ChatGPT Pro 500 | USD 579.99,price_as_chatgpt_ke
+KEN,Anthropic,Claude Pro,app_store_ios,month,25,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | USD 25.00,price_as_claude_ke
+KEN,Anthropic,Claude Max 5x,app_store_ios,month,149.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | USD 149.99,price_as_claude_ke
+KEN,Anthropic,Claude Pro,app_store_ios,year,249.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | USD 249.99,price_as_claude_ke
+KEN,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,299.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | USD 299.99,price_as_claude_ke
+KEN,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro (5 TB) | USD 19.99 [Gemini app],price_as_gemini_ke
+KEN,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus (400 GB) | USD 4.99 [Gemini app],price_as_gemini_ke
+KEN,xAI,SuperGrok,app_store_ios,month,40,USD,,unknown,2026-12-25,yes,SuperGrok | USD 40.00,price_as_grok_ke
+KEN,xAI,SuperGrok Lite,app_store_ios,month,12,USD,,unknown,2026-12-25,yes,SuperGrok Lite | USD 12.00,price_as_grok_ke
+KEN,xAI,SuperGrok Heavy,app_store_ios,month,400,USD,,unknown,2026-12-25,no,SuperGrok Heavy | USD 400.00,price_as_grok_ke
+KEN,xAI,SuperGrok,app_store_ios,unknown,400,USD,,unknown,2026-12-25,yes,SuperGrok | USD 400.00,price_as_grok_ke
+KEN,xAI,SuperGrok Plus,app_store_ios,month,119,USD,,unknown,2026-12-25,no,SuperGrok Plus | USD 119.00,price_as_grok_ke
+KEN,xAI,SuperGrok Lite,app_store_ios,unknown,119,USD,,unknown,2026-12-25,yes,SuperGrok Lite | USD 119.00,price_as_grok_ke
+KEN,Moonshot (Kimi),Ultra,app_store_ios,year,2299.99,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | USD 2,299.99",price_as_kimi_ke
+KEN,Moonshot (Kimi),Ultra,app_store_ios,month,229,USD,,unknown,2026-12-25,no,Ultra | USD 229.00,price_as_kimi_ke
+KEN,Moonshot (Kimi),Max,app_store_ios,year,999,USD,,unknown,2026-12-25,no,Max Annual Plan | USD 999.00,price_as_kimi_ke
+KEN,Moonshot (Kimi),Max,app_store_ios,month,119,USD,,unknown,2026-12-25,no,Max | USD 119.00,price_as_kimi_ke
+KEN,Moonshot (Kimi),Pro,app_store_ios,year,449.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | USD 449.99,price_as_kimi_ke
+KEN,Moonshot (Kimi),Pro,app_store_ios,month,49,USD,,unknown,2026-12-25,no,Pro | USD 49.00,price_as_kimi_ke
+KEN,Moonshot (Kimi),Plus,app_store_ios,year,199.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | USD 199.99,price_as_kimi_ke
+KEN,Moonshot (Kimi),Plus,app_store_ios,month,22,USD,,unknown,2026-12-25,no,Plus | USD 22.00,price_as_kimi_ke
+KEN,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | USD 9.99 [Google One app],price_as_googleone_ke
+MDG,OpenAI,ChatGPT Go,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,ChatGPT Go | USD 4.99,price_as_chatgpt_mg
+MDG,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 19.99,price_as_chatgpt_mg
+MDG,OpenAI,ChatGPT Pro 100,app_store_ios,month,100,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | USD 100.00,price_as_chatgpt_mg
+MDG,OpenAI,ChatGPT Pro 200,app_store_ios,month,200,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | USD 200.00,price_as_chatgpt_mg
+MDG,OpenAI,ChatGPT Plus,app_store_ios,unknown,200,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 200.00,price_as_chatgpt_mg
+MDG,Anthropic,Claude Pro,app_store_ios,month,20,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | USD 20.00,price_as_claude_mg
+MDG,Anthropic,Claude Max 5x,app_store_ios,month,124.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | USD 124.99,price_as_claude_mg
+MDG,Anthropic,Claude Pro,app_store_ios,year,214.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | USD 214.99,price_as_claude_mg
+MDG,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,249.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | USD 249.99,price_as_claude_mg
+MDG,Google,Google AI Plus,app_store_ios,unknown,49.99,USD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | USD 49.99 [Gemini app],price_as_gemini_mg
+MDG,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,Google AI Pro (5 TB) | USD 19.99 [Gemini app],price_as_gemini_mg
+MDG,Google,Google AI Pro,app_store_ios,unknown,199.99,USD,,unknown,2026-12-25,yes,Google AI Pro (5 TB) | USD 199.99 [Gemini app],price_as_gemini_mg
+MDG,Google,Google AI Ultra,app_store_ios,month,199.99,USD,,unknown,2026-12-25,no,Google AI Ultra (30 TB) | USD 199.99 [Gemini app],price_as_gemini_mg
+MDG,Google,Google AI Plus,app_store_ios,month,99.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | USD 99.99 [Gemini app],price_as_gemini_mg
+MDG,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | USD 4.99 [Gemini app],price_as_gemini_mg
+MDG,xAI,SuperGrok,app_store_ios,month,30,USD,,unknown,2026-12-25,yes,SuperGrok | USD 30.00,price_as_grok_mg
+MDG,xAI,SuperGrok Lite,app_store_ios,month,10,USD,,unknown,2026-12-25,no,SuperGrok Lite | USD 10.00,price_as_grok_mg
+MDG,xAI,SuperGrok,app_store_ios,unknown,300,USD,,unknown,2026-12-25,yes,SuperGrok | USD 300.00,price_as_grok_mg
+MDG,xAI,SuperGrok Plus,app_store_ios,unknown,1000,USD,,unknown,2026-12-25,yes,"SuperGrok Plus | USD 1,000.00",price_as_grok_mg
+MDG,xAI,SuperGrok Plus,app_store_ios,month,100,USD,,unknown,2026-12-25,yes,SuperGrok Plus | USD 100.00,price_as_grok_mg
+MDG,Moonshot (Kimi),Ultra,app_store_ios,year,1999,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | USD 1,999.00",price_as_kimi_mg
+MDG,Moonshot (Kimi),Ultra,app_store_ios,month,199,USD,,unknown,2026-12-25,no,Ultra | USD 199.00,price_as_kimi_mg
+MDG,Moonshot (Kimi),Max,app_store_ios,year,949,USD,,unknown,2026-12-25,no,Max Annual Plan | USD 949.00,price_as_kimi_mg
+MDG,Moonshot (Kimi),Max,app_store_ios,month,99,USD,,unknown,2026-12-25,no,Max | USD 99.00,price_as_kimi_mg
+MDG,Moonshot (Kimi),Pro,app_store_ios,year,374.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | USD 374.99,price_as_kimi_mg
+MDG,Moonshot (Kimi),Pro,app_store_ios,month,39,USD,,unknown,2026-12-25,no,Pro | USD 39.00,price_as_kimi_mg
+MDG,Moonshot (Kimi),Plus,app_store_ios,year,180.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | USD 180.99,price_as_kimi_mg
+MDG,Moonshot (Kimi),Plus,app_store_ios,month,19,USD,,unknown,2026-12-25,no,Plus | USD 19.00,price_as_kimi_mg
+NPL,OpenAI,ChatGPT Go,app_store_ios,month,5.69,USD,,unknown,2026-12-25,no,ChatGPT Go | USD 5.69,price_as_chatgpt_np
+NPL,OpenAI,ChatGPT Plus,app_store_ios,month,19.99,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 19.99,price_as_chatgpt_np
+NPL,OpenAI,ChatGPT Pro 200,app_store_ios,month,250,USD,,unknown,2026-12-25,no,ChatGPT Pro 200 | USD 250.00,price_as_chatgpt_np
+NPL,OpenAI,ChatGPT Pro 100,app_store_ios,month,112.99,USD,,unknown,2026-12-25,no,ChatGPT Pro 100 | USD 112.99,price_as_chatgpt_np
+NPL,OpenAI,ChatGPT Plus,app_store_ios,unknown,250,USD,,unknown,2026-12-25,yes,ChatGPT Plus | USD 250.00,price_as_chatgpt_np
+NPL,Anthropic,Claude Pro,app_store_ios,month,25,USD,,unknown,2026-12-25,no,Claude Pro - Monthly | USD 25.00,price_as_claude_np
+NPL,Anthropic,Claude Max 5x,app_store_ios,month,149.99,USD,,unknown,2026-12-25,yes,Claude Max - Monthly | USD 149.99,price_as_claude_np
+NPL,Anthropic,Claude Pro,app_store_ios,year,249.99,USD,,unknown,2026-12-25,no,Claude Pro - Annual | USD 249.99,price_as_claude_np
+NPL,Anthropic,Claude Ultra (ex Max 20x),app_store_ios,month,299.99,USD,,unknown,2026-12-25,yes,Claude Ultra - Monthly | USD 299.99,price_as_claude_np
+NPL,Google,Google AI Pro,app_store_ios,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro (5 TB) | USD 19.99 [Gemini app],price_as_gemini_np
+NPL,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | USD 4.99 [Gemini app],price_as_gemini_np
+NPL,Google,Google AI Plus,app_store_ios,unknown,49.99,USD,,unknown,2026-12-25,yes,Google AI Plus (400 GB) | USD 49.99 [Gemini app],price_as_gemini_np
+NPL,xAI,SuperGrok,app_store_ios,month,40,USD,,unknown,2026-12-25,yes,SuperGrok | USD 40.00,price_as_grok_np
+NPL,xAI,SuperGrok Lite,app_store_ios,month,12,USD,,unknown,2026-12-25,no,SuperGrok Lite | USD 12.00,price_as_grok_np
+NPL,xAI,SuperGrok,app_store_ios,unknown,400,USD,,unknown,2026-12-25,yes,SuperGrok | USD 400.00,price_as_grok_np
+NPL,xAI,SuperGrok Plus,app_store_ios,unknown,1000,USD,,unknown,2026-12-25,yes,"SuperGrok Plus | USD 1,000.00",price_as_grok_np
+NPL,xAI,SuperGrok Plus,app_store_ios,month,119,USD,,unknown,2026-12-25,yes,SuperGrok Plus | USD 119.00,price_as_grok_np
+NPL,Moonshot (Kimi),Ultra,app_store_ios,year,2299.99,USD,,unknown,2026-12-25,no,"Ultra Annual Plan | USD 2,299.99",price_as_kimi_np
+NPL,Moonshot (Kimi),Ultra,app_store_ios,month,229,USD,,unknown,2026-12-25,no,Ultra | USD 229.00,price_as_kimi_np
+NPL,Moonshot (Kimi),Max,app_store_ios,year,999,USD,,unknown,2026-12-25,no,Max Annual Plan | USD 999.00,price_as_kimi_np
+NPL,Moonshot (Kimi),Max,app_store_ios,month,119,USD,,unknown,2026-12-25,no,Max | USD 119.00,price_as_kimi_np
+NPL,Moonshot (Kimi),Pro,app_store_ios,year,449.99,USD,,unknown,2026-12-25,no,Pro Annual Plan | USD 449.99,price_as_kimi_np
+NPL,Moonshot (Kimi),Pro,app_store_ios,month,49,USD,,unknown,2026-12-25,no,Pro | USD 49.00,price_as_kimi_np
+NPL,Moonshot (Kimi),Plus,app_store_ios,year,199.99,USD,,unknown,2026-12-25,no,Plus Annual Plan | USD 199.99,price_as_kimi_np
+NPL,Moonshot (Kimi),Plus,app_store_ios,month,22,USD,,unknown,2026-12-25,no,Plus | USD 22.00,price_as_kimi_np
+NPL,Google,Google AI Plus,app_store_ios,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus (400 GB) | USD 4.99 [Google One app],price_as_googleone_np
+NPL,Google,Google AI Plus,app_store_ios,month,9.99,USD,,unknown,2026-12-25,no,Google AI Plus (2 TB) | USD 9.99 [Google One app],price_as_googleone_np
+USA,OpenAI,ChatGPT Go,web,month,8.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_us
+USA,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_us
+USA,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_us
+USA,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_us
+USA,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=None,price_cfg_us
+GBR,OpenAI,ChatGPT Go,web,month,7.0,GBP,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=20.0,price_cfg_gb
+GBR,OpenAI,ChatGPT Plus,web,month,20.0,GBP,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=20.0,price_cfg_gb
+GBR,OpenAI,ChatGPT Pro 100,web,month,89.0,GBP,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=20.0,price_cfg_gb
+GBR,OpenAI,ChatGPT Pro 200,web,month,200.0,GBP,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=20.0,price_cfg_gb
+GBR,OpenAI,ChatGPT Pro 500,web,month,445.0,GBP,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=20.0,price_cfg_gb
+DEU,OpenAI,ChatGPT Go,web,month,8.0,EUR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=19.0,price_cfg_de
+DEU,OpenAI,ChatGPT Plus,web,month,23.0,EUR,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=19.0,price_cfg_de
+DEU,OpenAI,ChatGPT Pro 100,web,month,103.0,EUR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=19.0,price_cfg_de
+DEU,OpenAI,ChatGPT Pro 200,web,month,229.0,EUR,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=19.0,price_cfg_de
+DEU,OpenAI,ChatGPT Pro 500,web,month,510.0,EUR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=19.0,price_cfg_de
+SGP,OpenAI,ChatGPT Go,web,month,11.0,SGD,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=9.0,price_cfg_sg
+SGP,OpenAI,ChatGPT Plus,web,month,30.0,SGD,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=9.0,price_cfg_sg
+SGP,OpenAI,ChatGPT Pro 100,web,month,138.0,SGD,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=9.0,price_cfg_sg
+SGP,OpenAI,ChatGPT Pro 200,web,month,300.0,SGD,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=9.0,price_cfg_sg
+SGP,OpenAI,ChatGPT Pro 500,web,month,690.0,SGD,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=9.0,price_cfg_sg
+IND,OpenAI,ChatGPT Go,web,month,399.0,INR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=18.0,price_cfg_in
+IND,OpenAI,ChatGPT Plus,web,month,1999.0,INR,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=18.0,price_cfg_in
+IND,OpenAI,ChatGPT Pro 100,web,month,10699.0,INR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=18.0,price_cfg_in
+IND,OpenAI,ChatGPT Pro 200,web,month,19900.0,INR,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=18.0,price_cfg_in
+IND,OpenAI,ChatGPT Pro 500,web,month,52900.0,INR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=18.0,price_cfg_in
+BRA,OpenAI,ChatGPT Go,web,month,39.99,BRL,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=0.0,price_cfg_br
+BRA,OpenAI,ChatGPT Plus,web,month,99.9,BRL,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=0.0,price_cfg_br
+BRA,OpenAI,ChatGPT Pro 100,web,month,525.0,BRL,,inclusive,2026-12-25,yes,prolite.month tax=inclusive tax_percent=0.0,price_cfg_br
+BRA,OpenAI,ChatGPT Pro 200,web,month,999.9,BRL,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=0.0,price_cfg_br
+BRA,OpenAI,ChatGPT Pro 500,web,month,2600.0,BRL,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=0.0,price_cfg_br
+MEX,OpenAI,ChatGPT Go,web,month,110.0,MXN,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=16.0,price_cfg_mx
+MEX,OpenAI,ChatGPT Plus,web,month,399.0,MXN,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=16.0,price_cfg_mx
+MEX,OpenAI,ChatGPT Pro 100,web,month,1700.0,MXN,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=16.0,price_cfg_mx
+MEX,OpenAI,ChatGPT Pro 200,web,month,3999.0,MXN,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=16.0,price_cfg_mx
+MEX,OpenAI,ChatGPT Pro 500,web,month,8500.0,MXN,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=16.0,price_cfg_mx
+IDN,OpenAI,ChatGPT Go,web,month,75000.0,IDR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=11.0,price_cfg_id
+IDN,OpenAI,ChatGPT Plus,web,month,349000.0,IDR,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=11.0,price_cfg_id
+IDN,OpenAI,ChatGPT Pro 100,web,month,1889000.0,IDR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=11.0,price_cfg_id
+IDN,OpenAI,ChatGPT Pro 200,web,month,3499000.0,IDR,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=11.0,price_cfg_id
+IDN,OpenAI,ChatGPT Pro 500,web,month,9399000.0,IDR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=11.0,price_cfg_id
+VNM,OpenAI,ChatGPT Go,web,month,132000.0,VND,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=10.0,price_cfg_vn
+VNM,OpenAI,ChatGPT Plus,web,month,522500.0,VND,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=10.0,price_cfg_vn
+VNM,OpenAI,ChatGPT Pro 100,web,month,2849000.0,VND,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=10.0,price_cfg_vn
+VNM,OpenAI,ChatGPT Pro 200,web,month,5225000.0,VND,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=10.0,price_cfg_vn
+VNM,OpenAI,ChatGPT Pro 500,web,month,14199000.0,VND,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=10.0,price_cfg_vn
+PAK,OpenAI,ChatGPT Go,web,month,1400.0,PKR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=0.0,price_cfg_pk
+PAK,OpenAI,ChatGPT Plus,web,month,5700.0,PKR,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=0.0,price_cfg_pk
+PAK,OpenAI,ChatGPT Pro 100,web,month,27999.0,PKR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=0.0,price_cfg_pk
+PAK,OpenAI,ChatGPT Pro 200,web,month,49900.0,PKR,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=0.0,price_cfg_pk
+PAK,OpenAI,ChatGPT Pro 500,web,month,139999.0,PKR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=0.0,price_cfg_pk
+ARG,OpenAI,ChatGPT Go,web,month,6.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_ar
+ARG,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_ar
+ARG,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_ar
+ARG,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_ar
+ARG,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=None,price_cfg_ar
+COL,OpenAI,ChatGPT Go,web,month,20900.0,COP,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=0.0,price_cfg_co
+COL,OpenAI,ChatGPT Plus,web,month,99900.0,COP,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=0.0,price_cfg_co
+COL,OpenAI,ChatGPT Pro 100,web,month,364900.0,COP,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=0.0,price_cfg_co
+COL,OpenAI,ChatGPT Pro 200,web,month,999900.0,COP,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=0.0,price_cfg_co
+COL,OpenAI,ChatGPT Pro 500,web,month,1819900.0,COP,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=0.0,price_cfg_co
+PER,OpenAI,ChatGPT Go,web,month,19.9,PEN,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=18.0,price_cfg_pe
+PER,OpenAI,ChatGPT Plus,web,month,79.9,PEN,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=18.0,price_cfg_pe
+PER,OpenAI,ChatGPT Pro 100,web,month,395.0,PEN,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=18.0,price_cfg_pe
+PER,OpenAI,ChatGPT Pro 200,web,month,799.9,PEN,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=18.0,price_cfg_pe
+PER,OpenAI,ChatGPT Pro 500,web,month,1969.9,PEN,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=18.0,price_cfg_pe
+TUR,OpenAI,ChatGPT Go,web,month,6.0,USD,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=20.0,price_cfg_tr
+TUR,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=20.0,price_cfg_tr
+TUR,OpenAI,ChatGPT Pro 100,web,month,120.0,USD,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=20.0,price_cfg_tr
+TUR,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=20.0,price_cfg_tr
+TUR,OpenAI,ChatGPT Pro 500,web,month,600.0,USD,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=20.0,price_cfg_tr
+NGA,OpenAI,ChatGPT Go,web,month,7000.0,NGN,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=8.0,price_cfg_ng
+NGA,OpenAI,ChatGPT Plus,web,month,31500.0,NGN,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=8.0,price_cfg_ng
+NGA,OpenAI,ChatGPT Pro 100,web,month,144900.0,NGN,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=8.0,price_cfg_ng
+NGA,OpenAI,ChatGPT Pro 200,web,month,299900.0,NGN,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=8.0,price_cfg_ng
+NGA,OpenAI,ChatGPT Pro 500,web,month,699900.0,NGN,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=8.0,price_cfg_ng
+ZAF,OpenAI,ChatGPT Go,web,month,149.0,ZAR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=15.0,price_cfg_za
+ZAF,OpenAI,ChatGPT Plus,web,month,399.0,ZAR,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=15.0,price_cfg_za
+ZAF,OpenAI,ChatGPT Pro 100,web,month,1839.0,ZAR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=15.0,price_cfg_za
+ZAF,OpenAI,ChatGPT Pro 200,web,month,3999.99,ZAR,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=15.0,price_cfg_za
+ZAF,OpenAI,ChatGPT Pro 500,web,month,9199.0,ZAR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=15.0,price_cfg_za
+EGY,OpenAI,ChatGPT Go,web,month,220.0,EGP,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=14.0,price_cfg_eg
+EGY,OpenAI,ChatGPT Plus,web,month,999.99,EGP,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=14.0,price_cfg_eg
+EGY,OpenAI,ChatGPT Pro 100,web,month,5400.0,EGP,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=14.0,price_cfg_eg
+EGY,OpenAI,ChatGPT Pro 200,web,month,9999.99,EGP,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=14.0,price_cfg_eg
+EGY,OpenAI,ChatGPT Pro 500,web,month,27000.0,EGP,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=14.0,price_cfg_eg
+MAR,OpenAI,ChatGPT Go,web,month,5.5,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_ma
+MAR,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_ma
+MAR,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_ma
+MAR,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_ma
+MAR,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=None,price_cfg_ma
+SAU,OpenAI,ChatGPT Go,web,month,35.0,SAR,,inclusive,2026-12-25,no,go.month tax=inclusive tax_percent=15.0,price_cfg_sa
+SAU,OpenAI,ChatGPT Plus,web,month,90.0,SAR,,inclusive,2026-12-25,no,plus.month tax=inclusive tax_percent=15.0,price_cfg_sa
+SAU,OpenAI,ChatGPT Pro 100,web,month,430.0,SAR,,inclusive,2026-12-25,no,prolite.month tax=inclusive tax_percent=15.0,price_cfg_sa
+SAU,OpenAI,ChatGPT Pro 200,web,month,900.0,SAR,,inclusive,2026-12-25,no,pro.month tax=inclusive tax_percent=15.0,price_cfg_sa
+SAU,OpenAI,ChatGPT Pro 500,web,month,2150.0,SAR,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=15.0,price_cfg_sa
+KEN,OpenAI,ChatGPT Go,web,month,5.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_ke
+KEN,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_ke
+KEN,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_ke
+KEN,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_ke
+KEN,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,inclusive,2026-12-25,no,promax.month tax=inclusive tax_percent=None,price_cfg_ke
+MDG,OpenAI,ChatGPT Go,web,month,5.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_mg
+MDG,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_mg
+MDG,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_mg
+MDG,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_mg
+MDG,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=None,price_cfg_mg
+NPL,OpenAI,ChatGPT Go,web,month,5.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=13.0,price_cfg_np
+NPL,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=13.0,price_cfg_np
+NPL,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=13.0,price_cfg_np
+NPL,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=13.0,price_cfg_np
+NPL,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=13.0,price_cfg_np
+ETH,OpenAI,ChatGPT Go,web,month,5.0,USD,,exclusive,2026-12-25,no,go.month tax=exclusive tax_percent=None,price_cfg_et
+ETH,OpenAI,ChatGPT Plus,web,month,20.0,USD,,exclusive,2026-12-25,no,plus.month tax=exclusive tax_percent=None,price_cfg_et
+ETH,OpenAI,ChatGPT Pro 100,web,month,100.0,USD,,exclusive,2026-12-25,no,prolite.month tax=exclusive tax_percent=None,price_cfg_et
+ETH,OpenAI,ChatGPT Pro 200,web,month,200.0,USD,,exclusive,2026-12-25,no,pro.month tax=exclusive tax_percent=None,price_cfg_et
+ETH,OpenAI,ChatGPT Pro 500,web,month,500.0,USD,,exclusive,2026-12-25,no,promax.month tax=exclusive tax_percent=None,price_cfg_et
+USA,Google,Google AI Plus,web,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus USD 4.99/month,price_gem_us
+USA,Google,Google AI Pro,web,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro USD 19.99/month,price_gem_us
+USA,Google,Google AI Ultra 5x,web,month,99.99,USD,,unknown,2026-12-25,no,Google AI Ultra 5x USD 99.99/month,price_gem_us
+USA,Google,Google AI Ultra 20x,web,month,199.99,USD,,unknown,2026-12-25,no,Google AI Ultra 20x USD 199.99/month,price_gem_us
+GBR,Google,Google AI Plus,web,month,4.49,GBP,,unknown,2026-12-25,no,Google AI Plus GBP 4.49/month,price_gem_gb
+GBR,Google,Google AI Pro,web,month,18.99,GBP,,unknown,2026-12-25,no,Google AI Pro GBP 18.99/month,price_gem_gb
+GBR,Google,Google AI Ultra 5x,web,month,79.99,GBP,,unknown,2026-12-25,no,Google AI Ultra 5x GBP 79.99/month,price_gem_gb
+GBR,Google,Google AI Ultra 20x,web,month,189.99,GBP,,unknown,2026-12-25,no,Google AI Ultra 20x GBP 189.99/month,price_gem_gb
+DEU,Google,Google AI Plus,web,month,4.99,EUR,,unknown,2026-12-25,no,Google AI Plus EUR 4.99/month,price_gem_de
+DEU,Google,Google AI Pro,web,month,21.99,EUR,,unknown,2026-12-25,no,Google AI Pro EUR 21.99/month,price_gem_de
+DEU,Google,Google AI Ultra 5x,web,month,99.99,EUR,,unknown,2026-12-25,no,Google AI Ultra 5x EUR 99.99/month,price_gem_de
+DEU,Google,Google AI Ultra 20x,web,month,219.99,EUR,,unknown,2026-12-25,no,Google AI Ultra 20x EUR 219.99/month,price_gem_de
+SGP,Google,Google AI Plus,web,month,6.98,SGD,,unknown,2026-12-25,no,Google AI Plus SGD 6.98/month,price_gem_sg
+SGP,Google,Google AI Pro,web,month,28.99,SGD,,unknown,2026-12-25,no,Google AI Pro SGD 28.99/month,price_gem_sg
+SGP,Google,Google AI Ultra 5x,web,month,139.99,SGD,,unknown,2026-12-25,no,Google AI Ultra 5x SGD 139.99/month,price_gem_sg
+SGP,Google,Google AI Ultra 20x,web,month,289.98,SGD,,unknown,2026-12-25,no,Google AI Ultra 20x SGD 289.98/month,price_gem_sg
+IND,Google,Google AI Plus,web,month,399,INR,,unknown,2026-12-25,no,Google AI Plus INR 399/month,price_gem_in
+IND,Google,Google AI Pro,web,month,1950,INR,,unknown,2026-12-25,no,Google AI Pro INR 1950/month,price_gem_in
+IND,Google,Google AI Ultra 5x,web,month,6500,INR,,unknown,2026-12-25,no,Google AI Ultra 5x INR 6500/month,price_gem_in
+IND,Google,Google AI Ultra 20x,web,month,19500,INR,,unknown,2026-12-25,no,Google AI Ultra 20x INR 19500/month,price_gem_in
+BRA,Google,Google AI Plus,web,month,24.99,BRL,,unknown,2026-12-25,no,Google AI Plus BRL 24.99/month,price_gem_br
+BRA,Google,Google AI Pro,web,month,96.99,BRL,,unknown,2026-12-25,no,Google AI Pro BRL 96.99/month,price_gem_br
+BRA,Google,Google AI Ultra 5x,web,month,779.9,BRL,,unknown,2026-12-25,no,Google AI Ultra 5x BRL 779.9/month,price_gem_br
+BRA,Google,Google AI Ultra 20x,web,month,999.9,BRL,,unknown,2026-12-25,no,Google AI Ultra 20x BRL 999.9/month,price_gem_br
+MEX,Google,Google AI Plus,web,month,99,MXN,,unknown,2026-12-25,no,Google AI Plus MXN 99/month,price_gem_mx
+MEX,Google,Google AI Pro,web,month,395,MXN,,unknown,2026-12-25,no,Google AI Pro MXN 395/month,price_gem_mx
+MEX,Google,Google AI Ultra 5x,web,month,1999,MXN,,unknown,2026-12-25,no,Google AI Ultra 5x MXN 1999/month,price_gem_mx
+MEX,Google,Google AI Ultra 20x,web,month,3949,MXN,,unknown,2026-12-25,no,Google AI Ultra 20x MXN 3949/month,price_gem_mx
+IDN,Google,Google AI Plus,web,month,75000,IDR,,unknown,2026-12-25,no,Google AI Plus IDR 75000/month,price_gem_id
+IDN,Google,Google AI Pro,web,month,309000,IDR,,unknown,2026-12-25,no,Google AI Pro IDR 309000/month,price_gem_id
+IDN,Google,Google AI Ultra 5x,web,month,1579000,IDR,,unknown,2026-12-25,no,Google AI Ultra 5x IDR 1579000/month,price_gem_id
+IDN,Google,Google AI Ultra 20x,web,month,3399000,IDR,,unknown,2026-12-25,no,Google AI Ultra 20x IDR 3399000/month,price_gem_id
+VNM,Google,Google AI Plus,web,month,132000,VND,,unknown,2026-12-25,no,Google AI Plus VND 132000/month,price_gem_vn
+VNM,Google,Google AI Pro,web,month,489000,VND,,unknown,2026-12-25,no,Google AI Pro VND 489000/month,price_gem_vn
+VNM,Google,Google AI Ultra 5x,web,month,2250000,VND,,unknown,2026-12-25,no,Google AI Ultra 5x VND 2250000/month,price_gem_vn
+VNM,Google,Google AI Ultra 20x,web,month,5500000,VND,,unknown,2026-12-25,no,Google AI Ultra 20x VND 5500000/month,price_gem_vn
+PAK,Google,Google AI Plus,web,month,1400,PKR,,unknown,2026-12-25,no,Google AI Plus PKR 1400/month,price_gem_pk
+PAK,Google,Google AI Pro,web,month,5600,PKR,,unknown,2026-12-25,no,Google AI Pro PKR 5600/month,price_gem_pk
+PAK,Google,Google AI Ultra 5x,web,month,21999,PKR,,unknown,2026-12-25,no,Google AI Ultra 5x PKR 21999/month,price_gem_pk
+PAK,Google,Google AI Ultra 20x,web,month,55900,PKR,,unknown,2026-12-25,no,Google AI Ultra 20x PKR 55900/month,price_gem_pk
+ARG,Google,Google AI Plus,web,month,7460.05,ARS,,unknown,2026-12-25,no,Google AI Plus ARS 7460.05/month,price_gem_ar
+ARG,Google,Google AI Pro,web,month,29885.05,ARS,,unknown,2026-12-25,no,Google AI Pro ARS 29885.05/month,price_gem_ar
+ARG,Google,Google AI Ultra 5x,web,month,149485.05,ARS,,unknown,2026-12-25,no,Google AI Ultra 5x ARS 149485.05/month,price_gem_ar
+ARG,Google,Google AI Ultra 20x,web,month,298985.05,ARS,,unknown,2026-12-25,no,Google AI Ultra 20x ARS 298985.05/month,price_gem_ar
+COL,Google,Google AI Plus,web,month,19900,COP,,unknown,2026-12-25,no,Google AI Plus COP 19900/month,price_gem_co
+COL,Google,Google AI Pro,web,month,79000,COP,,unknown,2026-12-25,no,Google AI Pro COP 79000/month,price_gem_co
+COL,Google,Google AI Ultra 5x,web,month,449000,COP,,unknown,2026-12-25,no,Google AI Ultra 5x COP 449000/month,price_gem_co
+COL,Google,Google AI Ultra 20x,web,month,790000,COP,,unknown,2026-12-25,no,Google AI Ultra 20x COP 790000/month,price_gem_co
+PER,Google,Google AI Plus,web,month,17.99,PEN,,unknown,2026-12-25,no,Google AI Plus PEN 17.99/month,price_gem_pe
+PER,Google,Google AI Pro,web,month,73.99,PEN,,unknown,2026-12-25,no,Google AI Pro PEN 73.99/month,price_gem_pe
+PER,Google,Google AI Ultra 5x,web,month,359.9,PEN,,unknown,2026-12-25,no,Google AI Ultra 5x PEN 359.9/month,price_gem_pe
+PER,Google,Google AI Ultra 20x,web,month,739.9,PEN,,unknown,2026-12-25,no,Google AI Ultra 20x PEN 739.9/month,price_gem_pe
+TUR,Google,Google AI Plus,web,month,199.99,TRY,,unknown,2026-12-25,no,Google AI Plus TRY 199.99/month,price_gem_tr
+TUR,Google,Google AI Pro,web,month,869.99,TRY,,unknown,2026-12-25,no,Google AI Pro TRY 869.99/month,price_gem_tr
+TUR,Google,Google AI Ultra 5x,web,month,4749.99,TRY,,unknown,2026-12-25,no,Google AI Ultra 5x TRY 4749.99/month,price_gem_tr
+TUR,Google,Google AI Ultra 20x,web,month,8999.99,TRY,,unknown,2026-12-25,no,Google AI Ultra 20x TRY 8999.99/month,price_gem_tr
+NGA,Google,Google AI Plus,web,month,7700,NGN,,unknown,2026-12-25,no,Google AI Plus NGN 7700/month,price_gem_ng
+NGA,Google,Google AI Pro,web,month,28500,NGN,,unknown,2026-12-25,no,Google AI Pro NGN 28500/month,price_gem_ng
+NGA,Google,Google AI Ultra 5x,web,month,120000,NGN,,unknown,2026-12-25,no,Google AI Ultra 5x NGN 120000/month,price_gem_ng
+NGA,Google,Google AI Ultra 20x,web,month,289000,NGN,,unknown,2026-12-25,no,Google AI Ultra 20x NGN 289000/month,price_gem_ng
+ZAF,Google,Google AI Plus,web,month,104.99,ZAR,,unknown,2026-12-25,no,Google AI Plus ZAR 104.99/month,price_gem_za
+ZAF,Google,Google AI Pro,web,month,429.99,ZAR,,unknown,2026-12-25,no,Google AI Pro ZAR 429.99/month,price_gem_za
+ZAF,Google,Google AI Ultra 5x,web,month,1859.99,ZAR,,unknown,2026-12-25,no,Google AI Ultra 5x ZAR 1859.99/month,price_gem_za
+ZAF,Google,Google AI Ultra 20x,web,month,4299.99,ZAR,,unknown,2026-12-25,no,Google AI Ultra 20x ZAR 4299.99/month,price_gem_za
+EGY,Google,Google AI Plus,web,month,249.99,EGP,,unknown,2026-12-25,no,Google AI Plus EGP 249.99/month,price_gem_eg
+EGY,Google,Google AI Pro,web,month,939.99,EGP,,unknown,2026-12-25,no,Google AI Pro EGP 939.99/month,price_gem_eg
+EGY,Google,Google AI Ultra 5x,web,month,5099.99,EGP,,unknown,2026-12-25,no,Google AI Ultra 5x EGP 5099.99/month,price_gem_eg
+EGY,Google,Google AI Ultra 20x,web,month,8799.99,EGP,,unknown,2026-12-25,no,Google AI Ultra 20x EGP 8799.99/month,price_gem_eg
+MAR,Google,Google AI Plus,web,month,59.99,MAD,,unknown,2026-12-25,no,Google AI Plus MAD 59.99/month,price_gem_ma
+MAR,Google,Google AI Pro,web,month,239.99,MAD,,unknown,2026-12-25,no,Google AI Pro MAD 239.99/month,price_gem_ma
+MAR,Google,Google AI Ultra 5x,web,month,989.99,MAD,,unknown,2026-12-25,no,Google AI Ultra 5x MAD 989.99/month,price_gem_ma
+MAR,Google,Google AI Ultra 20x,web,month,2399.99,MAD,,unknown,2026-12-25,no,Google AI Ultra 20x MAD 2399.99/month,price_gem_ma
+SAU,Google,Google AI Plus,web,month,18.99,SAR,,unknown,2026-12-25,no,Google AI Plus SAR 18.99/month,price_gem_sa
+SAU,Google,Google AI Pro,web,month,85.99,SAR,,unknown,2026-12-25,no,Google AI Pro SAR 85.99/month,price_gem_sa
+SAU,Google,Google AI Ultra 5x,web,month,349.99,SAR,,unknown,2026-12-25,no,Google AI Ultra 5x SAR 349.99/month,price_gem_sa
+SAU,Google,Google AI Ultra 20x,web,month,859.99,SAR,,unknown,2026-12-25,no,Google AI Ultra 20x SAR 859.99/month,price_gem_sa
+KEN,Google,Google AI Plus,web,month,900,KES,,unknown,2026-12-25,no,Google AI Plus KES 900/month,price_gem_ke
+KEN,Google,Google AI Pro,web,month,3700,KES,,unknown,2026-12-25,no,Google AI Pro KES 3700/month,price_gem_ke
+KEN,Google,Google AI Ultra 5x,web,month,12500,KES,,unknown,2026-12-25,no,Google AI Ultra 5x KES 12500/month,price_gem_ke
+KEN,Google,Google AI Ultra 20x,web,month,37000,KES,,unknown,2026-12-25,no,Google AI Ultra 20x KES 37000/month,price_gem_ke
+NPL,Google,Google AI Plus,web,month,4.99,USD,,unknown,2026-12-25,no,Google AI Plus USD 4.99/month,price_gem_np
+NPL,Google,Google AI Pro,web,month,19.99,USD,,unknown,2026-12-25,no,Google AI Pro USD 19.99/month,price_gem_np
+NPL,Google,Google AI Ultra 5x,web,month,99.99,USD,,unknown,2026-12-25,no,Google AI Ultra 5x USD 99.99/month,price_gem_np
+NPL,Google,Google AI Ultra 20x,web,month,199.99,USD,,unknown,2026-12-25,no,Google AI Ultra 20x USD 199.99/month,price_gem_np
+USA,Anthropic,Claude Pro,web,month,20,USD,20,exclusive,2026-12-25,no,Claude Pro,price_claude_pricing
+USA,Anthropic,Claude Pro,web,year,200,USD,200,exclusive,2026-12-25,no,Claude Pro,price_claude_pricing
+USA,Anthropic,Claude Max 5x,web,month,100,USD,100,exclusive,2026-12-25,no,Claude Max 5x,price_claude_pricing
+USA,Anthropic,Claude Ultra (ex Max 20x),web,month,200,USD,200,exclusive,2026-12-25,no,Claude Ultra (ex Max 20x),price_claude_pricing
+IND,Anthropic,Claude Pro,web,month,2000,INR,,inclusive,2026-12-25,yes,"""starts at"" Rs 2,000 (billing period not stated; likely annual-billed rate)",price_bt_claude_in
+IND,Anthropic,Claude Max 5x,web,month,11999,INR,,inclusive,2026-12-25,yes,"""Claude Max starts at Rs 11,999""",price_bt_claude_in

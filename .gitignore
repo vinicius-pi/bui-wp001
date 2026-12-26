@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+logs/
+# Internal, never on the public path
+strategy/
+REPLICATION_AUDIT.md
+# Anthropic's filing is read from a local copy and never committed
+*S-1_A*
+*IPO Prelim*
+*sx1a*.htm*
+*S-1*.pdf
+*S-1*.htm*
+*prospectus*.pdf
+*prospectus*.htm*
+# Local Antigravity workspace architecture and drop folders
+GEMINI.md
+.agents/
+inbox/

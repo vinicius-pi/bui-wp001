@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Second Wall: AI Subscription Prices, Skilled Wages and the Politics of Access in 23 Countries | BUI Working Paper No. 001</title>
+<meta name="description" content="Working Paper No. 001: what ChatGPT subscriptions cost developers in 23 countries, as a share of their pay, and what users say and do about it.">
+<meta name="citation_title" content="The Second Wall: AI Subscription Prices, Skilled Wages and the Politics of Access in 23 Countries">
+<meta name="citation_author" content="Bureau for Universal Intelligence">
+<meta name="citation_publication_date" content="2026/12/25">
+<meta name="citation_date" content="2026/12/25">
+<meta name="citation_technical_report_institution" content="Bureau for Universal Intelligence">
+<meta name="citation_technical_report_number" content="001">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="AI pricing; affordability; developer wages; access to AI; compute policy; price discrimination">
+<meta name="citation_abstract" content="ChatGPT Plus lists at a median of $20 across 130 countries, and its price rises by only 0.04% for each 1% of national income. Developer pay is nowhere near that flat. We join OpenAI&#x27;s own checkout prices to developer pay, Anthropic&#x27;s country usage data and its survey of 490,074 Claude users, for 23 countries in detail and up to 130 in the wider tests. Person-level results use the 186,279 published interviews matched to a country, and 93,372 English-language ones for the governance test. Four results follow. First, the $20 tier costs 0.16% of a month&#x27;s median developer pay in the United States, 1.4% in India and 7.2% in Nigeria. For most salaried developers it is affordable. The steep wall stands at the $200 tier, which sells high-volume agentic use: 1.6%, 14% and 68%. Second, usage, cost complaints and safety requests all move with the price-to-wage ratio in the predicted direction, but national income predicts each of them at least as well, so these data do not identify a separate price effect. The predicted rise in coding share fails in the latest month. The third and fourth results are exploratory. Third, people who use AI to build software ask for lower prices more often than their compatriots, and lower-paid developers use Chinese model vendors more at the same national income; the price adds nothing once pay is known. Fourth, people who complain about price are slightly more likely than their compatriots to say AI should be public or free for all, but in poorer countries they bring up regional pricing 4.6 times as often. That is a remedy a firm can grant. Talk of basic income and AI taxes is concentrated in rich countries. The path from price exclusion to demands for public compute has a faint trace among users; any stronger version is an argument about states. We close with a pricing design that survives resale, and with numerical results that would overturn each claim.">
+<meta name="citation_reference" content="Malika Aubakirova, Alex Atallah, Chris Clark, Justin Summerville, Anjney Midha (2026). State of AI: An Empirical 100 Trillion Token Study with OpenRouter. arXiv / OpenRouter + a16z. https://arxiv.org/abs/2601.10088">
+<meta name="citation_reference" content="Longju Bai, Zhemin Huang, Huimin Zeng, Xingyao Wang, Jiao Sun, Kai-Wei Chang, Rada Mihalcea, Erik Brynjolfsson, Alex Pentland, Jiaxin Pei (2026). How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks. arXiv (v4 2026-12-10). https://arxiv.org/abs/2604.22750">
+<meta name="citation_reference" content="DeepSeek-AI (2024). DeepSeek-V3 Technical Report. arXiv (v2 2025-02-18). https://arxiv.org/abs/2412.19437">
+<meta name="citation_reference" content="DeepSeek-AI, Daya Guo, Dejian Yang (2025). DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. arXiv (v1 text quoted). https://arxiv.org/abs/2501.12948">
+<meta name="citation_reference" content="Luke Emberson, David Roodman (2026). The plunging price of thought. Epoch AI. https://epoch.ai/publications/the-plunging-price-of-thought">
+<meta name="citation_reference" content="Ryan Greenblatt (2025). The best approaches for mitigating &quot;the intelligence curse&quot; (or gradual disempowerment); my quick guesses at the best object-level interventions. LessWrong. https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or">
+<meta name="citation_reference" content="Hans Gundlach, Jayson Lynch, Matthias Mertens, Neil Thompson (2026). The Price of Progress: Price Performance and the Future of AI. arXiv (v2; v1 2025-11-28). https://arxiv.org/abs/2511.23455">
+<meta name="citation_reference" content="Oliver Kim, Karthik Tadepalli, Joseph Levine (2026). What Will AI Do To Global Inequality?. EA Forum (crosspost 2026-09-08; original Global Developments). https://forum.effectivealtruism.org/posts/oZy86oCmANNJzfwpu/what-will-ai-do-to-global-inequality">
+<meta name="citation_reference" content="Shuming Ma, Hongyu Wang, Shaohan Huang, Xingxing Zhang, Ying Hu, Ting Song, Yan Xia, Furu Wei (2025). BitNet b1.58 2B4T Technical Report. arXiv. https://arxiv.org/abs/2504.12285">
+<meta name="citation_reference" content="Deena Mousa (2026). AI won&#x27;t be the next leapfrog miracle. EA Forum (crosspost from Under Development). https://forum.effectivealtruism.org/posts/KfGAA2xoYmHzSwAfC/ai-won-t-be-the-next-leapfrog-miracle">
+<meta name="citation_reference" content="Ahia et al. (2023). Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models. Accessed 2026-12-25. https://arxiv.org/html/2305.13707">
+<meta name="citation_reference" content="Alphabet / SEC EDGAR (2026). Alphabet XBRL PaymentsToAcquirePropertyPlantAndEquipment. Accessed 2026-12-25. https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">
+<meta name="citation_reference" content="Fortune (2025). Sam Altman says OpenAI is losing money on Pro subscriptions. Accessed 2026-12-25; secondary source. https://fortune.com/2025/01/07/sam-altman-openai-chatgpt-pro-subscription-losing-money-tech/">
+<meta name="citation_reference" content="Sam Altman (2025). Three Observations. Personal blog. https://blog.samaltman.com/three-observations">
+<meta name="citation_reference" content="Anthropic (2025). Anthropic Economic Index report: Uneven geographic and enterprise AI adoption. Accessed 2026-12-25. https://www.anthropic.com/research/anthropic-economic-index-september-2025-report">
+<meta name="citation_reference" content="Anthropic, quoted by Simon Willison (2025). A quote from Anthropic (28 July 2025 weekly limits). Accessed 2026-12-25; secondary source. https://simonwillison.net/2025/Jul/28/anthropic/">
+<meta name="citation_reference" content="Anthropic (2026). Anthropic Economic Index data, release-2026-10 v1.0 (claude_ai.csv, streamed in full; README; manifest.json). Accessed 2026-12-25. https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/claude_ai.csv">
+<meta name="citation_reference" content="Anthropic (2026). Detecting and preventing distillation attacks. Accessed 2026-12-25. https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks">
+<meta name="citation_reference" content="Anthropic (2026). Anthropic&#x27;s Economic Policy Framework. Company policy paper. https://www-cdn.anthropic.com/files/4zrzovbb/website/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf">
+<meta name="citation_reference" content="Anthropic (The Anthropic Institute) (2026). What half a million people want from AI (report PDF). Accessed 2026-12-25. https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf">
+<meta name="citation_reference" content="Anthropic (n.d.). Claude Plans &amp; pricing. Accessed 2026-12-25. https://claude.com/pricing">
+<meta name="citation_reference" content="Claude (n.d.). Claude pricing. Accessed 2026-12-25. https://platform.claude.com/docs/en/about-claude/pricing">
+<meta name="citation_reference" content="Anthropic, PBC / SEC EDGAR (2026). Final prospectus (Form 424B4), Class A common stock. Accessed 2026-12-25. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">
+<meta name="citation_reference" content="Anthropic, PBC / SEC EDGAR (2026). Amendment No. 2 to Form S-1 (S-1/A), with notes to the financial statements. Accessed 2026-12-25. https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm">
+<meta name="citation_reference" content="Anthropic (n.d.). Pricing. Accessed 2026-12-25. https://platform.claude.com/docs/en/about-claude/pricing">
+<meta name="citation_reference" content="Anthropic (The Anthropic Institute) (2026). Your thoughts on AI public transcripts v1 (transcripts.jsonl.zip, CC BY 4.0); shares computed by the collector from tags. Accessed 2026-12-25. https://www.anthropic.com/institute/your-thoughts-on-ai/download/transcripts.jsonl.zip">
+<meta name="citation_reference" content="Lambert &amp; Brand, arXiv:2604.07190 (2026). The ATOM Report: Measuring the Open Language Model Ecosystem. Accessed 2026-12-25. https://arxiv.org/abs/2604.07190">
+<meta name="citation_reference" content="Dirk Bergemann, Alessandro Bonatti, Alex Smolin (2026). Menu Pricing of Large Language Models. arXiv v2 / Cowles Discussion Paper 2502 (v1 2025-02-11 titled &quot;The Economics of Large Language Models: Token Allocation, Fine-Tuning, and Optimal Pricing&quot;). https://arxiv.org/abs/2502.07736">
+<meta name="citation_reference" content="Bitkom (2026). Zahlungsbereitschaft fuer KI erhoeht. Accessed 2026-12-25. https://www.bitkom.org/Presse/Presseinformation/Zahlungsbereitschaft-fuer-KI-erhoeht">
+<meta name="citation_reference" content="MCTI; CGEE (2025). AI for the Good of All: Brazilian Artificial Intelligence Plan (PBIA). Accessed 2026-12-25. https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/ai-for-the-good-of-all-2025.pdf">
+<meta name="citation_reference" content="Broadband Commission for Sustainable Development (ITU and UNESCO) (2018). 2025 Targets: Target 2, Affordability. Accessed 2026-12-25. https://www.broadbandcommission.org/advocacy-targets/2-affordability/">
+<meta name="citation_reference" content="Business Today (2026). Anthropic introduces India pricing for Claude AI plans. Accessed 2026-12-25; secondary source. https://www.businesstoday.in/technology/news/story/anthropic-introduces-india-pricing-for-claude-ai-plans-pricing-starts-at-542742-2026-07-14">
+<meta name="citation_reference" content="Eugenio M. Cerutti, Antonio I. Garcia Pascual, Yosuke Kido, Longji Li, Giovanni Melina, Marina Mendes Tavares, Philippe Wingender (2025). The Global Impact of AI: Mind the Gap. IMF Working Paper 25/76. https://www.imf.org/en/publications/wp/issues/2025/04/11/the-global-impact-of-ai-mind-the-gap-566129">
+<meta name="citation_reference" content="App Store Price Tracker (sells gift cards) (2026). AI Subscription FAQ: ChatGPT and Claude via Cheap App Store Regions. Accessed 2026-12-25; secondary source. https://www.appstoreprice.org/en/blog/ai-subscription-faq">
+<meta name="citation_reference" content="Zilan Qian, ChinaTalk (2026). How to Buy Cheap Claude Tokens in China. Accessed 2026-12-25; secondary source. https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in">
+<meta name="citation_reference" content="CNBC (OpenRouter, Vercel data) (2026). Chinese AI models surge in global adoption. Accessed 2026-12-25; secondary source. https://www.cnbc.com/2026/09/26/china-ai-global-adoption.html">
+<meta name="citation_reference" content="Nikhil Datta, Peter John Lambert, Patrick Schneider (2026). Who Pays for AI?. Warwick Economics Research Papers 1640 / CAGE Working Paper 828. https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1640-datta-et-al.pdf">
+<meta name="citation_reference" content="DeepSeek (n.d.). DeepSeek Models &amp; Pricing. Accessed 2026-12-25. https://api-docs.deepseek.com/quick_start/pricing">
+<meta name="citation_reference" content="Stefano DellaVigna, Matthew Gentzkow (2019). Uniform Pricing in US Retail Chains. Author manuscript (NBER WP 23996). https://eml.berkeley.edu/~sdellavi/wp/uniform-pricing.pdf">
+<meta name="citation_reference" content="Mert Demirer, Andrey Fradkin, Nadav Tadelis, Sida Peng (2025). The Emerging Market for Intelligence: Pricing, Supply, and Demand for LLMs. NBER Working Paper 34608. https://www.nber.org/papers/w34608">
+<meta name="citation_reference" content="Pierre Dubois, Ashvin Gandhi, Shoshana Vasserman (2022). Bargaining and International Reference Pricing in the Pharmaceutical Industry. NBER Working Paper 30053. https://www.nber.org/papers/w30053">
+<meta name="citation_reference" content="ExchangeRate-API (2026). Exchange rates, all currencies per USD. Accessed 2026-12-25; secondary source. https://open.er-api.com/v6/latest/USD">
+<meta name="citation_reference" content="EuroHPC JU (2026). The EuroHPC JU launches the AI Gigafactories Call. Accessed 2026-12-25. https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en">
+<meta name="citation_reference" content="Meta AI / NLLB (2022). FLORES-200 dataset (flores200_dataset.tar.gz), dev+devtest. Accessed 2026-12-25. https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz">
+<meta name="citation_reference" content="Foroutan, Meister, Paul, Niklaus et al. (2025). Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization (v3 2026-07-02). Accessed 2026-12-25. https://arxiv.org/html/2508.04796">
+<meta name="citation_reference" content="Fortune (citing The Information) (2025). OpenAI sees better margins on business sales, report says. Accessed 2026-12-25; secondary source. https://fortune.com/2025/12/21/openai-compute-margins-revenue-chatgpt-earnings-sam-altman/">
+<meta name="citation_reference" content="GitHub (2026). GitHub Copilot is moving to usage-based billing. Accessed 2026-12-25. https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">
+<meta name="citation_reference" content="Durmus et al. (Anthropic), arXiv:2306.16388 (2023). Towards Measuring the Representation of Subjective Global Opinions in Language Models. Accessed 2026-12-25. https://arxiv.org/abs/2306.16388">
+<meta name="citation_reference" content="ILO (ILOSTAT) (n.d.). Average monthly earnings of employees by sex, occupation and currency. Accessed 2026-12-25. https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_OCU_CUR_NB_A&amp;ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&amp;type=label&amp;format=.csv&amp;sex=SEX_T">
+<meta name="citation_reference" content="Press Information Bureau, Government of India (2026). 20,000 additional GPUs power India&#x27;s next phase of AI leadership. Accessed 2026-12-25. https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf">
+<meta name="citation_reference" content="Let&#x27;s Data Science (NBER w35953; nber.org returned 403) (2026). NBER paper finds 2.9% of US consumers pay for AI. Accessed 2026-12-25; secondary source. https://letsdatascience.com/news/nber-paper-finds-29-of-us-consumers-pay-for-ai-379c8f57">
+<meta name="citation_reference" content="Vili Lehdonvirta, Boxi Wu, Zoe Hawkins (2024). Compute North vs. Compute South: The Uneven Possibilities of Compute-based AI Governance Around the Globe. AAAI/ACM Conference on AI, Ethics, and Society (AIES), vol. 7, 828-838. https://ora.ox.ac.uk/objects/uuid:6306c118-58ca-49ba-b7a0-4ee7b9423d5a">
+<meta name="citation_reference" content="Meta / SEC EDGAR (2026). Meta XBRL PaymentsToAcquirePropertyPlantAndEquipment. Accessed 2026-12-25. https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">
+<meta name="citation_reference" content="Microsoft AI Economy Institute (2026). Global AI Diffusion: Q2 2026 Trends and Insights. Company report. https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf">
+<meta name="citation_reference" content="Microsoft AI Economy Institute (2026). Microsoft AI Diffusion Report 2026 Q1. Accessed 2026-12-25. https://www.microsoft.com/en-us/research/wp-content/uploads/2026/05/Microsoft-AI-Diffusion-Report-2026-Q1.pdf">
+<meta name="citation_reference" content="Microsoft / SEC EDGAR (2026). Microsoft XBRL PaymentsToAcquirePropertyPlantAndEquipment. Accessed 2026-12-25. https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">
+<meta name="citation_reference" content="TaeHwan Oh (2026). Localised Entry, Global Frontier: How Generative-AI Subscriptions Are Priced Across Countries. Preprint v3.1 with replication package (earlier SSRN 7535900); not peer reviewed; independent researcher. https://github.com/Noah-TaeHwan/affording-generative-ai">
+<meta name="citation_reference" content="OpenAI (n.d.). OpenAI API pricing. Accessed 2026-12-25. https://developers.openai.com/api/docs/pricing">
+<meta name="citation_reference" content="OpenAI (2026). What is ChatGPT Go?. Accessed 2026-12-25. https://help.openai.com/en/articles/11989085-what-is-chatgpt-go">
+<meta name="citation_reference" content="OpenAI (2026). ChatGPT Go India trial renewals and continuation offers. Accessed 2026-12-25. https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers">
+<meta name="citation_reference" content="OpenAI (2026). OpenAI Public Benefit Impact Report 2026. Accessed 2026-12-25. https://openai.com/index/pbc-impact-report-2026/">
+<meta name="citation_reference" content="OpenAI (2026). Industrial Policy for the Intelligence Age: Ideas to Keep People First. Company policy paper (web page carries an update dated 2026-06-09). https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf">
+<meta name="citation_reference" content="OpenAI (2026). Industrial policy for the Intelligence Age (web page). Accessed 2026-12-25. https://openai.com/index/industrial-policy-for-the-intelligence-age/">
+<meta name="citation_reference" content="OpenAI (n.d.). Understanding ChatGPT and Codex shared usage limits. Accessed 2026-12-25. https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">
+<meta name="citation_reference" content="OpenAI (n.d.). ChatGPT pricing page. Accessed 2026-12-25. https://chatgpt.com/pricing/">
+<meta name="citation_reference" content="OpenAI (2026). About ChatGPT Pro tiers. Accessed 2026-12-25. https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">
+<meta name="citation_reference" content="OpenAI (2026). Introducing ChatGPT Wallet. Accessed 2026-12-25. https://openai.com/index/introducing-chatgpt-wallet/">
+<meta name="citation_reference" content="Vanja Petreski (2026). Universal Basic Compute: What Your Share Would Be Worth. Personal blog (not peer reviewed). https://vanja.io/universal-basic-compute/">
+<meta name="citation_reference" content="Petrov, La Malfa, Torr, Bibi (Oxford) (2023). Language Model Tokenizers Introduce Unfairness Between Languages. Accessed 2026-12-25. https://arxiv.org/pdf/2305.15425">
+<meta name="citation_reference" content="Kirk et al., arXiv:2404.16019 (2024). The PRISM Alignment Dataset. Accessed 2026-12-25. https://arxiv.org/abs/2404.16019">
+<meta name="citation_reference" content="Reuters Institute (2026). Generative AI and News Report 2026. Accessed 2026-12-25. https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-10/Simon%20et%20al%20-%20Generative%20AI%20and%20News%20Report%202026%20FINAL.pdf">
+<meta name="citation_reference" content="Zhang et al., arXiv:2603.01919 (2026). Real Money, Fake Models: Deceptive Model Claims in Shadow APIs. Accessed 2026-12-25. https://arxiv.org/abs/2603.01919">
+<meta name="citation_reference" content="Stack Overflow (2024). Stack Overflow Developer Survey 2024, public response data. Accessed 2026-12-25. https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2024/results.csv">
+<meta name="citation_reference" content="Stack Overflow (2025). Stack Overflow Developer Survey 2025, public response data. Accessed 2026-12-25. https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv">
+<meta name="citation_reference" content="Stack Overflow (2026). Stack Overflow Developer Survey 2026, public response data. Accessed 2026-12-25. https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_public.csv">
+<meta name="citation_reference" content="StatCounter (2026). Platform Comparison by country (CSV endpoint, statType_hidden=comparison). Accessed 2026-12-25. https://gs.statcounter.com/chart.php?statType_hidden=comparison&amp;region_hidden=US&amp;device_hidden=desktop%2Bmobile%2Btablet%2Bconsole&amp;csv=1">
+<meta name="citation_reference" content="TechPowerUp (2020). Steam Updates Pricing Restrictions to Combat VPN-based Exploitation of Regional Pricing. Accessed 2026-12-25; secondary source. https://www.techpowerup.com/270490/steam-updates-pricing-restrictions-to-combat-vpn-based-exploitation-of-regional-pricing">
+<meta name="citation_reference" content="PC Gamer (2023). Valve is dropping local currency support for Turkey and Argentina. Accessed 2026-12-25; secondary source. https://www.pcgamer.com/valve-is-dropping-local-currency-support-for-turkey-and-argentina-amid-exchange-rate-volatility-moving-to-regionalized-usd-pricing-for-25-countries">
+<meta name="citation_reference" content="TechCrunch reporting (2026). OpenAI India weekly users (search result). Accessed 2026-12-25; secondary source. https://techcrunch.com/?p=3094890">
+<meta name="citation_reference" content="TechCrunch (reporting OpenAI&#x27;s statement) (2026). OpenAI rolls out Dots agent to ChatGPT Plus. Accessed 2026-12-25; secondary source. https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">
+<meta name="citation_reference" content="tech-ish (reporting OpenAI press briefing) (2026). ChatGPT now has more than 100 million paying subscribers. Accessed 2026-12-25; secondary source. https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/">
+<meta name="citation_reference" content="OpenAI (n.d.). tiktoken 0.12.0 encodings cl100k_base, o200k_base, o200k_harmony (installed locally). Accessed 2026-12-25. https://github.com/openai/tiktoken">
+<meta name="citation_reference" content="UN Secretary-General (2025). Innovative voluntary financing options for AI capacity-building (A/79/966). Accessed 2026-12-25. https://www.un.org/digital-emerging-technologies/sites/www.un.org.digital-emerging-technologies/files/A_79_966-EN.pdf">
+<meta name="citation_reference" content="United Nations Secretary-General (2026). Unique challenges faced by developing countries in artificial intelligence capacity-building: Report of the Secretary-General (A/80/817). UN General Assembly document A/80/817. https://documents.un.org/api/symbol/access?s=A/80/817&amp;l=en">
+<meta name="citation_reference" content="World Bank (2025). Digital Progress and Trends Report 2025: Strengthening AI Foundations (Overview). World Bank flagship report. https://openknowledge.worldbank.org/server/api/core/bitstreams/d2ac1ea9-b70e-4080-b5de-8b31098e992f/content">
+<meta name="citation_reference" content="World Bank (2025). World Bank factsheet: Strengthening AI Foundations. Accessed 2026-12-25. https://www.worldbank.org/en/news/factsheet/2025/11/21/strengthening-ai-foundations-emerging-opportunities-for-developing-countries">
+<meta name="citation_reference" content="World Bank (n.d.). World Bank WDI NY.GDP.PCAP.CD, all economies. Accessed 2026-12-25. https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&amp;mrnev=1&amp;per_page=400">
+<meta name="citation_reference" content="Android Authority (Google statement) (2024). VPN workarounds for cheaper YouTube Premium subscriptions failing. Accessed 2026-12-25; secondary source. https://www.androidauthority.com/youtube-premium-vpn-cheap-subscription-clampdown-3452674/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="reading">
+<header class="top"><div class="frame">
+<a class="brand" href="index.html" aria-label="Bureau for Universal Intelligence home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
+<nav aria-label="Main"><a href="wp001.html" aria-current=page>Research</a><a href="data.html">Compare countries</a><a href="audit.html">Methods</a><a href="index.html#about">About</a></nav></div></header><main>
+<article id="paper" class="frame">
+<header id="start" class="opener">
+<div><h1>The Second <em>Wall</em><span class="colon">:</span> <span class="subtitle">AI Subscription Prices, Skilled Wages and the Politics of Access in 23 Countries</span></h1>
+<p class="byline"><strong><span>Bureau for Universal Intelligence,</span> Working Paper No. 001. 25 December 2026.</strong></p></div><a class="landscape" href="#art" title="George Inness, The Lackawanna Valley (c. 1856). National Gallery of Art, Washington, Gift of Mrs. Huttleston Rogers, 1945.4.1." data-credit="George Inness, The Lackawanna Valley (c. 1856). National Gallery of Art, Washington, Gift of Mrs. Huttleston Rogers, 1945.4.1.">
+<img src="lackawanna-valley.jpg" width="1600" height="1074" alt="A figure on a hillside watches a steam train curve through a valley of farms and factories."></a>
+</header>
+<div class="tools screen" id="print">
+<a href="#abstract">Read paper ↓</a><a href="#bibtex">Cite</a>
+<a href="data.html#downloads">Data</a><a href="canon.html">Literature</a><a href="audit.html">Audit</a>
+<button type="button" class="print" hidden>Print / PDF</button>
+<noscript>Press Ctrl+P or Cmd+P to print or save a PDF.</noscript>
+</div>
+<div class="reader">
+<nav class="toc" aria-label="Contents">
+<div class="toc-head"><span>Contents</span><button type="button" hidden aria-expanded="false" aria-controls="sections">Contents</button><a href="#start" aria-label="Back to the top">Top ↑</a></div>
+<ol id="sections"><li><a href="#abstract">Abstract</a></li><li><a href="#s1">1. The question</a></li><li><a href="#s2">2. Empirical strategy and unobserved-conversion bounds</a></li><li><a href="#s3">3. The compute parity wall and the cross-country panel</a></li><li><a href="#s4">4. The positive-sum talent filter</a></li><li><a href="#s5">5. From private pricing cliffs to public AI governance</a></li><li><a href="#s6">6. Cost-floor breakthroughs and arbitrage-resistant mechanisms</a></li><li><a href="#s7">7. Limitations, cruxes and quantitative falsifiers</a></li><li><a href="#s8">8. Conclusion</a></li><li><a href="#data-and-code">Data and code</a></li><li><a href="#references">References</a></li><li><a href="#bibtex">Cite this paper</a></li></ol></nav>
+<div class="text">
+<h2 id="abstract">Abstract</h2>
+<p>ChatGPT Plus lists at a median of $20 across 130 countries, and its price rises by only 0.04% for each 1% of national income. Developer pay is nowhere near that flat. We join OpenAI's own checkout prices to developer pay, Anthropic's country usage data and its survey of 490,074 Claude users, for 23 countries in detail and up to 130 in the wider tests. Person-level results use the 186,279 published interviews matched to a country, and 93,372 English-language ones for the governance test.</p>
+<p>Four results follow. First, the $20 tier costs 0.16% of a month's median developer pay in the United States, 1.4% in India and 7.2% in Nigeria. For most salaried developers it is affordable. The steep wall stands at the $200 tier, which sells high-volume agentic use: 1.6%, 14% and 68%.</p>
+<p>Second, usage, cost complaints and safety requests all move with the price-to-wage ratio in the predicted direction, but national income predicts each of them at least as well, so these data do not identify a separate price effect. The predicted rise in coding share fails in the latest month.</p>
+<p>The third and fourth results are exploratory. Third, people who use AI to build software ask for lower prices more often than their compatriots, and lower-paid developers use Chinese model vendors more at the same national income; the price adds nothing once pay is known.</p>
+<p>Fourth, people who complain about price are slightly more likely than their compatriots to say AI should be public or free for all, but in poorer countries they bring up regional pricing 4.6 times as often. That is a remedy a firm can grant. Talk of basic income and AI taxes is concentrated in rich countries. The path from price exclusion to demands for public compute has a faint trace among users; any stronger version is an argument about states. We close with a pricing design that survives resale, and with numerical results that would overturn each claim.</p>
+<h2 id="s1">1. The question</h2>
+<p>A frontier AI subscription is one of the few professional tools sold at nearly the same dollar price in Lagos and in San Francisco. Rent, labour and lunch adjust to local income. This does not. The consequence is easy to state and has rarely been measured: the same product is a rounding error for one engineer and a budget decision for another.</p>
+<p>Two literatures sit on either side of that fact. One studies how AI firms set prices. Bergemann, Bonatti and Smolin show why a seller of tokens would offer a menu of committed budgets, which is what subscription tiers are <span class="cite">[<a href="#ref-bergemann2026menu">28</a>]</span>. Demirer and co-authors document an API market in which open models cost 90% less than comparable closed ones <span class="cite">[<a href="#ref-demirer2025emerging">40</a>]</span>. The other literature studies divergence between countries. The IMF's model has the growth gain in advanced economies more than double that in low-income countries <span class="cite">[<a href="#ref-cerutti2025gap">33</a>]</span>, and the World Bank counts 77% of global colocation data-centre capacity in high-income countries <span class="cite">[<a href="#ref-worldbank2025dptr">85</a>]</span>. Neither asks what a subscription costs a skilled person who could use it to build something.</p>
+<p>The closest prior work is Oh, who finds that a $20 plan costs 0.65% of per-capita income in the median high-income economy and 29% in the median low-income one, and that only capped entry tiers are localised <span class="cite">[<a href="#ref-oh2026localised">57</a>]</span>. We confirm the pricing result independently and change three things. We measure price against the pay of software developers, since per-capita income overstates the burden on exactly the people who build. We link price to what users say and do. And we test the political step: whether people priced out of private AI ask for public AI.</p>
+<p>That last step matters because it is widely assumed. The UN Secretary-General has recommended a fund with initial commitments of about $3 billion over two to four years <span class="cite">[<a href="#ref-unsg2026challenges">84</a>]</span>. OpenAI has proposed a "Right to AI" <span class="cite">[<a href="#ref-openai2026industrial">62</a>]</span>. Anthropic has listed AI levies, digital dividends and sovereign wealth funds as options for severe labour-market scenarios <span class="cite">[<a href="#ref-anthropic2026framework">19</a>]</span>. If subscription pricing feeds such demands, a firm's price list is also a political document, and the people writing it should know.</p>
+<h2 id="s2">2. Empirical strategy and unobserved-conversion bounds</h2>
+<h3 id="s2-1">2.1 Data</h3>
+<p><strong>Prices.</strong> OpenAI's pricing page reads a public configuration file for each country <span class="cite">[<a href="#ref-openai2026pricing">65</a>]</span>. We read that file for 130 countries on 25 December 2026, taking the monthly price, currency and tax flag for each tier. Where the file says tax is added at checkout and gives a rate, we add it. Where it gives no rate we add nothing and report the statutory rate in a separate column of the panel. Local prices are converted at that day's market rate <span class="cite">[<a href="#ref-erapi2026">42</a>]</span>. Claude and Google prices come from Apple storefronts and Google's country pages and serve as cross-checks.</p>
+<p><strong>Skilled pay.</strong> Median annual compensation of employed professional developers comes from the public microdata of the Stack Overflow surveys of 2024, 2025 and 2026, pooled <span class="cite">[<a href="#ref-stackoverflow2024">73</a>, <a href="#ref-stackoverflow2025">74</a>, <a href="#ref-stackoverflow2026">75</a>]</span>. It is gross and nominal, converted to dollars by the survey. Pooled samples run from 10,073 in the United States to 10 in Madagascar; Madagascar, Ethiopia (17) and Saudi Arabia (29) fall below 30 and are marked † in Table 1 and Figure 1. As a second source we use the ILO's average gross monthly earnings of professionals, ISCO-08 major group 2 <span class="cite">[<a href="#ref-ilostat2026">49</a>]</span>. The two rank 21 countries almost identically (Spearman ρ = 0.92). The gap in level is informative: a respondent to an English-language developer survey in Lagos earns several times what the average Nigerian professional earns.</p>
+<p><strong>Usage.</strong> The Anthropic Economic Index publishes, for each month from April 2024 to October 2026, a country's share of Claude.ai conversations divided by its share of the world's working-age population <span class="cite">[<a href="#ref-anthropic2026aei">17</a>]</span>. A value of 1 means usage proportional to population. Free, Pro and Max accounts are pooled. Ethiopia is absent.</p>
+<p><strong>Demands.</strong> Between 29 September and 7 October 2026 Anthropic interviewed 490,074 Claude users and asked, among other things, what they would want the company to do differently <span class="cite">[<a href="#ref-anthropic2026halfmillion">20</a>]</span>. It publishes country shares for the full sample and 187,098 transcripts <span class="cite">[<a href="#ref-anthropic2026transcripts">26</a>]</span>. We use three measures: wanting AI developed more safely; wanting better access mainly because of cost; and, in the transcripts, asking for lower prices. "Access" in the published coding also covers features and usage limits, so the cost measure is the right one for affordability.</p>
+<p><strong>Payment.</strong> No vendor publishes paid conversion by country. We use the nine-country Reuters Institute survey <span class="cite">[<a href="#ref-reuters2026genai">71</a>]</span>, UK bank and card records <span class="cite">[<a href="#ref-datta2026whopays">37</a>]</span>, and reported global totals.</p>
+<h3 id="s2-2">2.2 The ratio and its identification problem</h3>
+<p>Let the price-to-wage ratio for country <em>c</em> be the checkout price of a tier divided by median monthly developer pay. Because the numerator barely varies, the ratio is close to a rescaled inverse wage, and wages follow income. Across our 23 countries its rank correlation with GDP per capita is −0.89.</p>
+<p>This is the central limitation of any cross-country study of flat pricing, and it was written into our test plan before the data were collected. A correlation between the ratio and an outcome cannot separate "this price is too high for these wages" from everything else that comes with being a poorer country: electricity, bandwidth, schooling, the local supply of software jobs. Mousa makes the point for sub-Saharan Africa, where about 600 million people lack electricity <span class="cite">[<a href="#ref-Mousa2026Leapfrog">10</a>]</span>. We therefore fixed a rule in advance. If income alone predicts an outcome as well as the ratio does, we report that price is not separately identified.</p>
+<p>Four hypotheses were specified with signs. As the ratio rises, Claude usage per head falls (H1), cost-driven demands for access rise (H2), safety demands fall (H3), and the coding share of usage rises as only technical users persist (H4). We test each with a Spearman correlation, a 20,000-draw permutation p-value, a Holm correction across the four, leave-one-country-out ranges and partial correlations. Two choices were left open by the plan and made afterwards: the month (we use the latest, October 2026) and the exact access measure for H2 (we use the cost-driven one and report two others). Everything outside Table 2 is exploratory: the price elasticities, the wider samples, changes over time, all person-level comparisons, the Chinese-vendor result and the governance test. The plan and its later additions are in <code>data/prespec.json</code>, except the small-sample checks, added after the results were known.</p>
+<h3 id="s2-3">2.3 Bounding paid conversion</h3>
+<p>How many people pay in each country? OpenAI told reporters on 2 December 2026 that ChatGPT has 1.2 billion weekly users and more than 100 million paying subscribers <span class="cite">[<a href="#ref-techcrunch2026payers">80</a>]</span>. The weekly figure is on the company's own site <span class="cite">[<a href="#ref-openai2026wallet">67</a>]</span>; we found the payer count in none of its publications. A spokesperson said it includes business subscriptions <span class="cite">[<a href="#ref-techish2026payers">81</a>]</span>. At exactly 100 million payers the ratio is 8.3%, and because consumer and business plans are bundled, that is an upper bound on the share of individual consumers who pay. OpenAI says over nine in ten weekly users of its products were on free access in September 2026, which would hold all payers under 10%, or 120 million <span class="cite">[<a href="#ref-openai2026impact">61</a>]</span>. The bounds below are conditional on the payer count. We allocate users across the 136 supported economies for which Microsoft publishes the share of 15–64-year-olds using generative AI <span class="cite">[<a href="#ref-microsoft2026q1">55</a>, <a href="#ref-worldbank2026wdi">87</a>]</span>, assuming that ChatGPT's users are spread as AI users are. Microsoft's Q2 2026 report puts the North–South gap at 12.6 points, up from 10.6 in late 2025 <span class="cite">[<a href="#ref-microsoft2026diffusion">54</a>]</span>.</p>
+<p>With no further assumption, all payers could live in one country: for India, the largest user base, conversion is at most 36%, and for nearly every other country the bound is 100%. Suppose instead that conversion never falls as income rises. Every richer country must then convert at least as well as country <em>c</em>, so <em>c</em>'s rate cannot exceed the global number of payers divided by the users living at or above its income level. Table 3 gives the result. India is capped at 9.5%, Nigeria at 8.7%, Brazil at 18%. The lower bound is zero everywhere. The allocation probably gives India too many users: 23% of the total, where figures reported in February 2026 imply about 11% <span class="cite">[<a href="#ref-techcrunch2026india">79</a>]</span>. We saw that report only as a search result. At 11%, India's assumption-free bound loosens to 76% and its monotone bound barely moves, to 9.7%.</p>
+<section class="exhibit" aria-labelledby="table-3"><p class="cap" id="table-3"><strong><span>Table 3.</span> Bounds on the share of AI users who pay, by country</strong></p>
+<p class="guide screen">An upper bound is the largest share that could pay under a given assumption. “Income-monotone” means the share never falls as income rises.</p><div class="tw" tabindex="0" role="region" aria-labelledby="table-3"><table aria-labelledby="table-3">
+<thead>
+<tr>
+<th scope="col">Country</th>
+<th scope="col" class="r">AI users, millions (15–64)</th>
+<th scope="col" class="r">Upper bound, no assumption</th>
+<th scope="col" class="r">Upper bound, income-monotone</th>
+<th scope="col" class="r">Same, 120M payers</th>
+<th scope="col">Observed payer share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="k">Madagascar</th>
+<td class="r">2.1</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">8.4%</td>
+<td class="r">10.0%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Ethiopia</th>
+<td class="r">6.0</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">8.5%</td>
+<td class="r">10.2%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Nigeria</th>
+<td class="r">13.5</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">8.7%</td>
+<td class="r">10.4%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Nepal</th>
+<td class="r">2.7</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">8.9%</td>
+<td class="r">10.7%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Pakistan</th>
+<td class="r">17.3</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">9.0%</td>
+<td class="r">10.8%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Kenya</th>
+<td class="r">3.0</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">9.3%</td>
+<td class="r">11.2%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">India</th>
+<td class="r">176.3</td>
+<td class="r">35.6%</td>
+<td class="r">9.5%</td>
+<td class="r">11.4%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Egypt</th>
+<td class="r">11.1</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">13.1%</td>
+<td class="r">15.7%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Morocco</th>
+<td class="r">3.0</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">14.1%</td>
+<td class="r">16.9%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Indonesia</th>
+<td class="r">27.5</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">14.4%</td>
+<td class="r">17.3%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Vietnam</th>
+<td class="r">18.2</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">15.3%</td>
+<td class="r">18.4%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">South Africa</th>
+<td class="r">10.1</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">16.7%</td>
+<td class="r">20.0%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Colombia</th>
+<td class="r">9.1</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">17.7%</td>
+<td class="r">21.2%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Peru</th>
+<td class="r">3.8</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">18.2%</td>
+<td class="r">21.8%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Brazil</th>
+<td class="r">28.1</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">18.5%</td>
+<td class="r">22.1%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Mexico</th>
+<td class="r">17.9</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">20.6%</td>
+<td class="r">24.8%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Argentina</th>
+<td class="r">6.7</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">22.1%</td>
+<td class="r">26.5%</td>
+<td>10% of adults <small>(survey)</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Turkey</th>
+<td class="r">10.2</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">22.9%</td>
+<td class="r">27.5%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Saudi Arabia</th>
+<td class="r">8.0</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">26.0%</td>
+<td class="r">31.2%</td>
+<td><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">UK</th>
+<td class="r">18.6</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">46.1%</td>
+<td class="r">55.3%</td>
+<td>5% of adults <small>(survey); 5.1% (bank data)</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Germany</th>
+<td class="r">16.2</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">55.9%</td>
+<td class="r">67.0%</td>
+<td>13% of AI users <small>(survey)</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">United States</th>
+<td class="r">69.0</td>
+<td class="r">90.9%</td>
+<td class="r">80.8%</td>
+<td class="r">97.0%</td>
+<td>13% of adults <small>(survey); 2.9% (cards)</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Singapore</th>
+<td class="r">2.9</td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td class="r">100% <small>(uninformative)</small></td>
+<td><small>NA</small></td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><em>Bounds are conditional on the payer count; last column from the Reuters Institute, UK bank data, US card data and Bitkom <span class="cite">[<a href="#ref-bitkom2026">29</a>, <a href="#ref-datta2026whopays">37</a>, <a href="#ref-lds2026nber">51</a>, <a href="#ref-reuters2026genai">71</a>]</span>. AI users: Microsoft Q1 2026 share of ages 15–64 times World Bank population. Payers: more than 100 million, as OpenAI told reporters on 2 December 2026, against 1.2 billion weekly users <span class="cite">[<a href="#ref-techcrunch2026payers">80</a>, <a href="#ref-techish2026payers">81</a>]</span>. That count bundles consumer and business subscriptions, so 8.3% is an upper bound on individual consumers' paid conversion at 100 million payers, and the country bounds are loose in the same direction. The 120 million column applies OpenAI's September 2026 free-user share to 1.2 billion users <span class="cite">[<a href="#ref-openai2026impact">61</a>]</span>. The bound assumes ChatGPT users are distributed across countries as AI users are.</em></p></section>
+<p>Two features of the direct evidence limit what this table can show. The first is that instruments disagree. In the United States, 13% of adults told the Reuters survey they had paid personally, while card records reported in a recent NBER paper put the figure at 2.9% <span class="cite">[<a href="#ref-lds2026nber">51</a>]</span>; in the UK the survey and the bank data agree at about 5%. The second is that monotonicity itself fails in the only comparable cross-country survey. Ten percent of Argentine adults said they had paid personally, twice the British share, although ChatGPT Plus costs 1.6% of monthly GDP per head in Argentina and 0.5% in Britain. Across the nine countries the rank correlation between income and paying is 0.36 (p = 0.34). This is one online panel, in a country whose Claude usage rose 74% in a year. It is also the poorest of the nine and the only Latin American one.</p>
+<h2 id="s3">3. The compute parity wall and the cross-country panel</h2>
+<h3 id="s3-1">3.1 A flat price list</h3>
+<p>Figure 2 plots what OpenAI charges against what countries earn. Of 130 countries, 69 are simply billed in dollars. The income elasticity of the Plus price is 0.041 (standard error 0.005). For the $200 tier it is 0.041, and for the $100 and $500 tiers about 0.02. Only the ad-supported Go tier bends, with an elasticity of 0.15 and a range from $4.07 to $9.95. A country with one tenth the income of another pays about 9% less for Plus and 29% less for Go. Against monthly GDP per head, Plus costs more than 2% in 70 of 130 countries, Go in 26 and the $200 tier in 129. The line is an analogue: the Broadband Commission's affordability target for entry-level broadband divides by monthly gross national income per capita and covers low- and middle-income countries <span class="cite">[<a href="#ref-broadbandcommission2018target2">31</a>]</span>.</p>
+<figure id="figure-2"><figcaption><span>Figure 2.</span> ChatGPT list price against income</figcaption><a href="figures/fig2_price_vs_income.svg" title="Open full-size figure"><img class="wide-plot" src="figures/fig2_price_vs_income.svg" width="780" height="524" alt="ChatGPT list price against income. Each country appears once per plan. Go prices rise more with GDP per capita than Plus prices. Both axes are logarithmic."><img class="narrow-plot" src="figures/fig2_price_vs_income_narrow.svg" width="374" height="565" alt="ChatGPT list price against income. Each country appears once per plan. Go prices rise more with GDP per capita than Plus prices. Both axes are logarithmic."></a></figure>
+
+<p>The small variation that remains is mostly accident. The most expensive ChatGPT Plus in the sample is sold in Colombia, where 99,900 pesos converts to $29.18. The cheapest are in the Philippines, Canada and Brazil. A country poorer than Hungary, Denmark and Britain pays more than all three. The likeliest reason is that a price was set in pesos and the exchange rate later moved, though we have no price history to prove it. No theory of price discrimination produces that ordering. It looks like an unmaintained price list. DellaVigna and Gentzkow found the same habit in American retail chains, where near-uniform pricing cost the median chain $16 million a year in profit <span class="cite">[<a href="#ref-dellavigna2019uniform">39</a>]</span>.</p>
+<p>Go is a different product, and the difference is the point. It may carry advertising. It excludes the stronger GPT-5.6 Sol model and offers only limited access to the Codex coding agent <span class="cite">[<a href="#ref-openai2026go">59</a>]</span>. OpenAI localises the tier with the least agent access and holds the dollar price on every tier above it. Anthropic's price list has no paid tier below Pro <span class="cite">[<a href="#ref-anthropic2026plans">21</a>]</span>.</p>
+<h3 id="s3-2">3.2 Two walls</h3>
+<p>Table 1 sets the same prices against developer pay.</p>
+<section class="exhibit" aria-labelledby="table-1"><p class="cap" id="table-1"><strong><span>Table 1.</span> ChatGPT prices as a share of one month's median gross developer pay</strong></p>
+<p class="guide screen">Pro 200 costs 1.6% of median monthly developer pay in the United States, 7.6% in Brazil and 68.2% in Nigeria.</p><div class="tw" tabindex="0" role="region" aria-labelledby="table-1"><table aria-labelledby="table-1">
+<thead>
+<tr>
+<th scope="col">Country</th>
+<th scope="col" class="r">Developer pay, US$/month (n)</th>
+<th scope="col" class="r">Plus at checkout, US$</th>
+<th scope="col" class="r">Go</th>
+<th scope="col" class="r">Plus</th>
+<th scope="col" class="r">Pro 100</th>
+<th scope="col" class="r">Pro 200</th>
+<th scope="col" class="r">Pro 500</th>
+<th scope="col" class="r">Plus, % of professionals' pay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="k">United States</th>
+<td class="r">12,500 <small>(10,073)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.06%</td>
+<td class="r">0.16%</td>
+<td class="r">0.8%</td>
+<td class="r">1.6%</td>
+<td class="r">4.0%</td>
+<td class="r">0.2%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Singapore</th>
+<td class="r">8,624 <small>(113)</small></td>
+<td class="r">23.09</td>
+<td class="r">0.10%</td>
+<td class="r">0.27%</td>
+<td class="r">1.2%</td>
+<td class="r">2.7%</td>
+<td class="r">6.2%</td>
+<td class="r">0.4%</td>
+</tr>
+<tr>
+<th scope="row" class="k">UK</th>
+<td class="r">7,536 <small>(2,899)</small></td>
+<td class="r">25.56</td>
+<td class="r">0.12%</td>
+<td class="r">0.34%</td>
+<td class="r">1.5%</td>
+<td class="r">3.4%</td>
+<td class="r">7.5%</td>
+<td class="r">0.5%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Germany</th>
+<td class="r">6,713 <small>(3,951)</small></td>
+<td class="r">24.62</td>
+<td class="r">0.13%</td>
+<td class="r">0.37%</td>
+<td class="r">1.6%</td>
+<td class="r">3.7%</td>
+<td class="r">8.1%</td>
+<td class="r">0.4%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Saudi Arabia†</th>
+<td class="r">4,533 <small>(29)</small></td>
+<td class="r">24.00</td>
+<td class="r">0.21%</td>
+<td class="r">0.53%</td>
+<td class="r">2.5%</td>
+<td class="r">5.3%</td>
+<td class="r">12.6%</td>
+<td class="r">0.8%</td>
+</tr>
+<tr>
+<th scope="row" class="k">South Africa</th>
+<td class="r">3,811 <small>(311)</small></td>
+<td class="r">22.50</td>
+<td class="r">0.22%</td>
+<td class="r">0.59%</td>
+<td class="r">2.7%</td>
+<td class="r">5.9%</td>
+<td class="r">13.6%</td>
+<td class="r">2.0%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Argentina</th>
+<td class="r">3,333 <small>(214)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.18%</td>
+<td class="r">0.60%</td>
+<td class="r">3.0%</td>
+<td class="r">6.0%</td>
+<td class="r">15.0%</td>
+<td class="r">1.9%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Brazil</th>
+<td class="r">2,331 <small>(1,160)</small></td>
+<td class="r">17.69</td>
+<td class="r">0.30%</td>
+<td class="r">0.76%</td>
+<td class="r">4.0%</td>
+<td class="r">7.6%</td>
+<td class="r">19.7%</td>
+<td class="r">1.5%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Mexico</th>
+<td class="r">2,695 <small>(317)</small></td>
+<td class="r">23.28</td>
+<td class="r">0.21%</td>
+<td class="r">0.86%</td>
+<td class="r">3.7%</td>
+<td class="r">8.7%</td>
+<td class="r">18.4%</td>
+<td class="r">2.6%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Colombia</th>
+<td class="r">3,029 <small>(174)</small></td>
+<td class="r">29.18</td>
+<td class="r">0.20%</td>
+<td class="r">0.96%</td>
+<td class="r">3.5%</td>
+<td class="r">9.6%</td>
+<td class="r">17.6%</td>
+<td class="r">3.1%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Turkey</th>
+<td class="r">2,318 <small>(325)</small></td>
+<td class="r">24.00</td>
+<td class="r">0.26%</td>
+<td class="r">1.04%</td>
+<td class="r">5.2%</td>
+<td class="r">10.4%</td>
+<td class="r">25.9%</td>
+<td class="r">1.5%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Peru</th>
+<td class="r">2,200 <small>(45)</small></td>
+<td class="r">22.92</td>
+<td class="r">0.26%</td>
+<td class="r">1.04%</td>
+<td class="r">5.1%</td>
+<td class="r">10.4%</td>
+<td class="r">25.7%</td>
+<td class="r">2.2%</td>
+</tr>
+<tr>
+<th scope="row" class="k">India</th>
+<td class="r">1,550 <small>(2,040)</small></td>
+<td class="r">21.51</td>
+<td class="r">0.28%</td>
+<td class="r">1.39%</td>
+<td class="r">7.4%</td>
+<td class="r">13.8%</td>
+<td class="r">36.7%</td>
+<td class="r">4.9%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Kenya</th>
+<td class="r">1,290 <small>(67)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.39%</td>
+<td class="r">1.55%</td>
+<td class="r">7.8%</td>
+<td class="r">15.5%</td>
+<td class="r">38.8%</td>
+<td class="r">6.5%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Morocco</th>
+<td class="r">1,266 <small>(48)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.43%</td>
+<td class="r">1.58%</td>
+<td class="r">7.9%</td>
+<td class="r">15.8%</td>
+<td class="r">39.5%</td>
+<td class="r"><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Ethiopia†</th>
+<td class="r">1,000 <small>(17)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.50%</td>
+<td class="r">2.00%</td>
+<td class="r">10.0%</td>
+<td class="r">20.0%</td>
+<td class="r">50.0%</td>
+<td class="r">11.1%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Vietnam</th>
+<td class="r">991 <small>(88)</small></td>
+<td class="r">20.11</td>
+<td class="r">0.51%</td>
+<td class="r">2.03%</td>
+<td class="r">11.1%</td>
+<td class="r">20.3%</td>
+<td class="r">55.1%</td>
+<td class="r">4.1%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Egypt</th>
+<td class="r">856 <small>(102)</small></td>
+<td class="r">18.56</td>
+<td class="r">0.48%</td>
+<td class="r">2.17%</td>
+<td class="r">11.7%</td>
+<td class="r">21.7%</td>
+<td class="r">58.5%</td>
+<td class="r">15.8%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Pakistan</th>
+<td class="r">718 <small>(218)</small></td>
+<td class="r">20.61</td>
+<td class="r">0.71%</td>
+<td class="r">2.87%</td>
+<td class="r">14.1%</td>
+<td class="r">25.1%</td>
+<td class="r">70.5%</td>
+<td class="r">16.2%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Madagascar†</th>
+<td class="r">627 <small>(10)</small></td>
+<td class="r">20.00</td>
+<td class="r">0.80%</td>
+<td class="r">3.19%</td>
+<td class="r">15.9%</td>
+<td class="r">31.9%</td>
+<td class="r">79.7%</td>
+<td class="r"><small>NA</small></td>
+</tr>
+<tr>
+<th scope="row" class="k">Indonesia</th>
+<td class="r">553 <small>(139)</small></td>
+<td class="r">18.94</td>
+<td class="r">0.74%</td>
+<td class="r">3.43%</td>
+<td class="r">18.5%</td>
+<td class="r">34.3%</td>
+<td class="r">92.3%</td>
+<td class="r">8.1%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Nepal</th>
+<td class="r">598 <small>(61)</small></td>
+<td class="r">22.60</td>
+<td class="r">0.95%</td>
+<td class="r">3.78%</td>
+<td class="r">18.9%</td>
+<td class="r">37.8%</td>
+<td class="r">94.5%</td>
+<td class="r">11.2%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Nigeria</th>
+<td class="r">315 <small>(110)</small></td>
+<td class="r">22.57</td>
+<td class="r">1.59%</td>
+<td class="r">7.16%</td>
+<td class="r">32.9%</td>
+<td class="r">68.2%</td>
+<td class="r">159.1%</td>
+<td class="r">44.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><em>Pay: Stack Overflow 2024–2026 pooled medians, gross, nominal, US$. † Fewer than 30 pay responses: Madagascar (n = 10), Ethiopia (n = 17) and Saudi Arabia (n = 29). Read their rows as rough indications only. Last column: ILO average gross monthly earnings of professionals in the latest survey year, 2017 to 2025 depending on country; Singapore is a median for full-time residents; Morocco has no ILO series and Madagascar's is excluded because it falls below the statutory minimum wage. Checkout prices include tax where OpenAI's file states a rate.</em></p></section>
+<figure id="figure-1"><figcaption><span>Figure 1.</span> Price as a share of monthly developer pay</figcaption><a href="figures/fig1_price_to_developer_pay.svg" title="Open full-size figure"><img class="wide-plot" src="figures/fig1_price_to_developer_pay.svg" width="780" height="755" alt="Subscription price as a share of one month of developer pay. Four ChatGPT tiers in 23 countries, ordered by the share of gross monthly pay needed for Plus. Each step on the horizontal axis is a tenfold increase."><img class="narrow-plot" src="figures/fig1_price_to_developer_pay_narrow.svg" width="374" height="772" alt="Subscription price as a share of one month of developer pay. Four ChatGPT tiers in 23 countries, ordered by the share of gross monthly pay needed for Plus. Each step on the horizontal axis is a tenfold increase."></a></figure>
+
+<p>The first wall is lower than activists tend to say. Plus costs a median Brazilian developer 0.76% of monthly pay and an Indian one 1.4%. In working time, that is 2.4 hours a month in India, 1.3 in Brazil and 0.3 in the United States, taking a month as 173 paid hours. In Indonesia the figure is 5.9 hours and in Nigeria 12.4. The first wall is real for two groups. One is everybody outside the salaried software sector: the same subscription takes 44% of the average Nigerian professional's pay, 16% of the Egyptian's and 16% of the Pakistani's. The other is the student or self-taught builder with no salary, who does not appear in a wage survey at all.</p>
+<p>The second wall is where the thesis bites. Coding agents are included at $20, in Claude Pro and in ChatGPT Plus, with limits. Vendors sell volume through plans at $100, $200 and $500. The $100 tier takes 0.8% of a developer's month in the United States, 7% in India and 33% in Nigeria. The $200 tier takes 1.6% of a developer's month in the United States, 8% in Brazil, 14% in India, 34% in Indonesia and 68% in Nigeria. The $500 tier costs more than a median Nigerian developer earns (159%), and 95% of a Nepali's pay.</p>
+<p>Individual respondents describe far heavier burdens than the developer medians. Most come from people who asked for lower prices; they illustrate the problem and do not measure it. A Nigerian who last used AI for software wrote: "Anthropic $20 plan is #33500 here in Nigeria. My salary monthly is roughly above #45,000." An assistant professor in Egypt reported a salary of 11,000 pounds and could not pay "for the full version every month". An Indian respondent paying ₹2,000 a month said it was 10% of their salary. A Brazilian, writing about the larger plans, said the 20x tier could take more than 20% of a well-paid developer's salary. In Cameroon a teacher told the interviewer, in French, that a monthly plan "costs a quarter of my salary".</p>
+<h3 id="s3-3">3.3 Tokens are not neutral either</h3>
+<p>A flat subscription hides a second price. Where usage is capped in tokens, a language that needs more tokens per sentence buys less work. We counted tokens for the same FLORES-200 sentences under the encodings OpenAI ships <span class="cite">[<a href="#ref-flores2022">44</a>, <a href="#ref-tiktoken2026">82</a>]</span>. With the current one, <code>o200k</code>, Hindi needs 1.57 times the English count, Urdu 1.66, Arabic 1.38, Portuguese 1.23 and Amharic 5.86. Progress has been large: the previous encoding charged Hindi 4.8 and Arabic 3.0, in line with the penalties reported by Petrov and co-authors and by Ahia and co-authors in 2023 <span class="cite">[<a href="#ref-ahia2023cost">11</a>, <a href="#ref-petrov2023unfairness">69</a>]</span>. Yoruba, written in Latin script, still pays 2.13, so script is a poor proxy for the penalty.</p>
+<p>The effect is narrower than usually claimed. OpenAI now measures shared ChatGPT and Codex limits in tokens <span class="cite">[<a href="#ref-openai2026limits">64</a>]</span>, but a user whose chats stay inside the plan pays nothing extra for a longer script. The penalty bites in the coding agent, in higher-effort reasoning, in the context window and on the API. Those are the second-wall products. We did not measure Claude, whose tokenizer is not published and needs an API account to query. Anthropic says that models from 4.7 on use a tokenizer producing about 30% more tokens for the same text <span class="cite">[<a href="#ref-anthropic2026tokenizer">25</a>]</span>.</p>
+<h3 id="s3-4">3.4 Pre-specified tests</h3>
+<section class="exhibit" aria-labelledby="table-2"><p class="cap" id="table-2"><strong><span>Table 2.</span> Pre-specified hypotheses</strong></p>
+<p class="guide screen">The symbol ρ measures how closely two rankings agree. A negative value means they tend to run in opposite directions.</p><div class="tw" tabindex="0" role="region" aria-labelledby="table-2"><table aria-labelledby="table-2">
+<thead>
+<tr>
+<th scope="col">Hypothesis (expected sign)</th>
+<th scope="col" class="r">n</th>
+<th scope="col" class="r">ρ with price-to-wage</th>
+<th scope="col" class="r">Holm p</th>
+<th scope="col" class="r">Leave-one-out range</th>
+<th scope="col" class="r">ρ with log GDP per capita</th>
+<th scope="col" class="r">Partial ρ, price-to-wage given GDP (p)</th>
+<th scope="col" class="r">Partial ρ, GDP given price-to-wage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">H1: Claude usage per capita index (−)</th>
+<td class="r">22</td>
+<td class="r">−0.83</td>
+<td class="r">&lt;0.001</td>
+<td class="r">−0.88 to −0.81</td>
+<td class="r">0.92</td>
+<td class="r">0.02 <small>(0.926)</small></td>
+<td class="r">0.70</td>
+</tr>
+<tr>
+<th scope="row">H2: Wants better access, mainly because of cost (+)</th>
+<td class="r">23</td>
+<td class="r">0.85</td>
+<td class="r">&lt;0.001</td>
+<td class="r">0.83 to 0.87</td>
+<td class="r">−0.88</td>
+<td class="r">0.32 <small>(0.150)</small></td>
+<td class="r">−0.50</td>
+</tr>
+<tr>
+<th scope="row">H3: Wants safer AI (−)</th>
+<td class="r">23</td>
+<td class="r">−0.72</td>
+<td class="r">&lt;0.001</td>
+<td class="r">−0.81 to −0.68</td>
+<td class="r">0.77</td>
+<td class="r">−0.13 <small>(0.552)</small></td>
+<td class="r">0.40</td>
+</tr>
+<tr>
+<th scope="row">H4: Coding share of usage (+)</th>
+<td class="r">22</td>
+<td class="r">0.15</td>
+<td class="r">0.501</td>
+<td class="r">0.07 to 0.32</td>
+<td class="r">−0.16</td>
+<td class="r">0.02 <small>(0.942)</small></td>
+<td class="r">−0.05</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><em>Spearman correlations across the 23-country panel, October 2026. H1 and H4 lack Ethiopia. Other readings of H2 give ρ = 0.60 for the published access share (n = 23) and 0.85 for asking for lower prices in public interviews. Permutation p-values, Holm-adjusted across four tests. Madagascar (n = 10), Ethiopia (17) and Saudi Arabia (29) have fewer than 30 pay responses; without them the first ρ column reads −0.81, 0.84, −0.76 and 0.17 (n = 20).</em></p></section>
+<p>Three of four predictions hold in sign and survive correction. Countries where Plus takes a larger bite of skilled pay use Claude less per head (ρ = −0.83), complain about cost more (ρ = 0.85) and ask for safety less (ρ = −0.72). No single country drives any of them. Replacing developer pay with the ILO's professional earnings gives −0.87, 0.85 and −0.74.</p>
+<p>The kill rule then applies. GDP per capita alone does at least as well in every case. Hold income fixed and the ratio's partial correlations fall to 0.02, 0.32 and −0.13, none distinguishable from zero with 23 countries. Hold the ratio fixed and income keeps partial correlations of 0.70, −0.50 and 0.40. Anthropic's own report shows the same two gradients against income with correlations near 0.89 in absolute value, and we have not improved on its explanatory variable.</p>
+<figure id="figure-3"><figcaption><span>Figure 3.</span> Cost complaints and safety requests against income</figcaption><a href="figures/fig3_cost_and_safety_vs_income.svg" title="Open full-size figure"><img class="wide-plot" src="figures/fig3_cost_and_safety_vs_income.svg" width="780" height="507" alt="Cost complaints and safety requests against income. Across countries, a smaller share of interviewed Claude users mention cost and a larger share request safety at higher incomes."><img class="narrow-plot" src="figures/fig3_cost_and_safety_vs_income_narrow.svg" width="374" height="858" alt="Cost complaints and safety requests against income. Across countries, a smaller share of interviewed Claude users mention cost and a larger share request safety at higher incomes."></a></figure>
+
+<p>Widening the sample does not rescue the price effect in general. Across 94 countries with at least ten developer pay responses, the ratio's partial correlation with usage is −0.20 (p = 0.057). In a regression of cost complaints on log income, adding the log price of Plus contributes nothing (coefficient −1.44, p = 0.217, n = 103), which is what one expects when the price hardly varies. One specification is kinder. With log income in the equation, the log price-to-wage ratio still predicts cost complaints across 84 countries (coefficient 0.83, p = 0.007). The rank version of the same test gives a partial correlation of only 0.11. That is a lead, not a result.</p>
+<p>H4 fails. In October 2026 the coding share of Claude usage had no relation to the ratio (ρ = 0.15, Holm p = 0.501). India's share was 25% against 23% in the United States. The hypothesis came from Anthropic's September 2025 report, which found that over half of Indian usage was coding <span class="cite">[<a href="#ref-anthropic2025uneven">15</a>]</span>. Within the current release, which applies one method to every month, the correlation was 0.51 in August 2025, when India stood at 49%, and 0.15 in October 2026. We used the latest month, as for H1; the plan named none, and here the choice matters. The monthly correlation was negative from April to August 2024, turned positive that autumn, and from December 2024 to September 2026 stayed in the range 0.39 to 0.60. Averaging the twelve months before October gives ρ = 0.48, and 0.04 once income is held fixed. On that window H4 would have found its predicted sign and then failed the income test like the others. Technical use was concentrated in high-ratio countries for nearly two years and may be dissolving as general use spreads.</p>
+<p>The thesis also predicted heavier desktop use where the ratio is high. StatCounter's desktop share of web traffic <span class="cite">[<a href="#ref-statcounter2026">76</a>]</span> has no relation to the ratio (ρ = 0.02) and is, if anything, negatively related to coding share (ρ = −0.34). That measure covers all browsing, so it tests the claim only loosely.</p>
+<h3 id="s3-5">3.5 Change over time</h3>
+<p>We observe prices at one date, so the ratio is a level. Usage can be followed over time. Between October 2025 and October 2026 the usage index rose 154% in Saudi Arabia, 74% in Argentina, 45% in Brazil and 42% in Pakistan; it fell 33% in Kenya, 15% in Nigeria and 25% in the United States, where the fall partly reflects growth elsewhere because the index is relative. The change has no correlation with the ratio (ρ = −0.07, n = 22). Brazil's index went from 0.47 in January 2025 to 1.20 in October 2026 while Claude Pro there still costs about what it does elsewhere. We have no price history that could explain a rise of that size.</p>
+<p>India offers one descriptive check. Anthropic introduced rupee prices in mid-July 2026, starting at ₹2,000 with tax included <span class="cite">[<a href="#ref-businesstoday2026india">32</a>]</span>. The index averaged 0.30 over the three months before and 0.31 over the three months from August. With no comparison group, and with free ChatGPT promotions running in the same market, this shows only that no large jump followed.</p>
+<h2 id="s4">4. The positive-sum talent filter</h2>
+<p>The argument that exclusion also hurts the labs deserves to be made only after the labs' case has been put as well as they could put it.</p>
+<h3 id="s4-1">4.1 The labs' case</h3>
+<p><strong>Capacity is scarce and expensive.</strong> In the nine months to September 2026 Alphabet spent $132 billion on property and equipment and Meta $83 billion; Microsoft spent $116 billion in its fiscal year to June <span class="cite">[<a href="#ref-alphabet2026capex">12</a>, <a href="#ref-meta2026capex">53</a>, <a href="#ref-msft2026capex">56</a>]</span>. While capacity is the constraint, a discounted token sold in Hanoi is a full-price token not sold in Houston. Uniform pricing is then what a rationing seller should do.</p>
+<p><strong>Heavy users can cost more than they pay.</strong> Sam Altman said in January 2025 that OpenAI was losing money on the $200 plan because people used it more than expected <span class="cite">[<a href="#ref-altman2025losing">13</a>]</span>. When Anthropic introduced weekly limits that July it cited one customer who had consumed tens of thousands of dollars of model usage on a $200 plan <span class="cite">[<a href="#ref-anthropic2025weekly">16</a>]</span>. GitHub has since moved Copilot to token-based billing, calling the old model unsustainable <span class="cite">[<a href="#ref-github2026billing">47</a>]</span>. The builders this paper cares about are, by selection, the users most likely to be unprofitable at a flat price. A regional discount on an unmetered plan would aim the subsidy straight at them.</p>
+<p><strong>Discounts leak.</strong> Steam tightened its rules in 2020 after buyers used VPNs to reach cheaper regions <span class="cite">[<a href="#ref-steam2020vpn">77</a>]</span>, and Google checks the sign-up country for YouTube Premium <span class="cite">[<a href="#ref-youtube2024vpn">88</a>]</span>. AI access is a better target than either, because it can be resold by the token. Anthropic reports that three laboratories used about 24,000 fraudulent accounts to generate more than 16 million exchanges with Claude, and that one proxy network ran over 20,000 such accounts at once <span class="cite">[<a href="#ref-anthropic2026distill">18</a>]</span>. In China, resellers offer Claude at as little as 10% of the official price <span class="cite">[<a href="#ref-chinatalk2026tokens">35</a>]</span>. A cheap Nigerian plan is a Nigerian plan for about one day.</p>
+<p><strong>Linked prices rise towards the top.</strong> Where rich buyers can point at a poor country's price, the seller's best response is to raise the low price. Dubois, Gandhi and Vasserman estimate exactly this for medicines: tying American prices to foreign ones would raise foreign prices far more than it cut American ones <span class="cite">[<a href="#ref-dubois2022bargaining">41</a>]</span>. A public campaign for one fair world price could end the discounts that exist.</p>
+<p><strong>The poor have alternatives.</strong> Fixed capability gets about 13 times cheaper each year by Epoch's estimate <span class="cite">[<a href="#ref-EmbersonRoodman2026Price">5</a>]</span>, and open weights are free to download. On this view there is no exclusion, only a delay.</p>
+<h3 id="s4-2">4.2 Where the case is weaker than it looks</h3>
+<p>The margin argument has aged. Anthropic's S-1/A of 10 November 2026 reports revenue of $33.242 billion for the nine months to September 2026 and, in Note 8, a cost of revenue of $4.812 billion <span class="cite">[<a href="#ref-anthropic2026prospectus">23</a>, <a href="#ref-anthropic2026s1a">24</a>]</span>. That is a gross margin of 85.5%, against 29.4% in the same months of 2025. The inputs are unaudited GAAP figures; the division is ours. OpenAI's compute margin on paying users was reported at 70% in October 2025 <span class="cite">[<a href="#ref-fortune2025compute">46</a>]</span>. Serving paid tokens is not a loss-making business in general. And the weekly limits Anthropic introduced in 2025 were expected to touch fewer than 5% of subscribers.</p>
+<p>Research is where the money goes. Compute and infrastructure of every kind cost $18.808 billion, which leaves a margin of 43% before staff, marketing and other costs. Research and development took $19.240 billion, much of it the same compute, so the two lines overlap. The GAAP operating loss was $1.260 billion, −3.8% of revenue.</p>
+<p>High margins on serving and a research bill that barely depends on the number of users make a flat dollar price look less like a wall set by marginal serving cost and more like the pricing of patented medicines: fixed costs recovered from those who can pay, and prices in poorer markets held up for fear of resale and comparison. Fixed costs alone would favour lower prices in poorer countries, since, when capacity is spare, any sale above serving cost helps to pay for training. Two cautions apply to this inference. The margin is company-wide and subscriptions are 21% of revenue, so it does not show what a subscription earns. And Note 8 books "compute and infrastructure costs associated with providing free access" under sales and marketing, without giving the amount, so 85.5% leaves out free use.</p>
+<p>The leakage argument is strong against discounts on unmetered plans and weak against discounts on a small metered block. Section 6 turns that distinction into a design. We also found no measured evidence of regional abuse of AI subscriptions at scale. Even the reseller guides report that the gap can run backwards, with Claude dearer in Nigeria than in the United States <span class="cite">[<a href="#ref-cheapregions2026">34</a>]</span>. And Steam's retreat from local pricing in Argentina and Turkey, often cited as a VPN story, was explained by the company as a response to currency volatility <span class="cite">[<a href="#ref-steam2023usd">78</a>]</span>.</p>
+<p>The delay argument is right about yesterday's capability and wrong about the frontier. Gundlach and co-authors find that while the price of a given benchmark score falls five to tenfold a year, the price of running the frontier model rises 3 to 18 times a year <span class="cite">[<a href="#ref-Gundlach2026Progress">7</a>]</span>. A builder competing with people who have the current model is not consoled by last year's being free.</p>
+<h3 id="s4-3">4.3 What exclusion costs the labs</h3>
+<p><strong>The filter catches builders (exploratory).</strong> In the public interviews we can compare people within the same country by what they last used AI for. Those who last used it for software asked for lower prices 3.6 percentage points more often than others (standard error 0.15; pooled odds ratio 1.49, 95% interval 1.44 to 1.54; n = 186,279). The gap is positive in 88 of the 107 countries with at least 30 people in each group. It is 4.4 points in countries with GDP per capita under $13,000 and 3.3 points above that line. Builders also ask for higher usage limits more often. In poorer countries 18% of builders raise price unprompted.</p>
+<p>Thin pay samples do not drive this. The test uses interviews, not pay, and dropping Madagascar, Ethiopia and Saudi Arabia moves it from 3.61 to 3.58 points (standard error 0.15; positive in 86 of 105 countries). Keeping only countries with at least 30 pay responses in the wider sample gives 3.55 points, positive in 65 of 73.</p>
+<figure id="figure-4"><figcaption><span>Figure 4.</span> Builders: price requests and Chinese model use</figcaption><a href="figures/fig4_builders.svg" title="Open full-size figure"><img class="wide-plot" src="figures/fig4_builders.svg" width="780" height="654" alt="Builders: price requests and Chinese model use. The first panel compares requests for lower prices by last AI use. The second shows Chinese model use against the share of pay needed for Plus."><img class="narrow-plot" src="figures/fig4_builders_narrow.svg" width="374" height="1124" alt="Builders: price requests and Chinese model use. The first panel compares requests for lower prices by last AI use. The second shows Chinese model use against the share of pay needed for Plus."></a></figure>
+
+<p><strong>Lower-paid developers use Chinese models (exploratory).</strong> The 2026 Stack Overflow survey asked respondents, professional or not, which model vendors they had used. In 53 countries with at least 25 answers, the share naming a Chinese vendor rises with the price-to-wage ratio (ρ = 0.67). Where Plus costs at least 1% of monthly developer pay, 38% had used one; elsewhere, 21%. The first group is only 10 countries, and India supplies 545 of its 954 answers. This is the one outcome where the ratio does better than income. Holding income fixed, the ratio keeps a partial correlation of 0.35 (p = 0.011). Holding the ratio fixed, income keeps 0.03. The result is similar with thresholds of 15 and 40 answers; no country with under 30 pay responses enters. The p-value is uncorrected, and since the ratio is mostly an inverse wage, the result says that developer pay matters beyond national income. Inverse pay alone, given income, gives 0.348 against 0.351 for the ratio; price, given income and pay, gives −0.12 (p = 0.39). That is what the talent-filter argument predicts. It does not prove that American price lists cause the choice.</p>
+<p>It is corroborated from the supply side. Companies in the "Global South" on OpenRouter spend 67% of their tokens on Chinese models <span class="cite">[<a href="#ref-cnbc2026openrouter">36</a>]</span>. Derivatives of Alibaba's Qwen made up 69% of new fine-tunes by February 2026, up from 1% two years before <span class="cite">[<a href="#ref-atom2026">27</a>]</span>. Use of a Chinese vendor is rarely exclusive, and developers who switched tools specifically because of cost are more common in high-ratio countries only to the extent that those countries are poorer (partial ρ = −0.08).</p>
+<p><strong>Grey markets hide users.</strong> A study of unofficial resellers found 17 "shadow APIs" used in 187 academic papers and attributed them to high prices, payment barriers and regional restrictions <span class="cite">[<a href="#ref-shadow2026">72</a>]</span>. Such traffic is mislabelled by construction. The Economic Index assigns no country to conversations arriving through VPNs, proxies or data centres, so the more a country's users depend on workarounds, the smaller it looks in the vendor's own statistics. That is an inference from the published method. Its size is unknown.</p>
+<p><strong>Lost signal is an argument without evidence.</strong> It is often said that labs lose telemetry from excluded power users, and that preference data skews Western as a result. The skew is documented. PRISM, which set out to be representative, still over-represents white, educated and Western raters <span class="cite">[<a href="#ref-prism2024">70</a>]</span>, and model answers sit closest to opinion in the United States and similar countries <span class="cite">[<a href="#ref-goqa2023">48</a>]</span>. We found nothing that ties the skew to who can pay. Raters are hired; they are not subscribers. We leave the claim out of our conclusions.</p>
+<h3 id="s4-4">4.4 Price or safety, at the level of a person (exploratory)</h3>
+<p>The cross-country pattern invites a story in which people turn to safety once access is solved. Within countries, someone who asks for lower prices has about 0.31 times the odds of also asking for safer AI. That looks like a trade-off until one checks other requests: people who ask for higher usage limits have 0.23 times the odds. Respondents tend to name one thing. The odds ratio is the same in poorer countries (0.30) as in richer ones (0.30). And builders, who ask for lower prices more, also ask for safety slightly more, by 1.5 points. Low safety shares in Lagos or Cairo show which request comes first when there is room for one. They are no evidence of indifference.</p>
+<h2 id="s5">5. From private pricing cliffs to public AI governance</h2>
+<h3 id="s5-1">5.1 The supply of proposals</h3>
+<p>There is no shortage of public remedies on paper. The Secretary-General's July 2025 report floated $1 billion to $3 billion for AI capacity-building; the August 2026 report recommends about $3 billion over two to four years <span class="cite">[<a href="#ref-unsg2025financing">83</a>, <a href="#ref-unsg2026challenges">84</a>]</span>. We found no pledge and no General Assembly decision. National programmes are further along. India's AI Mission, with an outlay of ₹10,300 crore, offers more than 38,000 GPUs at ₹65 an hour <span class="cite">[<a href="#ref-indiaai2026">50</a>]</span>. Brazil's plan foresees R$23 billion between 2024 and 2028 <span class="cite">[<a href="#ref-brazil2025pbia">30</a>]</span>. The European Union has opened a tender for up to seven AI gigafactories <span class="cite">[<a href="#ref-eurohpc2026">43</a>]</span>.</p>
+<p>These respond to a different shortage. They supply hardware to laboratories, start-ups and ministries, in line with the finding of Lehdonvirta, Wu and Hawkins that lower-middle- and low-income countries sit almost wholly in a "Compute Desert" <span class="cite">[<a href="#ref-lehdonvirta2024compute">52</a>]</span>. A developer in Pune who wants a coding agent does not rent an H100. At India's subsidised rate, one month of ChatGPT Plus buys 31 GPU-hours, and no frontier model to run on them. The UN figure is also small beside the retail market: $3 billion would buy 12.5 million people one year of Plus at the US list price, once.</p>
+<p>The labs' own proposals start elsewhere. OpenAI's paper calls for a baseline of capability through free or low-cost access points and commits no price <span class="cite">[<a href="#ref-openai2026industrial">62</a>]</span>. Anthropic's framework ties levies and dividends to unemployment, with the United States in view <span class="cite">[<a href="#ref-anthropic2026framework">19</a>]</span>. Neither mentions the price of its own $20 plan abroad.</p>
+<h3 id="s5-2">5.2 Do priced-out users ask for public AI? (exploratory)</h3>
+<p>If exclusion feeds demand for public provision, people who complain about price should be likelier than their compatriots to call for it. We searched the respondents' side of 93,372 English-language interviews for four themes. The test and its direction were written down before the search was run. The two patterns that mattered most turned out to be loose, so each was given a strict version after reading a sample of matches, and both are shown.</p>
+<section class="exhibit" aria-labelledby="table-4"><p class="cap" id="table-4"><strong><span>Table 4.</span> What price complainers mention</strong></p>
+<p class="guide screen">Compare people who asked for lower prices with everyone else. The difference within countries is measured in percentage points.</p><div class="tw" tabindex="0" role="region" aria-labelledby="table-4"><table aria-labelledby="table-4">
+<thead>
+<tr>
+<th scope="col">Mentioned in English interviews</th>
+<th scope="col" class="r">Asks for lower prices</th>
+<th scope="col" class="r">Everyone else</th>
+<th scope="col" class="r">Within-country difference, pp (SE)</th>
+<th scope="col" class="r">GDP per capita under $13,000</th>
+<th scope="col" class="r">$13,000 and over</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Regional or country-based pricing (strict)</th>
+<td class="r">3.03%</td>
+<td class="r">0.16%</td>
+<td class="r">+2.68 <small>(0.17)</small></td>
+<td class="r">1.02%</td>
+<td class="r">0.15%</td>
+</tr>
+<tr>
+<th scope="row">Same, broad pattern</th>
+<td class="r">4.89%</td>
+<td class="r">0.86%</td>
+<td class="r">+3.53 <small>(0.22)</small></td>
+<td class="r">2.52%</td>
+<td class="r">0.63%</td>
+</tr>
+<tr>
+<th scope="row">Public provision, right to AI, free for all (strict)</th>
+<td class="r">1.25%</td>
+<td class="r">0.45%</td>
+<td class="r">+0.85 <small>(0.12)</small></td>
+<td class="r">0.49%</td>
+<td class="r">0.55%</td>
+</tr>
+<tr>
+<th scope="row">Same, broad pattern</th>
+<td class="r">2.91%</td>
+<td class="r">1.96%</td>
+<td class="r">+1.11 <small>(0.19)</small></td>
+<td class="r">1.69%</td>
+<td class="r">2.21%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Basic income</th>
+<td class="r">0.52%</td>
+<td class="r">0.92%</td>
+<td class="r">−0.14 <small>(0.08)</small></td>
+<td class="r">0.30%</td>
+<td class="r">1.16%</td>
+</tr>
+<tr>
+<th scope="row" class="k">Taxing AI</th>
+<td class="r">0.01%</td>
+<td class="r">0.06%</td>
+<td class="r">−0.04 <small>(0.01)</small></td>
+<td class="r">0.02%</td>
+<td class="r">0.07%</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><em>Keyword matches on respondents' words, English interviews only. Read by hand, about 11 of 40 random matches of the broad public-provision pattern were on target, against 28 of 40 for the strict one; for regional pricing the strict pattern was on target in about 34 of 40. The within-country difference is a Mantel–Haenszel estimate across countries. Rates split by both income and price complaint, quoted in the text, are in <code>results.json</code>.</em></p></section>
+<p>The prediction gets partial support. Price complainers mention public provision more often than others in the same country, by 0.85 percentage points (standard error 0.12). The level is what limits the claim. Only 1.25% of them do so, and many of those simply say AI should be free for everyone, which is a price request in public language.</p>
+<p>Where the wall is steepest, the balance tips further towards the firm. Among price complainers in countries with GDP per capita under $13,000, 4.8% bring up regional or country-based pricing and 1.1% public provision. In richer countries the order reverses, 1.0% against 1.5%. Basic income is mentioned by 1.2% of respondents in richer countries and 0.3% in poorer ones, and slightly less by price complainers than by others. Taxing AI barely registers. The governance vocabulary that labs and economists have built around distribution belongs to people in rich countries worried about jobs.</p>
+<p>One caution applies to all of Table 4. The interviewer was Anthropic's, and one question asked what Anthropic should do differently. That steers answers towards what a company can do. A survey run by a government would tilt the other way.</p>
+<p>The preference is spelled out in the transcripts. "[M]aybe you should make the price regionally , just like valve do with the steam," wrote a respondent in Indonesia. A respondent in India asked for "geography-specific pricing". Another worked out a purchasing-power price for the $200 plan, ₹4,000 against ₹20,000. These are requests made to a company, by customers, about a price.</p>
+<h3 id="s5-3">5.3 A narrower claim</h3>
+<p>What survives is a two-step claim, and the evidence is strong only for the first step. Private pricing generates private grievances, concentrated among builders, with a remedy in the vendor's hands. Those grievances become governance only when some institution picks them up: a finance ministry that sees a dollar outflow, a competition authority, a development agency with a compute budget. Brazil and India, which the World Bank names as leading the middle-income share of ChatGPT traffic <span class="cite">[<a href="#ref-worldbank2025factsheet">86</a>]</span>, are also two that have committed public money. We cannot say that one caused the other, and Brazil's plan gives sovereignty and development as its reasons.</p>
+<p>Kim, Tadepalli and Levine offer the strongest reason to think price is the wrong target. In their trade model AI can compress wages across countries while widening the gap between them, because ownership of AI capital sits in rich countries <span class="cite">[<a href="#ref-KimTadepalliLevine2026Inequality">8</a>]</span>. Cheaper subscriptions do nothing about ownership. A country could reach full price parity and still send its AI rents abroad.</p>
+<h3 id="s5-4">5.4 Compute credits and company scrip</h3>
+<p>Universal basic compute answers a question about ownership with an allotment of use. Altman has floated a "compute budget" for everyone on Earth <span class="cite">[<a href="#ref-altman2025three">14</a>]</span>. Petreski's objection is that "a payment that only its issuer redeems is scrip", and that an equal split of the world's AI compute would be worth roughly $61 to $93 per person a year <span class="cite">[<a href="#ref-petreski2026compute">68</a>]</span>. OpenAI's $200 plan comes with $200 of its own API credits <span class="cite">[<a href="#ref-openai2026pro">66</a>]</span>, and its policy research programme offers up to $1 million in the same currency <span class="cite">[<a href="#ref-openai2026ipage">63</a>]</span>. A compute benefit should be redeemable with any qualifying vendor, open-weight hosts included, and priced in money. Otherwise a treasury in Nairobi would be buying market share for a company in San Francisco.</p>
+<p>Greenblatt raises the opposite worry, that local and open AI will not be competitive with the large labs, so that subsidising it buys second-best capability <span class="cite">[<a href="#ref-Greenblatt2025Mitigating">6</a>]</span>. Portability handles both objections. The holder decides, month by month, whether the frontier is worth it.</p>
+<h2 id="s6">6. Cost-floor breakthroughs and arbitrage-resistant mechanisms</h2>
+<h3 id="s6-1">6.1 What got cheap</h3>
+<p>Four engineering trends push the floor down. Sparse mixture-of-experts models activate a fraction of their weights: DeepSeek-V3 has 671 billion parameters and uses 37 billion per token <span class="cite">[<a href="#ref-DeepSeekAI2024V3">3</a>]</span>. Distillation moves reasoning into small models: a 32-billion-parameter distillation of DeepSeek-R1 scores 72.6% on AIME 2024 <span class="cite">[<a href="#ref-DeepSeekAI2025R1">4</a>]</span>. Extreme quantisation makes local use possible: a native 1-bit model with 2 billion parameters needs 0.4 GB of memory outside its embeddings and 29 milliseconds a token on a CPU <span class="cite">[<a href="#ref-Ma2025BitNet">9</a>]</span>. And tokenizers are converging: parity-aware training cuts inequality in token counts across languages by up to 89% <span class="cite">[<a href="#ref-foroutan2025parity">45</a>]</span>.</p>
+<p>The API price list shows the result. On 25 December 2026 OpenAI's GPT-6 Luna and Anthropic's Haiku 5.5 each cost $0.10 per million input tokens and $0.50 per million output (Haiku for prompts up to 100,000 tokens, five times more above that), a fortieth of Opus 5.6 and an eightieth of GPT-6.3 Astra or Fable 5.2. DeepSeek's V4.1 Flash is close behind at $0.15 off-peak and $0.30 at peak <span class="cite">[<a href="#ref-anthropic2026pricing">22</a>, <a href="#ref-deepseek2026pricing">38</a>, <a href="#ref-openai2026api">58</a>]</span>.</p>
+<h3 id="s6-2">6.2 What ate the savings</h3>
+<p>An agentic coding task consumes 2.0 million tokens on average, about 1,700 times a single round of reasoning <span class="cite">[<a href="#ref-Bai2026Agents">2</a>]</span>. At Sonnet 5.6's input price the input side alone costs between $0.20, if every token is a cache hit, and $4.00, if none is. The upper figure is 0.06 hours of median developer pay in the United States, 0.45 in India and 2.2 in Nigeria. It is the same second wall reached by another route.</p>
+<p>On whether cheaper tokens raise total spending, the evidence is split. Demirer and co-authors estimate short-run price elasticities just above one and see limited scope for a Jevons effect <span class="cite">[<a href="#ref-demirer2025emerging">40</a>]</span>. The OpenRouter study finds usage only 0.5 to 0.7% higher where prices are 10% lower, with some Jevons behaviour among very cheap models, and average prompts that have grown fourfold <span class="cite">[<a href="#ref-Aubakirova2026OpenRouter">1</a>]</span>. Tokens per task are rising quickly whichever is right. Cost floors help people who want yesterday's task done. They have not lowered the price of keeping up.</p>
+<h3 id="s6-3">6.3 Does a cheap tier cannibalise?</h3>
+<p>The usual objection to a cheaper plan is that existing subscribers will trade down. UK bank data now measure this. Of the people who bought ChatGPT Go, 70.2% had never paid for AI before and 11.9% moved down from a dearer ChatGPT plan <span class="cite">[<a href="#ref-datta2026whopays">37</a>]</span>. The authors conclude that the tier brought in new users more than it poached old ones.</p>
+<p>A simple calculation carries that to other countries. Let <em>G</em> and <em>L</em> be the monthly prices, net of tax, of the low and standard tiers, <em>k</em> the monthly cost of serving a low-tier user, and <em>r</em> the number of buyers who trade down for each buyer who is new to the vendor's paid base. The low tier raises profit if <em>G</em> − <em>k</em> &gt; <em>r</em>(<em>L</em> − <em>G</em>), ignoring any saving on serving those who leave Plus. In the UK data <em>r</em> is 0.119/0.881, or 0.14, if everyone who did not trade down counts as new revenue. Counting only those who had never paid gives 0.17. Table 5 applies 0.14; at 0.17, India's serving budget falls to $1.16.</p>
+<section class="exhibit" aria-labelledby="table-5"><p class="cap" id="table-5"><strong><span>Table 5.</span> What a cheap tier can afford</strong></p>
+<p class="guide screen">The break-even ratio tells you how many Plus subscribers can switch to Go for each new buyer before revenue falls.</p><div class="tw" tabindex="0" role="region" aria-labelledby="table-5"><table aria-labelledby="table-5">
+<thead>
+<tr>
+<th scope="col">Country</th>
+<th scope="col" class="r">Go net of tax, US$</th>
+<th scope="col" class="r">Plus net of tax, US$</th>
+<th scope="col" class="r">Break-even ratio of downgrades to new buyers</th>
+<th scope="col" class="r">Serving budget at UK downgrade rate, US$/month</th>
+<th scope="col" class="r">Uncached input that budget buys: GPT-6 Luna / Sonnet 5.6 / GPT-6.3 Astra (million tokens)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="k">United States</th>
+<td class="r">8.00</td>
+<td class="r">20.00</td>
+<td class="r">0.67</td>
+<td class="r">6.38</td>
+<td class="r">63.8 / 3.19 / 0.80</td>
+</tr>
+<tr>
+<th scope="row" class="k">UK</th>
+<td class="r">7.46</td>
+<td class="r">21.30</td>
+<td class="r">0.54</td>
+<td class="r">5.59</td>
+<td class="r">55.9 / 2.79 / 0.70</td>
+</tr>
+<tr>
+<th scope="row" class="k">India</th>
+<td class="r">3.64</td>
+<td class="r">18.22</td>
+<td class="r">0.25</td>
+<td class="r">1.67</td>
+<td class="r">16.7 / 0.83 / 0.21</td>
+</tr>
+<tr>
+<th scope="row" class="k">Brazil</th>
+<td class="r">7.08</td>
+<td class="r">17.69</td>
+<td class="r">0.67</td>
+<td class="r">5.65</td>
+<td class="r">56.5 / 2.82 / 0.71</td>
+</tr>
+<tr>
+<th scope="row" class="k">Nigeria</th>
+<td class="r">4.64</td>
+<td class="r">20.90</td>
+<td class="r">0.29</td>
+<td class="r">2.45</td>
+<td class="r">24.5 / 1.22 / 0.31</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><em>Prices from OpenAI's checkout files, net of any tax included in them. API input list prices, 25 December 2026; output tokens cost five times as much. List prices exceed the vendor's own marginal cost, so token quantities are conservative.</em></p></section>
+<p>Two conclusions follow. The cheap tier clears the bar comfortably in every country shown: India could absorb a downgrade ratio of 0.25, well above either British estimate, before serving costs. And the budget left for serving is thin. An Indian Go subscriber can be given about 0.8 million uncached Sonnet input tokens a month before the plan loses money at list prices, less than half of one average agentic task. That is an honest commercial reason why Go limits agent use, and it is the hardest constraint on every proposal below.</p>
+<h3 id="s6-4">6.4 Mechanisms that survive resale</h3>
+<p><strong>Meter the discount.</strong> Discount a fixed block of tokens and nothing beyond it. If the block is worth $5 at list price and sells for $2, a reseller gains at most $3 per verified account per month. Networks of 20,000 accounts exist, so that alone still allows $60,000 a month, and the cap has to be paired with verification. Bergemann, Bonatti and Smolin's optimal menu already has this form, a budget the buyer allocates across models priced at marginal cost <span class="cite">[<a href="#ref-bergemann2026menu">28</a>]</span>. Unmetered regional plans are the ones that leak.</p>
+<p><strong>Sell fewer tokens of the good model.</strong> Go gives a builder many tokens of a weaker model and an advertisement. A builder plan at the same price would give a small number of frontier-agent tokens. The serving budget in Table 5 is identical. The difference is who shows up: the first attracts casual chat, the second attracts people with something to build.</p>
+<p><strong>Verify the builder and the payment instrument.</strong> Eligibility can rest on a locally issued card or instant-payment account, a phone number, and evidence of work such as a repository history or enrolment. None is strong alone. The design works if together they cost a fraud ring more than $3 per account per month, which is an assumption a pilot should test.</p>
+<p><strong>Index and maintain the price list.</strong> Re-setting local prices each quarter against the exchange rate would cost nothing and would have caught Colombia.</p>
+<p><strong>Normalise allowances by language.</strong> Where limits are counted in tokens, count them in language-adjusted tokens. For Hindi this is a factor of 1.6. For Amharic it is 5.9 and would be expensive per user, though the number of users is small.</p>
+<p><strong>Make public vouchers portable.</strong> A public programme aimed at people should fund a monthly balance redeemable with any vendor that accepts the voucher at list price or better. This lets a small treasury act as a bulk buyer without choosing a champion. A year of Plus for 100,000 builders is $24 million at the US list price, about 2.2% of the outlay of India's AI Mission, and $12 million, 1.08%, as metered use at half price off-peak.</p>
+<p>Anthropic's S-1/A states an intent to direct "a meaningful portion of our resources, which may include compute" toward broad access (p. 151) and lists "programs designed to make Claude accessible to underserved communities" (pp. 149, 243). It has placed 846,840,960 non-voting Class N shares, 5% of fully diluted shares, in an Anthropic Public Benefit Fund whose allocations its board controls, and the board may add up to 2% of outstanding shares at each 50% share-price milestone (pp. 13, 149). The same filing warns that "the availability of free tiers may cannibalize potential paid subscriptions" (p. 82) and names no developing-country programme <span class="cite">[<a href="#ref-anthropic2026s1a">24</a>]</span>. A non-transferable, metered voucher meets that objection: it can be neither resold nor used in place of a plan its holder would have bought.</p>
+<p>We rank them by evidence. Price maintenance needs none. A metered builder tier rests on UK downgrade data that may not travel. Portable vouchers rest on argument alone and should be piloted before being scaled.</p>
+<h2 id="s7">7. Limitations, cruxes and quantitative falsifiers</h2>
+<h3 id="s7-1">7.1 Limitations</h3>
+<p>The interviews and usage data come from one vendor and describe people already using its product. Whoever was priced out entirely, or never heard of Claude, is missing, which probably understates cost complaints in poor countries. Prices for the 130-country analysis come from another vendor, OpenAI. We assume the two face similar markets; Claude's iOS prices for Pro in our panel sit close to ChatGPT's in most countries.</p>
+<p>OpenAI has run free-trial promotions of Go in India <span class="cite">[<a href="#ref-openai2026goindia">60</a>]</span>, so Indian paid-plan counts and price responses are hard to read.</p>
+<p>Developer pay is self-reported by people who answer a survey in English, which favours the well paid. It is also gross. We found no comparable net series and enter net pay as missing. The three marked medians rest on fewer than 30 people. ILO earnings for Nepal date from 2017 and for Kenya from 2019. All ratios are nominal, which is correct for an imported service priced in dollars; pay at purchasing-power parity is in the panel for readers who want it.</p>
+<p>Requests in interviews were tagged by a language model. Our keyword test is English-only, which in India or Egypt selects richer and more educated respondents. The exploratory results in sections 4 and 5 were not corrected for the number of things we tried.</p>
+<p>Several inputs are secondary: the ChatGPT payer count, the US card-data figure and the rupee launch date were read in press or analyst accounts because the originals refused automated access or are not public. Anthropic's accounts were read in its S-1/A, including Note 8, and match the table file of its final prospectus. Demirer and co-authors and Dubois and co-authors were read as abstracts.</p>
+<h3 id="s7-2">7.2 Cruxes</h3>
+<p>Three disagreements decide how much of this paper matters. The first is whether the ratio measures price or poverty; our data mostly cannot tell, and Section 3.4 says so. The second is whether the second wall lasts. If agentic work of current quality runs at Luna prices within a year, the $200 tier becomes a luxury and the wall falls without anyone's help. If the frontier keeps getting dearer to run, it stands. The third is whether builders in poorer countries would do more with access than without it. Nothing here measures what they would build.</p>
+<h3 id="s7-3">7.3 What would change our minds</h3>
+<ol>
+<li><strong>Price does not bind.</strong> A vendor launches a frontier-model plan at under 1% of median developer pay in three or more countries where Plus now costs over 2%, and paid accounts per head rise by less than 25% relative to matched countries within six months.</li>
+<li><strong>The Chinese-vendor result is noise.</strong> In the 2027 Stack Overflow data, with 40 or more countries, the partial correlation between Chinese-vendor use and inverse developer pay, given income, is below 0.15. The test is of pay; price adds nothing once pay is known.</li>
+<li><strong>Exclusion is overstated.</strong> Representative surveys in eight or more low- and middle-income countries find that the share of AI users who pay has a rank correlation with the price-to-wage ratio above −0.3. Argentina is one point in this direction already.</li>
+<li><strong>Cheap tiers cannibalise.</strong> Transaction data from India or Brazil show more than 0.25 or 0.67 downgrades, respectively, for each new payer. Those are break-evens before serving costs, so the true thresholds are lower.</li>
+<li><strong>The governance link is stronger than we say.</strong> In the next interview wave, price complainers in countries under $13,000 mention public provision more often than regional pricing, by the strict patterns in our script.</li>
+<li><strong>The second wall is falling.</strong> The list price of an average agentic coding task on a then-current frontier model drops below 0.1 hours of median Nigerian developer pay. At uncached Opus 5.6 input prices it is 4.4 hours today.</li>
+</ol>
+<p>Each can be checked by someone else with public data, except the first and fourth, which a vendor could settle tomorrow by publishing numbers it already has.</p>
+<h2 id="s8">8. Conclusion</h2>
+<p>The common complaint about AI pricing is half right. Twenty dollars does not shut out most salaried developers in Brazil or India. It is a heavy cost for people on ordinary professional pay in Nigeria, Egypt or Pakistan, and the tiers that sell agentic work by volume take a large share of developer pay in the poorest countries here. Lower-paid developers use Chinese models more, an effect of pay rather than of the price list, and those who complain about price ask the vendor for regional pricing far more often than they ask for a public alternative. For now the remedy is commercial: a small metered allowance of the good model at a price tied to local pay. If the labs leave that undone, someone with a public budget may eventually do it for them, on worse terms for everybody.</p>
+<h2 id="data-and-code">Data and code</h2>
+<p>The panel is <a href="data/bui_wp001_panel.csv"><code>data/bui_wp001_panel.csv</code></a>. <code>scripts/run_analysis.py</code> rebuilds the panel, tables, figures and almost every computed number in the text from files in <code>data/raw</code>; a few inputs and simple derivations are typed in. Sources, access dates and gaps are in <a href="data/sources.json"><code>data/sources.json</code></a>; the 25 reviewed works, each with what it gets right and what it misses, are in <a href="data/canon.json"><code>data/canon.json</code></a>.</p>
+<h2 id="references">References</h2>
+<ol class="refs">
+<li id="ref-Aubakirova2026OpenRouter">Malika Aubakirova, Alex Atallah, Chris Clark, Justin Summerville, Anjney Midha (2026). <em>State of AI: An Empirical 100 Trillion Token Study with OpenRouter</em>. arXiv / OpenRouter + a16z. <a href="https://arxiv.org/abs/2601.10088">https://arxiv.org/abs/2601.10088</a> <code>Aubakirova2026OpenRouter</code></li>
+<li id="ref-Bai2026Agents">Longju Bai, Zhemin Huang, Huimin Zeng, Xingyao Wang, Jiao Sun, Kai-Wei Chang, Rada Mihalcea, Erik Brynjolfsson, Alex Pentland, Jiaxin Pei (2026). <em>How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks</em>. arXiv (v4 2026-12-10). <a href="https://arxiv.org/abs/2604.22750">https://arxiv.org/abs/2604.22750</a> <code>Bai2026Agents</code></li>
+<li id="ref-DeepSeekAI2024V3">DeepSeek-AI (2024). <em>DeepSeek-V3 Technical Report</em>. arXiv (v2 2025-02-18). <a href="https://arxiv.org/abs/2412.19437">https://arxiv.org/abs/2412.19437</a> <code>DeepSeekAI2024V3</code></li>
+<li id="ref-DeepSeekAI2025R1">DeepSeek-AI, Daya Guo, Dejian Yang (2025). <em>DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</em>. arXiv (v1 text quoted). <a href="https://arxiv.org/abs/2501.12948">https://arxiv.org/abs/2501.12948</a> <code>DeepSeekAI2025R1</code></li>
+<li id="ref-EmbersonRoodman2026Price">Luke Emberson, David Roodman (2026). <em>The plunging price of thought</em>. Epoch AI. <a href="https://epoch.ai/publications/the-plunging-price-of-thought">https://epoch.ai/publications/the-plunging-price-of-thought</a> <code>EmbersonRoodman2026Price</code></li>
+<li id="ref-Greenblatt2025Mitigating">Ryan Greenblatt (2025). <em>The best approaches for mitigating "the intelligence curse" (or gradual disempowerment); my quick guesses at the best object-level interventions</em>. LessWrong. <a href="https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or">https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or</a> <code>Greenblatt2025Mitigating</code></li>
+<li id="ref-Gundlach2026Progress">Hans Gundlach, Jayson Lynch, Matthias Mertens, Neil Thompson (2026). <em>The Price of Progress: Price Performance and the Future of AI</em>. arXiv (v2; v1 2025-11-28). <a href="https://arxiv.org/abs/2511.23455">https://arxiv.org/abs/2511.23455</a> <code>Gundlach2026Progress</code></li>
+<li id="ref-KimTadepalliLevine2026Inequality">Oliver Kim, Karthik Tadepalli, Joseph Levine (2026). <em>What Will AI Do To Global Inequality?</em>. EA Forum (crosspost 2026-09-08; original Global Developments). <a href="https://forum.effectivealtruism.org/posts/oZy86oCmANNJzfwpu/what-will-ai-do-to-global-inequality">https://forum.effectivealtruism.org/posts/oZy86oCmANNJzfwpu/what-will-ai-do-to-global-inequality</a> <code>KimTadepalliLevine2026Inequality</code></li>
+<li id="ref-Ma2025BitNet">Shuming Ma, Hongyu Wang, Shaohan Huang, Xingxing Zhang, Ying Hu, Ting Song, Yan Xia, Furu Wei (2025). <em>BitNet b1.58 2B4T Technical Report</em>. arXiv. <a href="https://arxiv.org/abs/2504.12285">https://arxiv.org/abs/2504.12285</a> <code>Ma2025BitNet</code></li>
+<li id="ref-Mousa2026Leapfrog">Deena Mousa (2026). <em>AI won't be the next leapfrog miracle</em>. EA Forum (crosspost from Under Development). <a href="https://forum.effectivealtruism.org/posts/KfGAA2xoYmHzSwAfC/ai-won-t-be-the-next-leapfrog-miracle">https://forum.effectivealtruism.org/posts/KfGAA2xoYmHzSwAfC/ai-won-t-be-the-next-leapfrog-miracle</a> <code>Mousa2026Leapfrog</code></li>
+<li id="ref-ahia2023cost">Ahia et al. (2023). <em>Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models</em>. Accessed 2026-12-25. <a href="https://arxiv.org/html/2305.13707">https://arxiv.org/html/2305.13707</a> <code>ahia2023cost</code></li>
+<li id="ref-alphabet2026capex">Alphabet / SEC EDGAR (2026). <em>Alphabet XBRL PaymentsToAcquirePropertyPlantAndEquipment</em>. Accessed 2026-12-25. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json</a> <code>alphabet2026capex</code></li>
+<li id="ref-altman2025losing">Fortune (2025). <em>Sam Altman says OpenAI is losing money on Pro subscriptions</em>. Accessed 2026-12-25; secondary source. <a href="https://fortune.com/2025/01/07/sam-altman-openai-chatgpt-pro-subscription-losing-money-tech/">https://fortune.com/2025/01/07/sam-altman-openai-chatgpt-pro-subscription-losing-money-tech/</a> <code>altman2025losing</code></li>
+<li id="ref-altman2025three">Sam Altman (2025). <em>Three Observations</em>. Personal blog. <a href="https://blog.samaltman.com/three-observations">https://blog.samaltman.com/three-observations</a> <code>altman2025three</code></li>
+<li id="ref-anthropic2025uneven">Anthropic (2025). <em>Anthropic Economic Index report: Uneven geographic and enterprise AI adoption</em>. Accessed 2026-12-25. <a href="https://www.anthropic.com/research/anthropic-economic-index-september-2025-report">https://www.anthropic.com/research/anthropic-economic-index-september-2025-report</a> <code>anthropic2025uneven</code></li>
+<li id="ref-anthropic2025weekly">Anthropic, quoted by Simon Willison (2025). <em>A quote from Anthropic (28 July 2025 weekly limits)</em>. Accessed 2026-12-25; secondary source. <a href="https://simonwillison.net/2025/Jul/28/anthropic/">https://simonwillison.net/2025/Jul/28/anthropic/</a> <code>anthropic2025weekly</code></li>
+<li id="ref-anthropic2026aei">Anthropic (2026). <em>Anthropic Economic Index data, release-2026-10 v1.0 (claude_ai.csv, streamed in full; README; manifest.json)</em>. Accessed 2026-12-25. <a href="https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/claude_ai.csv">https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/v1.0/claude_ai.csv</a> <code>anthropic2026aei</code></li>
+<li id="ref-anthropic2026distill">Anthropic (2026). <em>Detecting and preventing distillation attacks</em>. Accessed 2026-12-25. <a href="https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks">https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks</a> <code>anthropic2026distill</code></li>
+<li id="ref-anthropic2026framework">Anthropic (2026). <em>Anthropic's Economic Policy Framework</em>. Company policy paper. <a href="https://www-cdn.anthropic.com/files/4zrzovbb/website/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf">https://www-cdn.anthropic.com/files/4zrzovbb/website/9ea607a5dd67c168093829b701f3a0a6d21156d5.pdf</a> <code>anthropic2026framework</code></li>
+<li id="ref-anthropic2026halfmillion">Anthropic (The Anthropic Institute) (2026). <em>What half a million people want from AI (report PDF)</em>. Accessed 2026-12-25. <a href="https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf">https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf</a> <code>anthropic2026halfmillion</code></li>
+<li id="ref-anthropic2026plans">Anthropic (n.d.). <em>Claude Plans &amp; pricing</em>. Accessed 2026-12-25. <a href="https://claude.com/pricing">https://claude.com/pricing</a> <code>anthropic2026plans</code></li>
+<li id="ref-anthropic2026pricing">Claude (n.d.). <em>Claude pricing</em>. Accessed 2026-12-25. <a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a> <code>anthropic2026pricing</code></li>
+<li id="ref-anthropic2026prospectus">Anthropic, PBC / SEC EDGAR (2026). <em>Final prospectus (Form 424B4), Class A common stock</em>. Accessed 2026-12-25. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm</a> <code>anthropic2026prospectus</code></li>
+<li id="ref-anthropic2026s1a">Anthropic, PBC / SEC EDGAR (2026). <em>Amendment No. 2 to Form S-1 (S-1/A), with notes to the financial statements</em>. Accessed 2026-12-25. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm">https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm</a> <code>anthropic2026s1a</code></li>
+<li id="ref-anthropic2026tokenizer">Anthropic (n.d.). <em>Pricing</em>. Accessed 2026-12-25. <a href="https://platform.claude.com/docs/en/about-claude/pricing">https://platform.claude.com/docs/en/about-claude/pricing</a> <code>anthropic2026tokenizer</code></li>
+<li id="ref-anthropic2026transcripts">Anthropic (The Anthropic Institute) (2026). <em>Your thoughts on AI public transcripts v1 (transcripts.jsonl.zip, CC BY 4.0); shares computed by the collector from tags</em>. Accessed 2026-12-25. <a href="https://www.anthropic.com/institute/your-thoughts-on-ai/download/transcripts.jsonl.zip">https://www.anthropic.com/institute/your-thoughts-on-ai/download/transcripts.jsonl.zip</a> <code>anthropic2026transcripts</code></li>
+<li id="ref-atom2026">Lambert &amp; Brand, arXiv:2604.07190 (2026). <em>The ATOM Report: Measuring the Open Language Model Ecosystem</em>. Accessed 2026-12-25. <a href="https://arxiv.org/abs/2604.07190">https://arxiv.org/abs/2604.07190</a> <code>atom2026</code></li>
+<li id="ref-bergemann2026menu">Dirk Bergemann, Alessandro Bonatti, Alex Smolin (2026). <em>Menu Pricing of Large Language Models</em>. arXiv v2 / Cowles Discussion Paper 2502 (v1 2025-02-11 titled "The Economics of Large Language Models: Token Allocation, Fine-Tuning, and Optimal Pricing"). <a href="https://arxiv.org/abs/2502.07736">https://arxiv.org/abs/2502.07736</a> <code>bergemann2026menu</code></li>
+<li id="ref-bitkom2026">Bitkom (2026). <em>Zahlungsbereitschaft fuer KI erhoeht</em>. Accessed 2026-12-25. <a href="https://www.bitkom.org/Presse/Presseinformation/Zahlungsbereitschaft-fuer-KI-erhoeht">https://www.bitkom.org/Presse/Presseinformation/Zahlungsbereitschaft-fuer-KI-erhoeht</a> <code>bitkom2026</code></li>
+<li id="ref-brazil2025pbia">MCTI; CGEE (2025). <em>AI for the Good of All: Brazilian Artificial Intelligence Plan (PBIA)</em>. Accessed 2026-12-25. <a href="https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/ai-for-the-good-of-all-2025.pdf">https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/ai-for-the-good-of-all-2025.pdf</a> <code>brazil2025pbia</code></li>
+<li id="ref-broadbandcommission2018target2">Broadband Commission for Sustainable Development (ITU and UNESCO) (2018). <em>2025 Targets: Target 2, Affordability</em>. Accessed 2026-12-25. <a href="https://www.broadbandcommission.org/advocacy-targets/2-affordability/">https://www.broadbandcommission.org/advocacy-targets/2-affordability/</a> <code>broadbandcommission2018target2</code></li>
+<li id="ref-businesstoday2026india">Business Today (2026). <em>Anthropic introduces India pricing for Claude AI plans</em>. Accessed 2026-12-25; secondary source. <a href="https://www.businesstoday.in/technology/news/story/anthropic-introduces-india-pricing-for-claude-ai-plans-pricing-starts-at-542742-2026-07-14">https://www.businesstoday.in/technology/news/story/anthropic-introduces-india-pricing-for-claude-ai-plans-pricing-starts-at-542742-2026-07-14</a> <code>businesstoday2026india</code></li>
+<li id="ref-cerutti2025gap">Eugenio M. Cerutti, Antonio I. Garcia Pascual, Yosuke Kido, Longji Li, Giovanni Melina, Marina Mendes Tavares, Philippe Wingender (2025). <em>The Global Impact of AI: Mind the Gap</em>. IMF Working Paper 25/76. <a href="https://www.imf.org/en/publications/wp/issues/2025/04/11/the-global-impact-of-ai-mind-the-gap-566129">https://www.imf.org/en/publications/wp/issues/2025/04/11/the-global-impact-of-ai-mind-the-gap-566129</a> <code>cerutti2025gap</code></li>
+<li id="ref-cheapregions2026">App Store Price Tracker (sells gift cards) (2026). <em>AI Subscription FAQ: ChatGPT and Claude via Cheap App Store Regions</em>. Accessed 2026-12-25; secondary source. <a href="https://www.appstoreprice.org/en/blog/ai-subscription-faq">https://www.appstoreprice.org/en/blog/ai-subscription-faq</a> <code>cheapregions2026</code></li>
+<li id="ref-chinatalk2026tokens">Zilan Qian, ChinaTalk (2026). <em>How to Buy Cheap Claude Tokens in China</em>. Accessed 2026-12-25; secondary source. <a href="https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in">https://www.chinatalk.media/p/how-to-buy-cheap-claude-tokens-in</a> <code>chinatalk2026tokens</code></li>
+<li id="ref-cnbc2026openrouter">CNBC (OpenRouter, Vercel data) (2026). <em>Chinese AI models surge in global adoption</em>. Accessed 2026-12-25; secondary source. <a href="https://www.cnbc.com/2026/09/26/china-ai-global-adoption.html">https://www.cnbc.com/2026/09/26/china-ai-global-adoption.html</a> <code>cnbc2026openrouter</code></li>
+<li id="ref-datta2026whopays">Nikhil Datta, Peter John Lambert, Patrick Schneider (2026). <em>Who Pays for AI?</em>. Warwick Economics Research Papers 1640 / CAGE Working Paper 828. <a href="https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1640-datta-et-al.pdf">https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1640-datta-et-al.pdf</a> <code>datta2026whopays</code></li>
+<li id="ref-deepseek2026pricing">DeepSeek (n.d.). <em>DeepSeek Models &amp; Pricing</em>. Accessed 2026-12-25. <a href="https://api-docs.deepseek.com/quick_start/pricing">https://api-docs.deepseek.com/quick_start/pricing</a> <code>deepseek2026pricing</code></li>
+<li id="ref-dellavigna2019uniform">Stefano DellaVigna, Matthew Gentzkow (2019). <em>Uniform Pricing in US Retail Chains</em>. Author manuscript (NBER WP 23996). <a href="https://eml.berkeley.edu/~sdellavi/wp/uniform-pricing.pdf">https://eml.berkeley.edu/~sdellavi/wp/uniform-pricing.pdf</a> <code>dellavigna2019uniform</code></li>
+<li id="ref-demirer2025emerging">Mert Demirer, Andrey Fradkin, Nadav Tadelis, Sida Peng (2025). <em>The Emerging Market for Intelligence: Pricing, Supply, and Demand for LLMs</em>. NBER Working Paper 34608. <a href="https://www.nber.org/papers/w34608">https://www.nber.org/papers/w34608</a> <code>demirer2025emerging</code></li>
+<li id="ref-dubois2022bargaining">Pierre Dubois, Ashvin Gandhi, Shoshana Vasserman (2022). <em>Bargaining and International Reference Pricing in the Pharmaceutical Industry</em>. NBER Working Paper 30053. <a href="https://www.nber.org/papers/w30053">https://www.nber.org/papers/w30053</a> <code>dubois2022bargaining</code></li>
+<li id="ref-erapi2026">ExchangeRate-API (2026). <em>Exchange rates, all currencies per USD</em>. Accessed 2026-12-25; secondary source. <a href="https://open.er-api.com/v6/latest/USD">https://open.er-api.com/v6/latest/USD</a> <code>erapi2026</code></li>
+<li id="ref-eurohpc2026">EuroHPC JU (2026). <em>The EuroHPC JU launches the AI Gigafactories Call</em>. Accessed 2026-12-25. <a href="https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en">https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en</a> <code>eurohpc2026</code></li>
+<li id="ref-flores2022">Meta AI / NLLB (2022). <em>FLORES-200 dataset (flores200_dataset.tar.gz), dev+devtest</em>. Accessed 2026-12-25. <a href="https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz">https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz</a> <code>flores2022</code></li>
+<li id="ref-foroutan2025parity">Foroutan, Meister, Paul, Niklaus et al. (2025). <em>Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization (v3 2026-07-02)</em>. Accessed 2026-12-25. <a href="https://arxiv.org/html/2508.04796">https://arxiv.org/html/2508.04796</a> <code>foroutan2025parity</code></li>
+<li id="ref-fortune2025compute">Fortune (citing The Information) (2025). <em>OpenAI sees better margins on business sales, report says</em>. Accessed 2026-12-25; secondary source. <a href="https://fortune.com/2025/12/21/openai-compute-margins-revenue-chatgpt-earnings-sam-altman/">https://fortune.com/2025/12/21/openai-compute-margins-revenue-chatgpt-earnings-sam-altman/</a> <code>fortune2025compute</code></li>
+<li id="ref-github2026billing">GitHub (2026). <em>GitHub Copilot is moving to usage-based billing</em>. Accessed 2026-12-25. <a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/">https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/</a> <code>github2026billing</code></li>
+<li id="ref-goqa2023">Durmus et al. (Anthropic), arXiv:2306.16388 (2023). <em>Towards Measuring the Representation of Subjective Global Opinions in Language Models</em>. Accessed 2026-12-25. <a href="https://arxiv.org/abs/2306.16388">https://arxiv.org/abs/2306.16388</a> <code>goqa2023</code></li>
+<li id="ref-ilostat2026">ILO (ILOSTAT) (n.d.). <em>Average monthly earnings of employees by sex, occupation and currency</em>. Accessed 2026-12-25. <a href="https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_OCU_CUR_NB_A&amp;ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&amp;type=label&amp;format=.csv&amp;sex=SEX_T">https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_OCU_CUR_NB_A&amp;ref_area=USA+GBR+DEU+SGP+IND+BRA+MEX+IDN+VNM+PAK+ARG+COL+PER+TUR+NGA+ZAF+EGY+MAR+SAU+KEN+MDG+NPL+ETH&amp;type=label&amp;format=.csv&amp;sex=SEX_T</a> <code>ilostat2026</code></li>
+<li id="ref-indiaai2026">Press Information Bureau, Government of India (2026). <em>20,000 additional GPUs power India's next phase of AI leadership</em>. Accessed 2026-12-25. <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf">https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf</a> <code>indiaai2026</code></li>
+<li id="ref-lds2026nber">Let's Data Science (NBER w35953; nber.org returned 403) (2026). <em>NBER paper finds 2.9% of US consumers pay for AI</em>. Accessed 2026-12-25; secondary source. <a href="https://letsdatascience.com/news/nber-paper-finds-29-of-us-consumers-pay-for-ai-379c8f57">https://letsdatascience.com/news/nber-paper-finds-29-of-us-consumers-pay-for-ai-379c8f57</a> <code>lds2026nber</code></li>
+<li id="ref-lehdonvirta2024compute">Vili Lehdonvirta, Boxi Wu, Zoe Hawkins (2024). <em>Compute North vs. Compute South: The Uneven Possibilities of Compute-based AI Governance Around the Globe</em>. AAAI/ACM Conference on AI, Ethics, and Society (AIES), vol. 7, 828-838. <a href="https://ora.ox.ac.uk/objects/uuid:6306c118-58ca-49ba-b7a0-4ee7b9423d5a">https://ora.ox.ac.uk/objects/uuid:6306c118-58ca-49ba-b7a0-4ee7b9423d5a</a> <code>lehdonvirta2024compute</code></li>
+<li id="ref-meta2026capex">Meta / SEC EDGAR (2026). <em>Meta XBRL PaymentsToAcquirePropertyPlantAndEquipment</em>. Accessed 2026-12-25. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json</a> <code>meta2026capex</code></li>
+<li id="ref-microsoft2026diffusion">Microsoft AI Economy Institute (2026). <em>Global AI Diffusion: Q2 2026 Trends and Insights</em>. Company report. <a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf">https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf</a> <code>microsoft2026diffusion</code></li>
+<li id="ref-microsoft2026q1">Microsoft AI Economy Institute (2026). <em>Microsoft AI Diffusion Report 2026 Q1</em>. Accessed 2026-12-25. <a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2026/05/Microsoft-AI-Diffusion-Report-2026-Q1.pdf">https://www.microsoft.com/en-us/research/wp-content/uploads/2026/05/Microsoft-AI-Diffusion-Report-2026-Q1.pdf</a> <code>microsoft2026q1</code></li>
+<li id="ref-msft2026capex">Microsoft / SEC EDGAR (2026). <em>Microsoft XBRL PaymentsToAcquirePropertyPlantAndEquipment</em>. Accessed 2026-12-25. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json">https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json</a> <code>msft2026capex</code></li>
+<li id="ref-oh2026localised">TaeHwan Oh (2026). <em>Localised Entry, Global Frontier: How Generative-AI Subscriptions Are Priced Across Countries</em>. Preprint v3.1 with replication package (earlier SSRN 7535900); not peer reviewed; independent researcher. <a href="https://github.com/Noah-TaeHwan/affording-generative-ai">https://github.com/Noah-TaeHwan/affording-generative-ai</a> <code>oh2026localised</code></li>
+<li id="ref-openai2026api">OpenAI (n.d.). <em>OpenAI API pricing</em>. Accessed 2026-12-25. <a href="https://developers.openai.com/api/docs/pricing">https://developers.openai.com/api/docs/pricing</a> <code>openai2026api</code></li>
+<li id="ref-openai2026go">OpenAI (2026). <em>What is ChatGPT Go?</em>. Accessed 2026-12-25. <a href="https://help.openai.com/en/articles/11989085-what-is-chatgpt-go">https://help.openai.com/en/articles/11989085-what-is-chatgpt-go</a> <code>openai2026go</code></li>
+<li id="ref-openai2026goindia">OpenAI (2026). <em>ChatGPT Go India trial renewals and continuation offers</em>. Accessed 2026-12-25. <a href="https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers">https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers</a> <code>openai2026goindia</code></li>
+<li id="ref-openai2026impact">OpenAI (2026). <em>OpenAI Public Benefit Impact Report 2026</em>. Accessed 2026-12-25. <a href="https://openai.com/index/pbc-impact-report-2026/">https://openai.com/index/pbc-impact-report-2026/</a> <code>openai2026impact</code></li>
+<li id="ref-openai2026industrial">OpenAI (2026). <em>Industrial Policy for the Intelligence Age: Ideas to Keep People First</em>. Company policy paper (web page carries an update dated 2026-06-09). <a href="https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf">https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf</a> <code>openai2026industrial</code></li>
+<li id="ref-openai2026ipage">OpenAI (2026). <em>Industrial policy for the Intelligence Age (web page)</em>. Accessed 2026-12-25. <a href="https://openai.com/index/industrial-policy-for-the-intelligence-age/">https://openai.com/index/industrial-policy-for-the-intelligence-age/</a> <code>openai2026ipage</code></li>
+<li id="ref-openai2026limits">OpenAI (n.d.). <em>Understanding ChatGPT and Codex shared usage limits</em>. Accessed 2026-12-25. <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits</a> <code>openai2026limits</code></li>
+<li id="ref-openai2026pricing">OpenAI (n.d.). <em>ChatGPT pricing page</em>. Accessed 2026-12-25. <a href="https://chatgpt.com/pricing/">https://chatgpt.com/pricing/</a> <code>openai2026pricing</code></li>
+<li id="ref-openai2026pro">OpenAI (2026). <em>About ChatGPT Pro tiers</em>. Accessed 2026-12-25. <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers</a> <code>openai2026pro</code></li>
+<li id="ref-openai2026wallet">OpenAI (2026). <em>Introducing ChatGPT Wallet</em>. Accessed 2026-12-25. <a href="https://openai.com/index/introducing-chatgpt-wallet/">https://openai.com/index/introducing-chatgpt-wallet/</a> <code>openai2026wallet</code></li>
+<li id="ref-petreski2026compute">Vanja Petreski (2026). <em>Universal Basic Compute: What Your Share Would Be Worth</em>. Personal blog (not peer reviewed). <a href="https://vanja.io/universal-basic-compute/">https://vanja.io/universal-basic-compute/</a> <code>petreski2026compute</code></li>
+<li id="ref-petrov2023unfairness">Petrov, La Malfa, Torr, Bibi (Oxford) (2023). <em>Language Model Tokenizers Introduce Unfairness Between Languages</em>. Accessed 2026-12-25. <a href="https://arxiv.org/pdf/2305.15425">https://arxiv.org/pdf/2305.15425</a> <code>petrov2023unfairness</code></li>
+<li id="ref-prism2024">Kirk et al., arXiv:2404.16019 (2024). <em>The PRISM Alignment Dataset</em>. Accessed 2026-12-25. <a href="https://arxiv.org/abs/2404.16019">https://arxiv.org/abs/2404.16019</a> <code>prism2024</code></li>
+<li id="ref-reuters2026genai">Reuters Institute (2026). <em>Generative AI and News Report 2026</em>. Accessed 2026-12-25. <a href="https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-10/Simon%20et%20al%20-%20Generative%20AI%20and%20News%20Report%202026%20FINAL.pdf">https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-10/Simon%20et%20al%20-%20Generative%20AI%20and%20News%20Report%202026%20FINAL.pdf</a> <code>reuters2026genai</code></li>
+<li id="ref-shadow2026">Zhang et al., arXiv:2603.01919 (2026). <em>Real Money, Fake Models: Deceptive Model Claims in Shadow APIs</em>. Accessed 2026-12-25. <a href="https://arxiv.org/abs/2603.01919">https://arxiv.org/abs/2603.01919</a> <code>shadow2026</code></li>
+<li id="ref-stackoverflow2024">Stack Overflow (2024). <em>Stack Overflow Developer Survey 2024, public response data</em>. Accessed 2026-12-25. <a href="https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2024/results.csv">https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2024/results.csv</a> <code>stackoverflow2024</code></li>
+<li id="ref-stackoverflow2025">Stack Overflow (2025). <em>Stack Overflow Developer Survey 2025, public response data</em>. Accessed 2026-12-25. <a href="https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv">https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv</a> <code>stackoverflow2025</code></li>
+<li id="ref-stackoverflow2026">Stack Overflow (2026). <em>Stack Overflow Developer Survey 2026, public response data</em>. Accessed 2026-12-25. <a href="https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_public.csv">https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2026/survey_results_public.csv</a> <code>stackoverflow2026</code></li>
+<li id="ref-statcounter2026">StatCounter (2026). <em>Platform Comparison by country (CSV endpoint, statType_hidden=comparison)</em>. Accessed 2026-12-25. <a href="https://gs.statcounter.com/chart.php?statType_hidden=comparison&amp;region_hidden=US&amp;device_hidden=desktop%2Bmobile%2Btablet%2Bconsole&amp;csv=1">https://gs.statcounter.com/chart.php?statType_hidden=comparison&amp;region_hidden=US&amp;device_hidden=desktop%2Bmobile%2Btablet%2Bconsole&amp;csv=1</a> <code>statcounter2026</code></li>
+<li id="ref-steam2020vpn">TechPowerUp (2020). <em>Steam Updates Pricing Restrictions to Combat VPN-based Exploitation of Regional Pricing</em>. Accessed 2026-12-25; secondary source. <a href="https://www.techpowerup.com/270490/steam-updates-pricing-restrictions-to-combat-vpn-based-exploitation-of-regional-pricing">https://www.techpowerup.com/270490/steam-updates-pricing-restrictions-to-combat-vpn-based-exploitation-of-regional-pricing</a> <code>steam2020vpn</code></li>
+<li id="ref-steam2023usd">PC Gamer (2023). <em>Valve is dropping local currency support for Turkey and Argentina</em>. Accessed 2026-12-25; secondary source. <a href="https://www.pcgamer.com/valve-is-dropping-local-currency-support-for-turkey-and-argentina-amid-exchange-rate-volatility-moving-to-regionalized-usd-pricing-for-25-countries">https://www.pcgamer.com/valve-is-dropping-local-currency-support-for-turkey-and-argentina-amid-exchange-rate-volatility-moving-to-regionalized-usd-pricing-for-25-countries</a> <code>steam2023usd</code></li>
+<li id="ref-techcrunch2026india">TechCrunch reporting (2026). <em>OpenAI India weekly users (search result)</em>. Accessed 2026-12-25; secondary source. <a href="https://techcrunch.com/?p=3094890">https://techcrunch.com/?p=3094890</a> <code>techcrunch2026india</code></li>
+<li id="ref-techcrunch2026payers">TechCrunch (reporting OpenAI's statement) (2026). <em>OpenAI rolls out Dots agent to ChatGPT Plus</em>. Accessed 2026-12-25; secondary source. <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</a> <code>techcrunch2026payers</code></li>
+<li id="ref-techish2026payers">tech-ish (reporting OpenAI press briefing) (2026). <em>ChatGPT now has more than 100 million paying subscribers</em>. Accessed 2026-12-25; secondary source. <a href="https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/">https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/</a> <code>techish2026payers</code></li>
+<li id="ref-tiktoken2026">OpenAI (n.d.). <em>tiktoken 0.12.0 encodings cl100k_base, o200k_base, o200k_harmony (installed locally)</em>. Accessed 2026-12-25. <a href="https://github.com/openai/tiktoken">https://github.com/openai/tiktoken</a> <code>tiktoken2026</code></li>
+<li id="ref-unsg2025financing">UN Secretary-General (2025). <em>Innovative voluntary financing options for AI capacity-building (A/79/966)</em>. Accessed 2026-12-25. <a href="https://www.un.org/digital-emerging-technologies/sites/www.un.org.digital-emerging-technologies/files/A_79_966-EN.pdf">https://www.un.org/digital-emerging-technologies/sites/www.un.org.digital-emerging-technologies/files/A_79_966-EN.pdf</a> <code>unsg2025financing</code></li>
+<li id="ref-unsg2026challenges">United Nations Secretary-General (2026). <em>Unique challenges faced by developing countries in artificial intelligence capacity-building: Report of the Secretary-General (A/80/817)</em>. UN General Assembly document A/80/817. <a href="https://documents.un.org/api/symbol/access?s=A/80/817&amp;l=en">https://documents.un.org/api/symbol/access?s=A/80/817&amp;l=en</a> <code>unsg2026challenges</code></li>
+<li id="ref-worldbank2025dptr">World Bank (2025). <em>Digital Progress and Trends Report 2025: Strengthening AI Foundations (Overview)</em>. World Bank flagship report. <a href="https://openknowledge.worldbank.org/server/api/core/bitstreams/d2ac1ea9-b70e-4080-b5de-8b31098e992f/content">https://openknowledge.worldbank.org/server/api/core/bitstreams/d2ac1ea9-b70e-4080-b5de-8b31098e992f/content</a> <code>worldbank2025dptr</code></li>
+<li id="ref-worldbank2025factsheet">World Bank (2025). <em>World Bank factsheet: Strengthening AI Foundations</em>. Accessed 2026-12-25. <a href="https://www.worldbank.org/en/news/factsheet/2025/11/21/strengthening-ai-foundations-emerging-opportunities-for-developing-countries">https://www.worldbank.org/en/news/factsheet/2025/11/21/strengthening-ai-foundations-emerging-opportunities-for-developing-countries</a> <code>worldbank2025factsheet</code></li>
+<li id="ref-worldbank2026wdi">World Bank (n.d.). <em>World Bank WDI NY.GDP.PCAP.CD, all economies</em>. Accessed 2026-12-25. <a href="https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&amp;mrnev=1&amp;per_page=400">https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&amp;mrnev=1&amp;per_page=400</a> <code>worldbank2026wdi</code></li>
+<li id="ref-youtube2024vpn">Android Authority (Google statement) (2024). <em>VPN workarounds for cheaper YouTube Premium subscriptions failing</em>. Accessed 2026-12-25; secondary source. <a href="https://www.androidauthority.com/youtube-premium-vpn-cheap-subscription-clampdown-3452674/">https://www.androidauthority.com/youtube-premium-vpn-cheap-subscription-clampdown-3452674/</a> <code>youtube2024vpn</code></li>
+</ol>
+<section class="screen citation">
+<h2 id="bibtex">Cite this paper</h2>
+<pre id="bib">@techreport{bui2026secondwall,
+  title       = {{The Second Wall: AI Subscription Prices, Skilled Wages and the Politics of Access in 23 Countries}},
+  author      = {{Bureau for Universal Intelligence}},
+  institution = {Bureau for Universal Intelligence},
+  type        = {Working Paper},
+  number      = {001},
+  year        = {2026},
+  month       = dec
+}</pre>
+<p><button type="button" class="copy" data-copy="bib" hidden>Copy BibTeX</button></p>
+<p class="ui">The works cited in the paper are in <a href="paper/BUI_WP001.bib">BUI_WP001.bib</a>.</p>
+</section>
+</div></div></article>
+<dialog id="source-note" class="screen" aria-labelledby="source-title">
+<form method="dialog"><strong id="source-title">Reference</strong><button>Close ×</button></form>
+<div class="source-text"></div><a class="reference-link">View in references ↓</a></dialog>
+</main>
+<p class="frame art-credit screen" id="art">George Inness, <a href="https://www.nga.gov/artworks/30776-lackawanna-valley"><em>The Lackawanna Valley</em></a>, c. 1856. National Gallery of Art, Washington, Gift of Mrs. Huttleston Rogers, 1945.4.1. Public domain.</p>
+<footer class="foot frame"><span>Bureau for Universal Intelligence</span>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+
+<script src="reader.js"></script>
+<script src="table.js"></script>
+</body>
+</html>

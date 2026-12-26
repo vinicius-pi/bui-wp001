@@ -1,0 +1,18 @@
+metric,value,unit,denominator,date,vendor,source_type,source_id
+weekly_active_users,1200000000,users,"ChatGPT, worldwide",2026-12-02,OpenAI,secondary,usage_techish_100m
+paying_subscribers,>100000000,people and businesses,includes business subscriptions,2026-12-02,OpenAI,secondary,usage_techish_100m
+weekly_active_users,900000000,users,"ChatGPT, worldwide",2026-02,OpenAI,secondary,usage_techish_100m
+paying_subscribers,50000000,subscribers,unclear whether business included,2026-02,OpenAI,secondary,usage_techish_100m
+subscription_revenue_FY,98000000,USD,total revenue; 25% subscription (may include business seats),2024-12-31,Anthropic,secondary,usage_insider_s1
+consumption_revenue_FY,288000000,USD,total revenue,2024-12-31,Anthropic,secondary,usage_insider_s1
+subscription_revenue_FY,789000000,USD,total revenue; 17% subscription (may include business seats),2025-12-31,Anthropic,secondary,usage_insider_s1
+consumption_revenue_FY,3800000000,USD,total revenue,2025-12-31,Anthropic,secondary,usage_insider_s1
+subscription_revenue_9M,6900000000,USD,total revenue; 21% subscription (may include business seats),2026-09-30,Anthropic,secondary,usage_insider_s1
+consumption_revenue_9M,26300000000,USD,total revenue,2026-09-30,Anthropic,secondary,usage_insider_s1
+revenue_us_9M,23470000000,USD,total revenue by billing address,2026-09-30,Anthropic,secondary,usage_insider_s1
+revenue_international_9M,9772000000,USD,total revenue by billing address,2026-09-30,Anthropic,secondary,usage_insider_s1
+monthly_active_users,1000000000,users,"Gemini app, worldwide (1B+)",2026-10-28,Google,secondary,usage_snip_gemini
+ai_users,2000000000,users,"global AI users, Menlo estimate",2026-07,all,primary,usage_menlo
+consumer_ai_spend,40000000000,USD per year,"global, Menlo estimate",2026,all,primary,usage_menlo
+paying_share_of_ai_users,3,pct,"1.8B global AI users, Menlo 2025 estimate",2025,all,primary,usage_menlo
+ads_annualized_run_rate,1000000000,USD,ChatGPT ads run rate,2026-08-31,OpenAI,secondary,usage_snip_ads

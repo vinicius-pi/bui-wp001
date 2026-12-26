@@ -1,0 +1,661 @@
+iso2,iso3,plan,amount,currency,tax_flag,tax_type,tax_percent,source_url
+AD,AND,ChatGPT Go,7.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AD
+AD,AND,ChatGPT Plus,23.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AD
+AD,AND,ChatGPT Pro 100,85.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AD
+AD,AND,ChatGPT Pro 200,229.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AD
+AD,AND,ChatGPT Pro 500,425.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AD
+AE,ARE,ChatGPT Go,30.0,AED,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AE
+AE,ARE,ChatGPT Plus,80.0,AED,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AE
+AE,ARE,ChatGPT Pro 100,385.0,AED,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AE
+AE,ARE,ChatGPT Pro 200,800.0,AED,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AE
+AE,ARE,ChatGPT Pro 500,1920.0,AED,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AE
+AL,ALB,ChatGPT Go,7.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AL
+AL,ALB,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AL
+AL,ALB,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AL
+AL,ALB,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AL
+AL,ALB,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AL
+AM,ARM,ChatGPT Go,7.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AM
+AM,ARM,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AM
+AM,ARM,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AM
+AM,ARM,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AM
+AM,ARM,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AM
+AO,AGO,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AO
+AO,AGO,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AO
+AO,AGO,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AO
+AO,AGO,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AO
+AO,AGO,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AO
+AR,ARG,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AR
+AR,ARG,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AR
+AR,ARG,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AR
+AR,ARG,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AR
+AR,ARG,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AR
+AT,AUT,ChatGPT Go,7.99,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AT
+AT,AUT,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AT
+AT,AUT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AT
+AT,AUT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AT
+AT,AUT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AT
+AU,AUS,ChatGPT Go,13.0,AUD,inclusive,gst,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AU
+AU,AUS,ChatGPT Plus,30.0,AUD,inclusive,gst,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AU
+AU,AUS,ChatGPT Pro 100,155.0,AUD,inclusive,gst,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AU
+AU,AUS,ChatGPT Pro 200,300.0,AUD,inclusive,gst,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AU
+AU,AUS,ChatGPT Pro 500,770.0,AUD,inclusive,gst,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AU
+AZ,AZE,ChatGPT Go,6.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AZ
+AZ,AZE,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AZ
+AZ,AZE,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AZ
+AZ,AZE,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AZ
+AZ,AZE,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/AZ
+BA,BIH,ChatGPT Go,6.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BA
+BA,BIH,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BA
+BA,BIH,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BA
+BA,BIH,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BA
+BA,BIH,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BA
+BD,BGD,ChatGPT Go,5.0,USD,exclusive,other,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BD
+BD,BGD,ChatGPT Plus,20.0,USD,exclusive,other,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BD
+BD,BGD,ChatGPT Pro 100,100.0,USD,exclusive,other,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BD
+BD,BGD,ChatGPT Pro 200,200.0,USD,exclusive,other,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BD
+BD,BGD,ChatGPT Pro 500,500.0,USD,inclusive,other,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BD
+BE,BEL,ChatGPT Go,8.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BE
+BE,BEL,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BE
+BE,BEL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BE
+BE,BEL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BE
+BE,BEL,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BE
+BF,BFA,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BF
+BF,BFA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BF
+BF,BFA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BF
+BF,BFA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BF
+BF,BFA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BF
+BG,BGR,ChatGPT Go,6.5,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BG
+BG,BGR,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BG
+BG,BGR,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BG
+BG,BGR,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BG
+BG,BGR,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BG
+BH,BHR,ChatGPT Go,7.25,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BH
+BH,BHR,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BH
+BH,BHR,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BH
+BH,BHR,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BH
+BH,BHR,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BH
+BJ,BEN,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BJ
+BJ,BEN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BJ
+BJ,BEN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BJ
+BJ,BEN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BJ
+BJ,BEN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BJ
+BO,BOL,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BO
+BO,BOL,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BO
+BO,BOL,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BO
+BO,BOL,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BO
+BO,BOL,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BO
+BR,BRA,ChatGPT Go,39.99,BRL,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR
+BR,BRA,ChatGPT Plus,99.9,BRL,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR
+BR,BRA,ChatGPT Pro 100,525.0,BRL,inclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR
+BR,BRA,ChatGPT Pro 200,999.9,BRL,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR
+BR,BRA,ChatGPT Pro 500,2600.0,BRL,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR
+BW,BWA,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BW
+BW,BWA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BW
+BW,BWA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BW
+BW,BWA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BW
+BW,BWA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BW
+CA,CAN,ChatGPT Go,11.0,CAD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CA
+CA,CAN,ChatGPT Plus,25.0,CAD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CA
+CA,CAN,ChatGPT Pro 100,136.0,CAD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CA
+CA,CAN,ChatGPT Pro 200,250.0,CAD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CA
+CA,CAN,ChatGPT Pro 500,680.0,CAD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CA
+CD,COD,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CD
+CD,COD,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CD
+CD,COD,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CD
+CD,COD,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CD
+CD,COD,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CD
+CG,COG,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CG
+CG,COG,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CG
+CG,COG,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CG
+CG,COG,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CG
+CG,COG,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CG
+CH,CHE,ChatGPT Go,7.0,CHF,inclusive,vat,8.1,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CH
+CH,CHE,ChatGPT Plus,20.0,CHF,inclusive,vat,8.1,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CH
+CH,CHE,ChatGPT Pro 100,83.0,CHF,inclusive,vat,8.1,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CH
+CH,CHE,ChatGPT Pro 200,200.0,CHF,inclusive,vat,8.1,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CH
+CH,CHE,ChatGPT Pro 500,415.0,CHF,inclusive,vat,8.1,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CH
+CI,CIV,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CI
+CI,CIV,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CI
+CI,CIV,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CI
+CI,CIV,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CI
+CI,CIV,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CI
+CL,CHL,ChatGPT Go,7990.0,CLP,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CL
+CL,CHL,ChatGPT Plus,19990.0,CLP,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CL
+CL,CHL,ChatGPT Pro 100,102990.0,CLP,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CL
+CL,CHL,ChatGPT Pro 200,199990.0,CLP,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CL
+CL,CHL,ChatGPT Pro 500,509990.0,CLP,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CL
+CM,CMR,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CM
+CM,CMR,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CM
+CM,CMR,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CM
+CM,CMR,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CM
+CM,CMR,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CM
+CO,COL,ChatGPT Go,20900.0,COP,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CO
+CO,COL,ChatGPT Plus,99900.0,COP,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CO
+CO,COL,ChatGPT Pro 100,364900.0,COP,inclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CO
+CO,COL,ChatGPT Pro 200,999900.0,COP,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CO
+CO,COL,ChatGPT Pro 500,1819900.0,COP,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CO
+CR,CRI,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CR
+CR,CRI,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CR
+CR,CRI,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CR
+CR,CRI,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CR
+CR,CRI,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CR
+CY,CYP,ChatGPT Go,8.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CY
+CY,CYP,ChatGPT Plus,23.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CY
+CY,CYP,ChatGPT Pro 100,103.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CY
+CY,CYP,ChatGPT Pro 200,229.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CY
+CY,CYP,ChatGPT Pro 500,510.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CY
+CZ,CZE,ChatGPT Go,200.0,CZK,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CZ
+CZ,CZE,ChatGPT Plus,499.0,CZK,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CZ
+CZ,CZE,ChatGPT Pro 100,2490.0,CZK,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CZ
+CZ,CZE,ChatGPT Pro 200,4990.0,CZK,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CZ
+CZ,CZE,ChatGPT Pro 500,12390.0,CZK,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/CZ
+DE,DEU,ChatGPT Go,8.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DE
+DE,DEU,ChatGPT Plus,23.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DE
+DE,DEU,ChatGPT Pro 100,103.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DE
+DE,DEU,ChatGPT Pro 200,229.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DE
+DE,DEU,ChatGPT Pro 500,510.0,EUR,inclusive,vat,19.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DE
+DK,DNK,ChatGPT Go,64.0,DKK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DK
+DK,DNK,ChatGPT Plus,179.0,DKK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DK
+DK,DNK,ChatGPT Pro 100,789.0,DKK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DK
+DK,DNK,ChatGPT Pro 200,1799.0,DKK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DK
+DK,DNK,ChatGPT Pro 500,3899.0,DKK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DK
+DO,DOM,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DO
+DO,DOM,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DO
+DO,DOM,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DO
+DO,DOM,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DO
+DO,DOM,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DO
+DZ,DZA,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DZ
+DZ,DZA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DZ
+DZ,DZA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DZ
+DZ,DZA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DZ
+DZ,DZA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/DZ
+EC,ECU,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EC
+EC,ECU,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EC
+EC,ECU,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EC
+EC,ECU,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EC
+EC,ECU,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EC
+EE,EST,ChatGPT Go,8.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EE
+EE,EST,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EE
+EE,EST,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EE
+EE,EST,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EE
+EE,EST,ChatGPT Pro 500,510.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EE
+EG,EGY,ChatGPT Go,220.0,EGP,inclusive,vat,14.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EG
+EG,EGY,ChatGPT Plus,999.99,EGP,inclusive,vat,14.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EG
+EG,EGY,ChatGPT Pro 100,5400.0,EGP,inclusive,vat,14.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EG
+EG,EGY,ChatGPT Pro 200,9999.99,EGP,inclusive,vat,14.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EG
+EG,EGY,ChatGPT Pro 500,27000.0,EGP,inclusive,vat,14.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/EG
+ES,ESP,ChatGPT Go,8.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ES
+ES,ESP,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ES
+ES,ESP,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ES
+ES,ESP,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ES
+ES,ESP,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ES
+ET,ETH,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ET
+ET,ETH,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ET
+ET,ETH,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ET
+ET,ETH,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ET
+ET,ETH,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ET
+FI,FIN,ChatGPT Go,8.0,EUR,inclusive,vat,25.5,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FI
+FI,FIN,ChatGPT Plus,23.0,EUR,inclusive,vat,25.5,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FI
+FI,FIN,ChatGPT Pro 100,103.0,EUR,inclusive,vat,25.5,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FI
+FI,FIN,ChatGPT Pro 200,229.0,EUR,inclusive,vat,25.5,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FI
+FI,FIN,ChatGPT Pro 500,510.0,EUR,inclusive,vat,25.5,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FI
+FR,FRA,ChatGPT Go,8.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FR
+FR,FRA,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FR
+FR,FRA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FR
+FR,FRA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FR
+FR,FRA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/FR
+GB,GBR,ChatGPT Go,7.0,GBP,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GB
+GB,GBR,ChatGPT Plus,20.0,GBP,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GB
+GB,GBR,ChatGPT Pro 100,89.0,GBP,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GB
+GB,GBR,ChatGPT Pro 200,200.0,GBP,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GB
+GB,GBR,ChatGPT Pro 500,445.0,GBP,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GB
+GE,GEO,ChatGPT Go,7.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GE
+GE,GEO,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GE
+GE,GEO,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GE
+GE,GEO,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GE
+GE,GEO,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GE
+GH,GHA,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GH
+GH,GHA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GH
+GH,GHA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GH
+GH,GHA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GH
+GH,GHA,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GH
+GN,GIN,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GN
+GN,GIN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GN
+GN,GIN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GN
+GN,GIN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GN
+GN,GIN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GN
+GR,GRC,ChatGPT Go,8.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GR
+GR,GRC,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GR
+GR,GRC,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GR
+GR,GRC,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GR
+GR,GRC,ChatGPT Pro 500,509.99,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GR
+GT,GTM,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GT
+GT,GTM,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GT
+GT,GTM,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GT
+GT,GTM,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GT
+GT,GTM,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/GT
+HN,HND,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HN
+HN,HND,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HN
+HN,HND,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HN
+HN,HND,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HN
+HN,HND,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HN
+HR,HRV,ChatGPT Go,8.0,EUR,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HR
+HR,HRV,ChatGPT Plus,23.0,EUR,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HR
+HR,HRV,ChatGPT Pro 100,103.0,EUR,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HR
+HR,HRV,ChatGPT Pro 200,229.0,EUR,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HR
+HR,HRV,ChatGPT Pro 500,510.0,EUR,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HR
+HT,HTI,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HT
+HT,HTI,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HT
+HT,HTI,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HT
+HT,HTI,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HT
+HT,HTI,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HT
+HU,HUN,ChatGPT Go,2990.0,HUF,inclusive,vat,27.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HU
+HU,HUN,ChatGPT Plus,8990.0,HUF,inclusive,vat,27.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HU
+HU,HUN,ChatGPT Pro 100,40490.0,HUF,inclusive,vat,27.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HU
+HU,HUN,ChatGPT Pro 200,89990.0,HUF,inclusive,vat,27.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HU
+HU,HUN,ChatGPT Pro 500,199990.0,HUF,inclusive,vat,27.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/HU
+ID,IDN,ChatGPT Go,75000.0,IDR,inclusive,vat,11.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ID
+ID,IDN,ChatGPT Plus,349000.0,IDR,inclusive,vat,11.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ID
+ID,IDN,ChatGPT Pro 100,1889000.0,IDR,inclusive,vat,11.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ID
+ID,IDN,ChatGPT Pro 200,3499000.0,IDR,inclusive,vat,11.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ID
+ID,IDN,ChatGPT Pro 500,9399000.0,IDR,inclusive,vat,11.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ID
+IE,IRL,ChatGPT Go,8.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IE
+IE,IRL,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IE
+IE,IRL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IE
+IE,IRL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IE
+IE,IRL,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IE
+IL,ISR,ChatGPT Go,25.0,ILS,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IL
+IL,ISR,ChatGPT Plus,70.0,ILS,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IL
+IL,ISR,ChatGPT Pro 100,310.0,ILS,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IL
+IL,ISR,ChatGPT Pro 200,700.0,ILS,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IL
+IL,ISR,ChatGPT Pro 500,1550.0,ILS,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IL
+IN,IND,ChatGPT Go,399.0,INR,inclusive,gst,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IN
+IN,IND,ChatGPT Plus,1999.0,INR,inclusive,gst,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IN
+IN,IND,ChatGPT Pro 100,10699.0,INR,inclusive,gst,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IN
+IN,IND,ChatGPT Pro 200,19900.0,INR,inclusive,gst,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IN
+IN,IND,ChatGPT Pro 500,52900.0,INR,inclusive,gst,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IN
+IQ,IRQ,ChatGPT Go,5.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IQ
+IQ,IRQ,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IQ
+IQ,IRQ,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IQ
+IQ,IRQ,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IQ
+IQ,IRQ,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IQ
+IS,ISL,ChatGPT Go,8.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IS
+IS,ISL,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IS
+IS,ISL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IS
+IS,ISL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IS
+IS,ISL,ChatGPT Pro 500,515.0,EUR,inclusive,vat,24.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IS
+IT,ITA,ChatGPT Go,8.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IT
+IT,ITA,ChatGPT Plus,23.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IT
+IT,ITA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IT
+IT,ITA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IT
+IT,ITA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/IT
+JM,JAM,ChatGPT Go,6.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JM
+JM,JAM,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JM
+JM,JAM,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JM
+JM,JAM,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JM
+JM,JAM,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JM
+JO,JOR,ChatGPT Go,5.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JO
+JO,JOR,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JO
+JO,JOR,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JO
+JO,JOR,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JO
+JO,JOR,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JO
+JP,JPN,ChatGPT Go,1400.0,JPY,inclusive,jct,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JP
+JP,JPN,ChatGPT Plus,3000.0,JPY,inclusive,jct,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JP
+JP,JPN,ChatGPT Pro 100,16800.0,JPY,inclusive,jct,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JP
+JP,JPN,ChatGPT Pro 200,30000.0,JPY,inclusive,jct,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JP
+JP,JPN,ChatGPT Pro 500,84000.0,JPY,inclusive,jct,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/JP
+KE,KEN,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KE
+KE,KEN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KE
+KE,KEN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KE
+KE,KEN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KE
+KE,KEN,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KE
+KG,KGZ,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KG
+KG,KGZ,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KG
+KG,KGZ,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KG
+KG,KGZ,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KG
+KG,KGZ,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KG
+KH,KHM,ChatGPT Go,5.0,USD,exclusive,other,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KH
+KH,KHM,ChatGPT Plus,20.0,USD,exclusive,other,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KH
+KH,KHM,ChatGPT Pro 100,100.0,USD,exclusive,other,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KH
+KH,KHM,ChatGPT Pro 200,200.0,USD,exclusive,other,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KH
+KH,KHM,ChatGPT Pro 500,500.0,USD,inclusive,other,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KH
+KR,KOR,ChatGPT Go,13000.0,KRW,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KR
+KR,KOR,ChatGPT Plus,29000.0,KRW,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KR
+KR,KOR,ChatGPT Pro 100,159000.0,KRW,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KR
+KR,KOR,ChatGPT Pro 200,299000.0,KRW,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KR
+KR,KOR,ChatGPT Pro 500,790000.0,KRW,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KR
+KW,KWT,ChatGPT Go,8.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KW
+KW,KWT,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KW
+KW,KWT,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KW
+KW,KWT,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KW
+KW,KWT,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KW
+KZ,KAZ,ChatGPT Go,3390.0,KZT,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KZ
+KZ,KAZ,ChatGPT Plus,9990.0,KZT,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KZ
+KZ,KAZ,ChatGPT Pro 100,54990.0,KZT,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KZ
+KZ,KAZ,ChatGPT Pro 200,99990.0,KZT,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KZ
+KZ,KAZ,ChatGPT Pro 500,274990.0,KZT,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/KZ
+LB,LBN,ChatGPT Go,6.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LB
+LB,LBN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LB
+LB,LBN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LB
+LB,LBN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LB
+LB,LBN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LB
+LK,LKA,ChatGPT Go,5.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LK
+LK,LKA,ChatGPT Plus,20.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LK
+LK,LKA,ChatGPT Pro 100,100.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LK
+LK,LKA,ChatGPT Pro 200,200.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LK
+LK,LKA,ChatGPT Pro 500,500.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LK
+LT,LTU,ChatGPT Go,8.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LT
+LT,LTU,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LT
+LT,LTU,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LT
+LT,LTU,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LT
+LT,LTU,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LT
+LU,LUX,ChatGPT Go,8.0,EUR,inclusive,vat,17.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LU
+LU,LUX,ChatGPT Plus,23.0,EUR,inclusive,vat,17.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LU
+LU,LUX,ChatGPT Pro 100,103.0,EUR,inclusive,vat,17.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LU
+LU,LUX,ChatGPT Pro 200,229.0,EUR,inclusive,vat,17.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LU
+LU,LUX,ChatGPT Pro 500,510.0,EUR,inclusive,vat,17.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LU
+LV,LVA,ChatGPT Go,8.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LV
+LV,LVA,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LV
+LV,LVA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LV
+LV,LVA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LV
+LV,LVA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LV
+LY,LBY,ChatGPT Go,5.5,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LY
+LY,LBY,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LY
+LY,LBY,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LY
+LY,LBY,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LY
+LY,LBY,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/LY
+MA,MAR,ChatGPT Go,5.5,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MA
+MA,MAR,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MA
+MA,MAR,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MA
+MA,MAR,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MA
+MA,MAR,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MA
+MD,MDA,ChatGPT Go,7.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MD
+MD,MDA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MD
+MD,MDA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MD
+MD,MDA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MD
+MD,MDA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MD
+ME,MNE,ChatGPT Go,7.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ME
+ME,MNE,ChatGPT Plus,23.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ME
+ME,MNE,ChatGPT Pro 100,85.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ME
+ME,MNE,ChatGPT Pro 200,229.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ME
+ME,MNE,ChatGPT Pro 500,425.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ME
+MG,MDG,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MG
+MG,MDG,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MG
+MG,MDG,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MG
+MG,MDG,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MG
+MG,MDG,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MG
+MK,MKD,ChatGPT Go,6.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MK
+MK,MKD,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MK
+MK,MKD,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MK
+MK,MKD,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MK
+MK,MKD,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MK
+ML,MLI,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ML
+ML,MLI,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ML
+ML,MLI,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ML
+ML,MLI,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ML
+ML,MLI,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ML
+MN,MNG,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MN
+MN,MNG,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MN
+MN,MNG,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MN
+MN,MNG,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MN
+MN,MNG,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MN
+MT,MLT,ChatGPT Go,8.0,EUR,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MT
+MT,MLT,ChatGPT Plus,23.0,EUR,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MT
+MT,MLT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MT
+MT,MLT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MT
+MT,MLT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MT
+MU,MUS,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MU
+MU,MUS,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MU
+MU,MUS,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MU
+MU,MUS,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MU
+MU,MUS,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MU
+MV,MDV,ChatGPT Go,6.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MV
+MV,MDV,ChatGPT Plus,20.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MV
+MV,MDV,ChatGPT Pro 100,100.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MV
+MV,MDV,ChatGPT Pro 200,200.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MV
+MV,MDV,ChatGPT Pro 500,500.0,USD,exclusive,other,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MV
+MW,MWI,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MW
+MW,MWI,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MW
+MW,MWI,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MW
+MW,MWI,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MW
+MW,MWI,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MW
+MX,MEX,ChatGPT Go,110.0,MXN,inclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MX
+MX,MEX,ChatGPT Plus,399.0,MXN,exclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MX
+MX,MEX,ChatGPT Pro 100,1700.0,MXN,exclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MX
+MX,MEX,ChatGPT Pro 200,3999.0,MXN,exclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MX
+MX,MEX,ChatGPT Pro 500,8500.0,MXN,exclusive,vat,16.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MX
+MY,MYS,ChatGPT Go,24.0,MYR,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MY
+MY,MYS,ChatGPT Plus,99.9,MYR,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MY
+MY,MYS,ChatGPT Pro 100,420.0,MYR,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MY
+MY,MYS,ChatGPT Pro 200,999.9,MYR,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MY
+MY,MYS,ChatGPT Pro 500,2100.0,MYR,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MY
+MZ,MOZ,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MZ
+MZ,MOZ,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MZ
+MZ,MOZ,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MZ
+MZ,MOZ,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MZ
+MZ,MOZ,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/MZ
+NA,NAM,ChatGPT Go,5.5,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NA
+NA,NAM,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NA
+NA,NAM,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NA
+NA,NAM,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NA
+NA,NAM,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NA
+NE,NER,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NE
+NE,NER,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NE
+NE,NER,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NE
+NE,NER,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NE
+NE,NER,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NE
+NG,NGA,ChatGPT Go,7000.0,NGN,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NG
+NG,NGA,ChatGPT Plus,31500.0,NGN,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NG
+NG,NGA,ChatGPT Pro 100,144900.0,NGN,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NG
+NG,NGA,ChatGPT Pro 200,299900.0,NGN,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NG
+NG,NGA,ChatGPT Pro 500,699900.0,NGN,inclusive,vat,8.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NG
+NI,NIC,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NI
+NI,NIC,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NI
+NI,NIC,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NI
+NI,NIC,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NI
+NI,NIC,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NI
+NL,NLD,ChatGPT Go,8.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NL
+NL,NLD,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NL
+NL,NLD,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NL
+NL,NLD,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NL
+NL,NLD,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NL
+NO,NOR,ChatGPT Go,99.0,NOK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NO
+NO,NOR,ChatGPT Plus,249.0,NOK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NO
+NO,NOR,ChatGPT Pro 100,1190.0,NOK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NO
+NO,NOR,ChatGPT Pro 200,2490.0,NOK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NO
+NO,NOR,ChatGPT Pro 500,5899.0,NOK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NO
+NP,NPL,ChatGPT Go,5.0,USD,exclusive,other,13.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NP
+NP,NPL,ChatGPT Plus,20.0,USD,exclusive,other,13.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NP
+NP,NPL,ChatGPT Pro 100,100.0,USD,exclusive,other,13.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NP
+NP,NPL,ChatGPT Pro 200,200.0,USD,exclusive,other,13.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NP
+NP,NPL,ChatGPT Pro 500,500.0,USD,exclusive,other,13.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NP
+NZ,NZL,ChatGPT Go,14.0,NZD,inclusive,gst,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NZ
+NZ,NZL,ChatGPT Plus,40.0,NZD,inclusive,gst,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NZ
+NZ,NZL,ChatGPT Pro 100,190.0,NZD,inclusive,gst,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NZ
+NZ,NZL,ChatGPT Pro 200,400.0,NZD,inclusive,gst,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NZ
+NZ,NZL,ChatGPT Pro 500,950.0,NZD,inclusive,gst,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/NZ
+OM,OMN,ChatGPT Go,8.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/OM
+OM,OMN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/OM
+OM,OMN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/OM
+OM,OMN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/OM
+OM,OMN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/OM
+PA,PAN,ChatGPT Go,8.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PA
+PA,PAN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PA
+PA,PAN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PA
+PA,PAN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PA
+PA,PAN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PA
+PE,PER,ChatGPT Go,19.9,PEN,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PE
+PE,PER,ChatGPT Plus,79.9,PEN,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PE
+PE,PER,ChatGPT Pro 100,395.0,PEN,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PE
+PE,PER,ChatGPT Pro 200,799.9,PEN,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PE
+PE,PER,ChatGPT Pro 500,1969.9,PEN,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PE
+PH,PHL,ChatGPT Go,300.0,PHP,inclusive,vat,12.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PH
+PH,PHL,ChatGPT Plus,1100.0,PHP,inclusive,vat,12.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PH
+PH,PHL,ChatGPT Pro 100,6490.0,PHP,inclusive,vat,12.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PH
+PH,PHL,ChatGPT Pro 200,9990.0,PHP,inclusive,vat,12.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PH
+PH,PHL,ChatGPT Pro 500,32490.0,PHP,inclusive,vat,12.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PH
+PK,PAK,ChatGPT Go,1400.0,PKR,inclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PK
+PK,PAK,ChatGPT Plus,5700.0,PKR,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PK
+PK,PAK,ChatGPT Pro 100,27999.0,PKR,inclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PK
+PK,PAK,ChatGPT Pro 200,49900.0,PKR,exclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PK
+PK,PAK,ChatGPT Pro 500,139999.0,PKR,inclusive,vat,0.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PK
+PL,POL,ChatGPT Go,34.99,PLN,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PL
+PL,POL,ChatGPT Plus,99.99,PLN,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PL
+PL,POL,ChatGPT Pro 100,439.0,PLN,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PL
+PL,POL,ChatGPT Pro 200,999.99,PLN,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PL
+PL,POL,ChatGPT Pro 500,2199.0,PLN,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PL
+PR,PRI,ChatGPT Go,8.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PR
+PR,PRI,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PR
+PR,PRI,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PR
+PR,PRI,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PR
+PR,PRI,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PR
+PT,PRT,ChatGPT Go,7.99,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PT
+PT,PRT,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PT
+PT,PRT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PT
+PT,PRT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PT
+PT,PRT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PT
+PY,PRY,ChatGPT Go,6.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PY
+PY,PRY,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PY
+PY,PRY,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PY
+PY,PRY,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PY
+PY,PRY,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/PY
+QA,QAT,ChatGPT Go,29.0,QAR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/QA
+QA,QAT,ChatGPT Plus,70.0,QAR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/QA
+QA,QAT,ChatGPT Pro 100,365.0,QAR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/QA
+QA,QAT,ChatGPT Pro 200,700.0,QAR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/QA
+QA,QAT,ChatGPT Pro 500,1820.0,QAR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/QA
+RO,ROU,ChatGPT Go,29.99,RON,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RO
+RO,ROU,ChatGPT Plus,99.99,RON,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RO
+RO,ROU,ChatGPT Pro 100,520.0,RON,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RO
+RO,ROU,ChatGPT Pro 200,999.99,RON,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RO
+RO,ROU,ChatGPT Pro 500,2600.0,RON,inclusive,vat,21.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RO
+RS,SRB,ChatGPT Go,5.0,EUR,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RS
+RS,SRB,ChatGPT Plus,23.0,EUR,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RS
+RS,SRB,ChatGPT Pro 100,85.0,EUR,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RS
+RS,SRB,ChatGPT Pro 200,229.0,EUR,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RS
+RS,SRB,ChatGPT Pro 500,425.0,EUR,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RS
+RW,RWA,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RW
+RW,RWA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RW
+RW,RWA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RW
+RW,RWA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RW
+RW,RWA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/RW
+SA,SAU,ChatGPT Go,35.0,SAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SA
+SA,SAU,ChatGPT Plus,90.0,SAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SA
+SA,SAU,ChatGPT Pro 100,430.0,SAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SA
+SA,SAU,ChatGPT Pro 200,900.0,SAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SA
+SA,SAU,ChatGPT Pro 500,2150.0,SAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SA
+SE,SWE,ChatGPT Go,85.0,SEK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SE
+SE,SWE,ChatGPT Plus,249.0,SEK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SE
+SE,SWE,ChatGPT Pro 100,1120.0,SEK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SE
+SE,SWE,ChatGPT Pro 200,2495.0,SEK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SE
+SE,SWE,ChatGPT Pro 500,5599.0,SEK,inclusive,vat,25.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SE
+SG,SGP,ChatGPT Go,11.0,SGD,inclusive,gst,9.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SG
+SG,SGP,ChatGPT Plus,30.0,SGD,inclusive,gst,9.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SG
+SG,SGP,ChatGPT Pro 100,138.0,SGD,inclusive,gst,9.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SG
+SG,SGP,ChatGPT Pro 200,300.0,SGD,inclusive,gst,9.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SG
+SG,SGP,ChatGPT Pro 500,690.0,SGD,inclusive,gst,9.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SG
+SI,SVN,ChatGPT Go,8.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SI
+SI,SVN,ChatGPT Plus,23.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SI
+SI,SVN,ChatGPT Pro 100,103.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SI
+SI,SVN,ChatGPT Pro 200,229.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SI
+SI,SVN,ChatGPT Pro 500,510.0,EUR,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SI
+SK,SVK,ChatGPT Go,8.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SK
+SK,SVK,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SK
+SK,SVK,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SK
+SK,SVK,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SK
+SK,SVK,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SK
+SN,SEN,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SN
+SN,SEN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SN
+SN,SEN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SN
+SN,SEN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SN
+SN,SEN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SN
+SV,SLV,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SV
+SV,SLV,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SV
+SV,SLV,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SV
+SV,SLV,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SV
+SV,SLV,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/SV
+TG,TGO,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TG
+TG,TGO,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TG
+TG,TGO,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TG
+TG,TGO,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TG
+TG,TGO,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TG
+TH,THA,ChatGPT Go,259.0,THB,inclusive,vat,7.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TH
+TH,THA,ChatGPT Plus,699.0,THB,inclusive,vat,7.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TH
+TH,THA,ChatGPT Pro 100,3350.0,THB,inclusive,vat,7.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TH
+TH,THA,ChatGPT Pro 200,6999.0,THB,inclusive,vat,7.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TH
+TH,THA,ChatGPT Pro 500,16490.0,THB,inclusive,vat,7.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TH
+TN,TUN,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TN
+TN,TUN,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TN
+TN,TUN,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TN
+TN,TUN,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TN
+TN,TUN,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TN
+TR,TUR,ChatGPT Go,6.0,USD,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TR
+TR,TUR,ChatGPT Plus,20.0,USD,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TR
+TR,TUR,ChatGPT Pro 100,120.0,USD,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TR
+TR,TUR,ChatGPT Pro 200,200.0,USD,exclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TR
+TR,TUR,ChatGPT Pro 500,600.0,USD,inclusive,vat,20.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TR
+TT,TTO,ChatGPT Go,8.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TT
+TT,TTO,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TT
+TT,TTO,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TT
+TT,TTO,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TT
+TT,TTO,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TT
+TW,TWN,ChatGPT Go,270.0,TWD,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TW
+TW,TWN,ChatGPT Plus,690.0,TWD,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TW
+TW,TWN,ChatGPT Pro 100,3300.0,TWD,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TW
+TW,TWN,ChatGPT Pro 200,6990.0,TWD,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TW
+TW,TWN,ChatGPT Pro 500,16500.0,TWD,inclusive,vat,5.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TW
+TZ,TZA,ChatGPT Go,14500.0,TZS,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TZ
+TZ,TZA,ChatGPT Plus,49900.0,TZS,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TZ
+TZ,TZA,ChatGPT Pro 100,304900.0,TZS,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TZ
+TZ,TZA,ChatGPT Pro 200,599900.0,TZS,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TZ
+TZ,TZA,ChatGPT Pro 500,1500000.0,TZS,inclusive,vat,18.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/TZ
+UA,UKR,ChatGPT Go,7.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UA
+UA,UKR,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UA
+UA,UKR,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UA
+UA,UKR,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UA
+UA,UKR,ChatGPT Pro 500,499.17,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UA
+UG,UGA,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UG
+UG,UGA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UG
+UG,UGA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UG
+UG,UGA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UG
+UG,UGA,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UG
+US,USA,ChatGPT Go,8.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/US
+US,USA,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/US
+US,USA,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/US
+US,USA,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/US
+US,USA,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/US
+UY,URY,ChatGPT Go,7.5,USD,inclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UY
+UY,URY,ChatGPT Plus,20.0,USD,exclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UY
+UY,URY,ChatGPT Pro 100,100.0,USD,exclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UY
+UY,URY,ChatGPT Pro 200,200.0,USD,exclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UY
+UY,URY,ChatGPT Pro 500,500.0,USD,exclusive,vat,22.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UY
+UZ,UZB,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UZ
+UZ,UZB,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UZ
+UZ,UZB,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UZ
+UZ,UZB,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UZ
+UZ,UZB,ChatGPT Pro 500,500.0,USD,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/UZ
+VN,VNM,ChatGPT Go,132000.0,VND,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/VN
+VN,VNM,ChatGPT Plus,522500.0,VND,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/VN
+VN,VNM,ChatGPT Pro 100,2849000.0,VND,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/VN
+VN,VNM,ChatGPT Pro 200,5225000.0,VND,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/VN
+VN,VNM,ChatGPT Pro 500,14199000.0,VND,inclusive,vat,10.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/VN
+XK,KOS,ChatGPT Go,7.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/XK
+XK,KOS,ChatGPT Plus,23.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/XK
+XK,KOS,ChatGPT Pro 100,85.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/XK
+XK,KOS,ChatGPT Pro 200,229.0,EUR,inclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/XK
+XK,KOS,ChatGPT Pro 500,425.0,EUR,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/XK
+ZA,ZAF,ChatGPT Go,149.0,ZAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZA
+ZA,ZAF,ChatGPT Plus,399.0,ZAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZA
+ZA,ZAF,ChatGPT Pro 100,1839.0,ZAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZA
+ZA,ZAF,ChatGPT Pro 200,3999.99,ZAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZA
+ZA,ZAF,ChatGPT Pro 500,9199.0,ZAR,inclusive,vat,15.0,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZA
+ZM,ZMB,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZM
+ZM,ZMB,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZM
+ZM,ZMB,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZM
+ZM,ZMB,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZM
+ZM,ZMB,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZM
+ZW,ZWE,ChatGPT Go,5.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZW
+ZW,ZWE,ChatGPT Plus,20.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZW
+ZW,ZWE,ChatGPT Pro 100,100.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZW
+ZW,ZWE,ChatGPT Pro 200,200.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZW
+ZW,ZWE,ChatGPT Pro 500,500.0,USD,exclusive,other,,https://chatgpt.com/backend-anon/checkout_pricing_config/configs/ZW
