@@ -1,0 +1,661 @@
+iso3,plan,usd_incl_tax,tax_flag,tax_type,tax_percent,gdp_pc_year,pct_of_monthly_gdp_pc,above_2pct
+AND,ChatGPT Go,7.4899,exclusive,other,,2025,0.1630,0
+AND,ChatGPT Plus,24.6096,inclusive,other,,2025,0.5355,0
+AND,ChatGPT Pro 100,90.9484,inclusive,other,,2025,1.9791,0
+AND,ChatGPT Pro 200,245.0257,inclusive,other,,2025,5.3320,1
+AND,ChatGPT Pro 500,454.7419,exclusive,other,,2025,9.8957,1
+ARE,ChatGPT Go,8.1688,inclusive,vat,5.0,2025,0.1837,0
+ARE,ChatGPT Plus,21.7835,inclusive,vat,5.0,2025,0.4898,0
+ARE,ChatGPT Pro 100,104.8332,inclusive,vat,5.0,2025,2.3574,1
+ARE,ChatGPT Pro 200,217.8353,inclusive,vat,5.0,2025,4.8984,1
+ARE,ChatGPT Pro 500,522.8046,inclusive,vat,5.0,2025,11.7561,1
+ALB,ChatGPT Go,7.0000,inclusive,other,,2025,0.6469,0
+ALB,ChatGPT Plus,20.0000,exclusive,other,,2025,1.8482,0
+ALB,ChatGPT Pro 100,100.0000,exclusive,other,,2025,9.2409,1
+ALB,ChatGPT Pro 200,200.0000,exclusive,other,,2025,18.4818,1
+ALB,ChatGPT Pro 500,500.0000,exclusive,other,,2025,46.2046,1
+ARM,ChatGPT Go,7.0000,inclusive,other,,2025,0.8846,0
+ARM,ChatGPT Plus,20.0000,exclusive,other,,2025,2.5275,1
+ARM,ChatGPT Pro 100,100.0000,exclusive,other,,2025,12.6377,1
+ARM,ChatGPT Pro 200,200.0000,exclusive,other,,2025,25.2754,1
+ARM,ChatGPT Pro 500,500.0000,exclusive,other,,2025,63.1884,1
+AGO,ChatGPT Go,5.0000,exclusive,other,,2025,1.9315,0
+AGO,ChatGPT Plus,20.0000,exclusive,other,,2025,7.7260,1
+AGO,ChatGPT Pro 100,100.0000,exclusive,other,,2025,38.6299,1
+AGO,ChatGPT Pro 200,200.0000,exclusive,other,,2025,77.2599,1
+AGO,ChatGPT Pro 500,500.0000,exclusive,other,,2025,193.1496,1
+ARG,ChatGPT Go,6.0000,exclusive,other,,2025,0.4818,0
+ARG,ChatGPT Plus,20.0000,exclusive,other,,2025,1.6060,0
+ARG,ChatGPT Pro 100,100.0000,exclusive,other,,2025,8.0299,1
+ARG,ChatGPT Pro 200,200.0000,exclusive,other,,2025,16.0599,1
+ARG,ChatGPT Pro 500,500.0000,exclusive,other,,2025,40.1497,1
+AUT,ChatGPT Go,8.5491,inclusive,vat,20.0,2025,0.1613,0
+AUT,ChatGPT Plus,24.6096,inclusive,vat,20.0,2025,0.4643,0
+AUT,ChatGPT Pro 100,110.2080,inclusive,vat,20.0,2025,2.0793,1
+AUT,ChatGPT Pro 200,245.0257,inclusive,vat,20.0,2025,4.6230,1
+AUT,ChatGPT Pro 500,545.6903,inclusive,vat,20.0,2025,10.2958,1
+AUS,ChatGPT Go,8.4768,inclusive,gst,10.0,2025,0.1556,0
+AUS,ChatGPT Plus,19.5618,inclusive,gst,10.0,2025,0.3591,0
+AUS,ChatGPT Pro 100,101.0694,inclusive,gst,10.0,2025,1.8554,0
+AUS,ChatGPT Pro 200,195.6183,inclusive,gst,10.0,2025,3.5910,1
+AUS,ChatGPT Pro 500,502.0869,inclusive,gst,10.0,2025,9.2170,1
+AZE,ChatGPT Go,6.0000,inclusive,other,,2025,0.9712,0
+AZE,ChatGPT Plus,20.0000,exclusive,other,,2025,3.2375,1
+AZE,ChatGPT Pro 100,100.0000,exclusive,other,,2025,16.1874,1
+AZE,ChatGPT Pro 200,200.0000,exclusive,other,,2025,32.3748,1
+AZE,ChatGPT Pro 500,500.0000,exclusive,other,,2025,80.9371,1
+BIH,ChatGPT Go,6.0000,inclusive,other,,2025,0.6747,0
+BIH,ChatGPT Plus,20.0000,exclusive,other,,2025,2.2490,1
+BIH,ChatGPT Pro 100,100.0000,exclusive,other,,2025,11.2448,1
+BIH,ChatGPT Pro 200,200.0000,exclusive,other,,2025,22.4895,1
+BIH,ChatGPT Pro 500,500.0000,exclusive,other,,2025,56.2238,1
+BGD,ChatGPT Go,5.7500,exclusive,other,15.0,2025,2.6566,1
+BGD,ChatGPT Plus,23.0000,exclusive,other,15.0,2025,10.6262,1
+BGD,ChatGPT Pro 100,115.0000,exclusive,other,15.0,2025,53.1312,1
+BGD,ChatGPT Pro 200,230.0000,exclusive,other,15.0,2025,106.2624,1
+BGD,ChatGPT Pro 500,500.0000,inclusive,other,15.0,2025,231.0053,1
+BEL,ChatGPT Go,8.5598,inclusive,vat,21.0,2025,0.1688,0
+BEL,ChatGPT Plus,24.6096,inclusive,vat,21.0,2025,0.4852,0
+BEL,ChatGPT Pro 100,110.2080,inclusive,vat,21.0,2025,2.1729,1
+BEL,ChatGPT Pro 200,245.0257,inclusive,vat,21.0,2025,4.8309,1
+BEL,ChatGPT Pro 500,545.6903,inclusive,vat,21.0,2025,10.7588,1
+BFA,ChatGPT Go,5.0000,exclusive,other,,2025,5.2284,1
+BFA,ChatGPT Plus,20.0000,exclusive,other,,2025,20.9137,1
+BFA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,104.5687,1
+BFA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,209.1373,1
+BFA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,522.8433,1
+BGR,ChatGPT Go,6.9549,inclusive,vat,20.0,2025,0.4085,0
+BGR,ChatGPT Plus,24.6096,inclusive,vat,20.0,2025,1.4454,0
+BGR,ChatGPT Pro 100,110.2080,inclusive,vat,20.0,2025,6.4731,1
+BGR,ChatGPT Pro 200,245.0257,inclusive,vat,20.0,2025,14.3916,1
+BGR,ChatGPT Pro 500,545.6903,inclusive,vat,20.0,2025,32.0513,1
+BHR,ChatGPT Go,7.2500,inclusive,other,,2025,0.2849,0
+BHR,ChatGPT Plus,20.0000,exclusive,other,,2025,0.7858,0
+BHR,ChatGPT Pro 100,100.0000,exclusive,other,,2025,3.9291,1
+BHR,ChatGPT Pro 200,200.0000,exclusive,other,,2025,7.8582,1
+BHR,ChatGPT Pro 500,500.0000,inclusive,other,,2025,19.6455,1
+BEN,ChatGPT Go,5.0000,exclusive,other,,2025,3.0557,1
+BEN,ChatGPT Plus,20.0000,exclusive,other,,2025,12.2229,1
+BEN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,61.1143,1
+BEN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,122.2286,1
+BEN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,305.5714,1
+BOL,ChatGPT Go,5.0000,exclusive,other,,2025,1.1655,0
+BOL,ChatGPT Plus,20.0000,exclusive,other,,2025,4.6622,1
+BOL,ChatGPT Pro 100,100.0000,exclusive,other,,2025,23.3109,1
+BOL,ChatGPT Pro 200,200.0000,exclusive,other,,2025,46.6218,1
+BOL,ChatGPT Pro 500,500.0000,exclusive,other,,2025,116.5544,1
+BRA,ChatGPT Go,7.0802,exclusive,vat,0.0,2025,0.7931,0
+BRA,ChatGPT Plus,17.6871,exclusive,vat,0.0,2025,1.9811,0
+BRA,ChatGPT Pro 100,92.9503,inclusive,vat,0.0,2025,10.4114,1
+BRA,ChatGPT Pro 200,177.0304,exclusive,vat,0.0,2025,19.8293,1
+BRA,ChatGPT Pro 500,460.3251,exclusive,vat,0.0,2025,51.5612,1
+BWA,ChatGPT Go,6.0000,exclusive,other,,2025,0.9258,0
+BWA,ChatGPT Plus,20.0000,exclusive,other,,2025,3.0859,1
+BWA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,15.4297,1
+BWA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,30.8593,1
+BWA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,77.1483,1
+CAN,ChatGPT Go,7.6662,exclusive,other,,2025,0.1651,0
+CAN,ChatGPT Plus,17.4233,exclusive,other,,2025,0.3752,0
+CAN,ChatGPT Pro 100,94.7826,exclusive,other,,2025,2.0410,1
+CAN,ChatGPT Pro 200,174.2328,exclusive,other,,2025,3.7518,1
+CAN,ChatGPT Pro 500,473.9132,exclusive,other,,2025,10.2048,1
+COD,ChatGPT Go,5.0000,exclusive,other,,2025,7.2926,1
+COD,ChatGPT Plus,20.0000,exclusive,other,,2025,29.1703,1
+COD,ChatGPT Pro 100,100.0000,exclusive,other,,2025,145.8513,1
+COD,ChatGPT Pro 200,200.0000,exclusive,other,,2025,291.7026,1
+COD,ChatGPT Pro 500,500.0000,exclusive,other,,2025,729.2565,1
+COG,ChatGPT Go,5.0000,exclusive,other,,2025,2.3859,1
+COG,ChatGPT Plus,20.0000,exclusive,other,,2025,9.5438,1
+COG,ChatGPT Pro 100,100.0000,exclusive,other,,2025,47.7188,1
+COG,ChatGPT Pro 200,200.0000,exclusive,other,,2025,95.4375,1
+COG,ChatGPT Pro 500,500.0000,exclusive,other,,2025,238.5938,1
+CHE,ChatGPT Go,8.1051,inclusive,vat,8.1,2025,0.0847,0
+CHE,ChatGPT Plus,23.1575,inclusive,vat,8.1,2025,0.2420,0
+CHE,ChatGPT Pro 100,96.1037,inclusive,vat,8.1,2025,1.0043,0
+CHE,ChatGPT Pro 200,231.5753,inclusive,vat,8.1,2025,2.4200,1
+CHE,ChatGPT Pro 500,480.5187,inclusive,vat,8.1,2025,5.0216,1
+CIV,ChatGPT Go,5.0000,exclusive,other,,2025,1.9671,0
+CIV,ChatGPT Plus,20.0000,exclusive,other,,2025,7.8686,1
+CIV,ChatGPT Pro 100,100.0000,exclusive,other,,2025,39.3429,1
+CIV,ChatGPT Pro 200,200.0000,exclusive,other,,2025,78.6859,1
+CIV,ChatGPT Pro 500,500.0000,exclusive,other,,2025,196.7147,1
+CHL,ChatGPT Go,7.8795,inclusive,vat,19.0,2025,0.5255,0
+CHL,ChatGPT Plus,19.7135,inclusive,vat,19.0,2025,1.3146,0
+CHL,ChatGPT Pro 100,101.5655,inclusive,vat,19.0,2025,6.7731,1
+CHL,ChatGPT Pro 200,197.2238,inclusive,vat,19.0,2025,13.1522,1
+CHL,ChatGPT Pro 500,502.9359,inclusive,vat,19.0,2025,33.5391,1
+CMR,ChatGPT Go,5.0000,exclusive,other,,2025,3.0262,1
+CMR,ChatGPT Plus,20.0000,exclusive,other,,2025,12.1049,1
+CMR,ChatGPT Pro 100,100.0000,exclusive,other,,2025,60.5244,1
+CMR,ChatGPT Pro 200,200.0000,exclusive,other,,2025,121.0487,1
+CMR,ChatGPT Pro 500,500.0000,exclusive,other,,2025,302.6218,1
+COL,ChatGPT Go,6.0972,exclusive,vat,0.0,2025,0.8552,0
+COL,ChatGPT Plus,29.1439,exclusive,vat,0.0,2025,4.0876,1
+COL,ChatGPT Pro 100,106.4526,inclusive,vat,0.0,2025,14.9307,1
+COL,ChatGPT Pro 200,291.7016,exclusive,vat,0.0,2025,40.9131,1
+COL,ChatGPT Pro 500,530.9209,exclusive,vat,0.0,2025,74.4653,1
+CRI,ChatGPT Go,6.0000,exclusive,other,,2025,0.3605,0
+CRI,ChatGPT Plus,20.0000,exclusive,other,,2025,1.2018,0
+CRI,ChatGPT Pro 100,100.0000,exclusive,other,,2025,6.0090,1
+CRI,ChatGPT Pro 200,200.0000,exclusive,other,,2025,12.0180,1
+CRI,ChatGPT Pro 500,500.0000,exclusive,other,,2025,30.0449,1
+CYP,ChatGPT Go,8.5598,inclusive,vat,19.0,2025,0.2341,0
+CYP,ChatGPT Plus,24.6096,inclusive,vat,19.0,2025,0.6730,0
+CYP,ChatGPT Pro 100,110.2080,inclusive,vat,19.0,2025,3.0139,1
+CYP,ChatGPT Pro 200,245.0257,inclusive,vat,19.0,2025,6.7009,1
+CYP,ChatGPT Pro 500,545.6903,inclusive,vat,19.0,2025,14.9233,1
+CZE,ChatGPT Go,8.7456,inclusive,vat,21.0,2025,0.2929,0
+CZE,ChatGPT Plus,21.8203,inclusive,vat,21.0,2025,0.7307,0
+CZE,ChatGPT Pro 100,108.8827,inclusive,vat,21.0,2025,3.6464,1
+CZE,ChatGPT Pro 200,218.2028,inclusive,vat,21.0,2025,7.3074,1
+CZE,ChatGPT Pro 500,541.7901,inclusive,vat,21.0,2025,18.1441,1
+DEU,ChatGPT Go,8.5598,inclusive,vat,19.0,2025,0.1676,0
+DEU,ChatGPT Plus,24.6096,inclusive,vat,19.0,2025,0.4819,0
+DEU,ChatGPT Pro 100,110.2080,inclusive,vat,19.0,2025,2.1580,1
+DEU,ChatGPT Pro 200,245.0257,inclusive,vat,19.0,2025,4.7979,1
+DEU,ChatGPT Pro 500,545.6903,inclusive,vat,19.0,2025,10.6853,1
+DNK,ChatGPT Go,9.1635,inclusive,vat,25.0,2025,0.1403,0
+DNK,ChatGPT Plus,25.6293,inclusive,vat,25.0,2025,0.3924,0
+DNK,ChatGPT Pro 100,112.9693,inclusive,vat,25.0,2025,1.7297,0
+DNK,ChatGPT Pro 200,257.5814,inclusive,vat,25.0,2025,3.9440,1
+DNK,ChatGPT Pro 500,558.2602,inclusive,vat,25.0,2025,8.5479,1
+DOM,ChatGPT Go,6.0000,exclusive,other,,2025,0.6510,0
+DOM,ChatGPT Plus,20.0000,exclusive,other,,2025,2.1701,1
+DOM,ChatGPT Pro 100,100.0000,exclusive,other,,2025,10.8507,1
+DOM,ChatGPT Pro 200,200.0000,exclusive,other,,2025,21.7014,1
+DOM,ChatGPT Pro 500,500.0000,exclusive,other,,2025,54.2534,1
+DZA,ChatGPT Go,5.0000,exclusive,other,,2025,0.9916,0
+DZA,ChatGPT Plus,20.0000,exclusive,other,,2025,3.9663,1
+DZA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,19.8314,1
+DZA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,39.6628,1
+DZA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,99.1571,1
+ECU,ChatGPT Go,6.0000,exclusive,other,,2025,1.0105,0
+ECU,ChatGPT Plus,20.0000,exclusive,other,,2025,3.3683,1
+ECU,ChatGPT Pro 100,100.0000,exclusive,other,,2025,16.8415,1
+ECU,ChatGPT Pro 200,200.0000,exclusive,other,,2025,33.6829,1
+ECU,ChatGPT Pro 500,500.0000,exclusive,other,,2025,84.2073,1
+EST,ChatGPT Go,8.5598,inclusive,vat,24.0,2025,0.2964,0
+EST,ChatGPT Plus,24.6096,inclusive,vat,24.0,2025,0.8521,0
+EST,ChatGPT Pro 100,110.2080,inclusive,vat,24.0,2025,3.8161,1
+EST,ChatGPT Pro 200,245.0257,inclusive,vat,24.0,2025,8.4844,1
+EST,ChatGPT Pro 500,545.6903,inclusive,vat,24.0,2025,18.8953,1
+EGY,ChatGPT Go,4.0833,inclusive,vat,14.0,2025,1.5879,0
+EGY,ChatGPT Plus,18.5605,inclusive,vat,14.0,2025,7.2177,1
+EGY,ChatGPT Pro 100,100.2275,inclusive,vat,14.0,2025,38.9762,1
+EGY,ChatGPT Pro 200,185.6064,inclusive,vat,14.0,2025,72.1781,1
+EGY,ChatGPT Pro 500,501.1377,inclusive,vat,14.0,2025,194.8810,1
+ESP,ChatGPT Go,8.5598,inclusive,vat,21.0,2025,0.2655,0
+ESP,ChatGPT Plus,24.6096,inclusive,vat,21.0,2025,0.7633,0
+ESP,ChatGPT Pro 100,110.2080,inclusive,vat,21.0,2025,3.4182,1
+ESP,ChatGPT Pro 200,245.0257,inclusive,vat,21.0,2025,7.5997,1
+ESP,ChatGPT Pro 500,545.6903,inclusive,vat,21.0,2025,16.9252,1
+ETH,ChatGPT Go,5.0000,exclusive,other,,2025,6.4327,1
+ETH,ChatGPT Plus,20.0000,exclusive,other,,2025,25.7309,1
+ETH,ChatGPT Pro 100,100.0000,exclusive,other,,2025,128.6547,1
+ETH,ChatGPT Pro 200,200.0000,exclusive,other,,2025,257.3094,1
+ETH,ChatGPT Pro 500,500.0000,exclusive,other,,2025,643.2734,1
+FIN,ChatGPT Go,8.5598,inclusive,vat,25.5,2025,0.1821,0
+FIN,ChatGPT Plus,24.6096,inclusive,vat,25.5,2025,0.5235,0
+FIN,ChatGPT Pro 100,110.2080,inclusive,vat,25.5,2025,2.3444,1
+FIN,ChatGPT Pro 200,245.0257,inclusive,vat,25.5,2025,5.2123,1
+FIN,ChatGPT Pro 500,545.6903,inclusive,vat,25.5,2025,11.6081,1
+FRA,ChatGPT Go,8.5598,inclusive,vat,20.0,2025,0.2097,0
+FRA,ChatGPT Plus,24.6096,inclusive,vat,20.0,2025,0.6029,0
+FRA,ChatGPT Pro 100,110.2080,inclusive,vat,20.0,2025,2.6998,1
+FRA,ChatGPT Pro 200,245.0257,inclusive,vat,20.0,2025,6.0025,1
+FRA,ChatGPT Pro 500,545.6903,inclusive,vat,20.0,2025,13.3679,1
+GBR,ChatGPT Go,8.9522,inclusive,vat,20.0,2025,0.1862,0
+GBR,ChatGPT Plus,25.5777,inclusive,vat,20.0,2025,0.5321,0
+GBR,ChatGPT Pro 100,113.8208,inclusive,vat,20.0,2025,2.3680,1
+GBR,ChatGPT Pro 200,255.7770,inclusive,vat,20.0,2025,5.3214,1
+GBR,ChatGPT Pro 500,569.1039,inclusive,vat,20.0,2025,11.8401,1
+GEO,ChatGPT Go,7.0000,inclusive,other,,2025,0.8362,0
+GEO,ChatGPT Plus,20.0000,exclusive,other,,2025,2.3891,1
+GEO,ChatGPT Pro 100,100.0000,exclusive,other,,2025,11.9457,1
+GEO,ChatGPT Pro 200,200.0000,exclusive,other,,2025,23.8913,1
+GEO,ChatGPT Pro 500,500.0000,exclusive,other,,2025,59.7284,1
+GHA,ChatGPT Go,5.0000,exclusive,other,,2025,1.8421,0
+GHA,ChatGPT Plus,20.0000,exclusive,other,,2025,7.3684,1
+GHA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,36.8419,1
+GHA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,73.6838,1
+GHA,ChatGPT Pro 500,500.0000,inclusive,other,,2025,184.2096,1
+GIN,ChatGPT Go,5.0000,exclusive,other,,2025,2.1342,1
+GIN,ChatGPT Plus,20.0000,exclusive,other,,2025,8.5367,1
+GIN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,42.6836,1
+GIN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,85.3673,1
+GIN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,213.4182,1
+GRC,ChatGPT Go,8.5598,inclusive,vat,24.0,2025,0.3795,0
+GRC,ChatGPT Plus,24.6096,inclusive,vat,24.0,2025,1.0912,0
+GRC,ChatGPT Pro 100,110.2080,inclusive,vat,24.0,2025,4.8866,1
+GRC,ChatGPT Pro 200,245.0257,inclusive,vat,24.0,2025,10.8644,1
+GRC,ChatGPT Pro 500,545.6796,inclusive,vat,24.0,2025,24.1954,1
+GTM,ChatGPT Go,6.0000,exclusive,other,,2025,1.0912,0
+GTM,ChatGPT Plus,20.0000,exclusive,other,,2025,3.6374,1
+GTM,ChatGPT Pro 100,100.0000,exclusive,other,,2025,18.1868,1
+GTM,ChatGPT Pro 200,200.0000,exclusive,other,,2025,36.3737,1
+GTM,ChatGPT Pro 500,500.0000,exclusive,other,,2025,90.9342,1
+HND,ChatGPT Go,5.0000,exclusive,other,,2025,1.6675,0
+HND,ChatGPT Plus,20.0000,exclusive,other,,2025,6.6700,1
+HND,ChatGPT Pro 100,100.0000,exclusive,other,,2025,33.3499,1
+HND,ChatGPT Pro 200,200.0000,exclusive,other,,2025,66.6997,1
+HND,ChatGPT Pro 500,500.0000,exclusive,other,,2025,166.7494,1
+HRV,ChatGPT Go,8.5598,inclusive,vat,25.0,2025,0.3746,0
+HRV,ChatGPT Plus,24.6096,inclusive,vat,25.0,2025,1.0770,0
+HRV,ChatGPT Pro 100,110.2080,inclusive,vat,25.0,2025,4.8233,1
+HRV,ChatGPT Pro 200,245.0257,inclusive,vat,25.0,2025,10.7237,1
+HRV,ChatGPT Pro 500,545.6903,inclusive,vat,25.0,2025,23.8824,1
+HTI,ChatGPT Go,5.0000,exclusive,other,,2025,2.2270,1
+HTI,ChatGPT Plus,20.0000,exclusive,other,,2025,8.9081,1
+HTI,ChatGPT Pro 100,100.0000,exclusive,other,,2025,44.5403,1
+HTI,ChatGPT Pro 200,200.0000,exclusive,other,,2025,89.0806,1
+HTI,ChatGPT Pro 500,500.0000,exclusive,other,,2025,222.7015,1
+HUN,ChatGPT Go,8.7431,inclusive,vat,27.0,2025,0.4050,0
+HUN,ChatGPT Plus,26.2876,inclusive,vat,27.0,2025,1.2176,0
+HUN,ChatGPT Pro 100,118.3967,inclusive,vat,27.0,2025,5.4838,1
+HUN,ChatGPT Pro 200,263.1395,inclusive,vat,27.0,2025,12.1879,1
+HUN,ChatGPT Pro 500,584.7902,inclusive,vat,27.0,2025,27.0859,1
+IDN,ChatGPT Go,4.0693,inclusive,vat,11.0,2025,0.9651,0
+IDN,ChatGPT Plus,18.9356,inclusive,vat,11.0,2025,4.4910,1
+IDN,ChatGPT Pro 100,102.4911,inclusive,vat,11.0,2025,24.3080,1
+IDN,ChatGPT Pro 200,189.8445,inclusive,vat,11.0,2025,45.0257,1
+IDN,ChatGPT Pro 500,509.9595,inclusive,vat,11.0,2025,120.9479,1
+IRL,ChatGPT Go,8.5598,inclusive,vat,23.0,2025,0.0826,0
+IRL,ChatGPT Plus,24.6096,inclusive,vat,23.0,2025,0.2375,0
+IRL,ChatGPT Pro 100,110.2080,inclusive,vat,23.0,2025,1.0637,0
+IRL,ChatGPT Pro 200,245.0257,inclusive,vat,23.0,2025,2.3650,1
+IRL,ChatGPT Pro 500,545.6903,inclusive,vat,23.0,2025,5.2669,1
+ISR,ChatGPT Go,7.5817,inclusive,other,,2025,0.1494,0
+ISR,ChatGPT Plus,21.2289,inclusive,other,,2025,0.4182,0
+ISR,ChatGPT Pro 100,94.0136,inclusive,other,,2025,1.8521,0
+ISR,ChatGPT Pro 200,212.2887,inclusive,other,,2025,4.1822,1
+ISR,ChatGPT Pro 500,470.0678,inclusive,other,,2025,9.2607,1
+IND,ChatGPT Go,4.2928,inclusive,gst,18.0,2025,1.9291,0
+IND,ChatGPT Plus,21.5070,inclusive,gst,18.0,2025,9.6650,1
+IND,ChatGPT Pro 100,115.1093,inclusive,gst,18.0,2025,51.7286,1
+IND,ChatGPT Pro 200,214.1017,inclusive,gst,18.0,2025,96.2146,1
+IND,ChatGPT Pro 500,569.1448,inclusive,gst,18.0,2025,255.7665,1
+IRQ,ChatGPT Go,5.0000,inclusive,other,,2025,1.2308,0
+IRQ,ChatGPT Plus,20.0000,exclusive,other,,2025,4.9231,1
+IRQ,ChatGPT Pro 100,100.0000,exclusive,other,,2025,24.6155,1
+IRQ,ChatGPT Pro 200,200.0000,exclusive,other,,2025,49.2310,1
+IRQ,ChatGPT Pro 500,500.0000,exclusive,other,,2025,123.0775,1
+ISL,ChatGPT Go,8.5598,inclusive,vat,24.0,2025,0.1046,0
+ISL,ChatGPT Plus,24.6096,inclusive,vat,24.0,2025,0.3008,0
+ISL,ChatGPT Pro 100,110.2080,inclusive,vat,24.0,2025,1.3472,0
+ISL,ChatGPT Pro 200,245.0257,inclusive,vat,24.0,2025,2.9952,1
+ISL,ChatGPT Pro 500,551.0402,inclusive,vat,24.0,2025,6.7359,1
+ITA,ChatGPT Go,8.5598,inclusive,vat,22.0,2025,0.2366,0
+ITA,ChatGPT Plus,24.6096,inclusive,vat,22.0,2025,0.6801,0
+ITA,ChatGPT Pro 100,110.2080,inclusive,vat,22.0,2025,3.0457,1
+ITA,ChatGPT Pro 200,245.0257,inclusive,vat,22.0,2025,6.7715,1
+ITA,ChatGPT Pro 500,545.6903,inclusive,vat,22.0,2025,15.0807,1
+JAM,ChatGPT Go,6.0000,inclusive,other,,2025,0.8997,0
+JAM,ChatGPT Plus,20.0000,exclusive,other,,2025,2.9989,1
+JAM,ChatGPT Pro 100,100.0000,exclusive,other,,2025,14.9945,1
+JAM,ChatGPT Pro 200,200.0000,exclusive,other,,2025,29.9891,1
+JAM,ChatGPT Pro 500,500.0000,exclusive,other,,2025,74.9726,1
+JOR,ChatGPT Go,5.0000,inclusive,other,,2025,1.1220,0
+JOR,ChatGPT Plus,20.0000,exclusive,other,,2025,4.4878,1
+JOR,ChatGPT Pro 100,100.0000,exclusive,other,,2025,22.4392,1
+JOR,ChatGPT Pro 200,200.0000,exclusive,other,,2025,44.8785,1
+JOR,ChatGPT Pro 500,500.0000,exclusive,other,,2025,112.1961,1
+JPN,ChatGPT Go,8.6476,inclusive,jct,10.0,2025,0.2886,0
+JPN,ChatGPT Plus,18.5306,inclusive,jct,10.0,2025,0.6185,0
+JPN,ChatGPT Pro 100,103.7715,inclusive,jct,10.0,2025,3.4638,1
+JPN,ChatGPT Pro 200,185.3063,inclusive,jct,10.0,2025,6.1853,1
+JPN,ChatGPT Pro 500,518.8577,inclusive,jct,10.0,2025,17.3188,1
+KEN,ChatGPT Go,5.0000,exclusive,other,,2025,2.5393,1
+KEN,ChatGPT Plus,20.0000,exclusive,other,,2025,10.1572,1
+KEN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,50.7859,1
+KEN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,101.5718,1
+KEN,ChatGPT Pro 500,500.0000,inclusive,other,,2025,253.9295,1
+KGZ,ChatGPT Go,5.0000,exclusive,other,,2025,1.9474,0
+KGZ,ChatGPT Plus,20.0000,exclusive,other,,2025,7.7898,1
+KGZ,ChatGPT Pro 100,100.0000,exclusive,other,,2025,38.9488,1
+KGZ,ChatGPT Pro 200,200.0000,exclusive,other,,2025,77.8976,1
+KGZ,ChatGPT Pro 500,500.0000,inclusive,other,,2025,194.7439,1
+KHM,ChatGPT Go,5.5000,exclusive,other,10.0,2025,2.2977,1
+KHM,ChatGPT Plus,22.0000,exclusive,other,10.0,2025,9.1908,1
+KHM,ChatGPT Pro 100,110.0000,exclusive,other,10.0,2025,45.9541,1
+KHM,ChatGPT Pro 200,220.0000,exclusive,other,10.0,2025,91.9083,1
+KHM,ChatGPT Pro 500,500.0000,inclusive,other,10.0,2025,208.8824,1
+KOR,ChatGPT Go,9.7350,inclusive,vat,10.0,2025,0.3209,0
+KOR,ChatGPT Plus,21.7165,inclusive,vat,10.0,2025,0.7158,0
+KOR,ChatGPT Pro 100,119.0661,inclusive,vat,10.0,2025,3.9244,1
+KOR,ChatGPT Pro 200,223.9042,inclusive,vat,10.0,2025,7.3798,1
+KOR,ChatGPT Pro 500,591.5863,inclusive,vat,10.0,2025,19.4984,1
+KWT,ChatGPT Go,8.0000,inclusive,other,,2025,0.2971,0
+KWT,ChatGPT Plus,20.0000,exclusive,other,,2025,0.7428,0
+KWT,ChatGPT Pro 100,100.0000,exclusive,other,,2025,3.7138,1
+KWT,ChatGPT Pro 200,200.0000,exclusive,other,,2025,7.4275,1
+KWT,ChatGPT Pro 500,500.0000,exclusive,other,,2025,18.5688,1
+KAZ,ChatGPT Go,7.3768,inclusive,vat,16.0,2025,0.6023,0
+KAZ,ChatGPT Plus,21.7386,inclusive,vat,16.0,2025,1.7750,0
+KAZ,ChatGPT Pro 100,119.6603,inclusive,vat,16.0,2025,9.7705,1
+KAZ,ChatGPT Pro 200,217.5820,inclusive,vat,16.0,2025,17.7661,1
+KAZ,ChatGPT Pro 500,598.3886,inclusive,vat,16.0,2025,48.8597,1
+LBN,ChatGPT Go,6.0000,inclusive,other,,2025,1.1420,0
+LBN,ChatGPT Plus,20.0000,exclusive,other,,2025,3.8067,1
+LBN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,19.0337,1
+LBN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,38.0673,1
+LBN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,95.1683,1
+LKA,ChatGPT Go,5.0000,exclusive,other,0.0,2025,1.1995,0
+LKA,ChatGPT Plus,20.0000,exclusive,other,0.0,2025,4.7980,1
+LKA,ChatGPT Pro 100,100.0000,exclusive,other,0.0,2025,23.9900,1
+LKA,ChatGPT Pro 200,200.0000,exclusive,other,0.0,2025,47.9800,1
+LKA,ChatGPT Pro 500,500.0000,exclusive,other,0.0,2025,119.9501,1
+LTU,ChatGPT Go,8.5598,inclusive,vat,21.0,2025,0.3086,0
+LTU,ChatGPT Plus,24.6096,inclusive,vat,21.0,2025,0.8871,0
+LTU,ChatGPT Pro 100,110.2080,inclusive,vat,21.0,2025,3.9728,1
+LTU,ChatGPT Pro 200,245.0257,inclusive,vat,21.0,2025,8.8327,1
+LTU,ChatGPT Pro 500,545.6903,inclusive,vat,21.0,2025,19.6712,1
+LUX,ChatGPT Go,8.5598,inclusive,vat,17.0,2025,0.0697,0
+LUX,ChatGPT Plus,24.6096,inclusive,vat,17.0,2025,0.2004,0
+LUX,ChatGPT Pro 100,110.2080,inclusive,vat,17.0,2025,0.8975,0
+LUX,ChatGPT Pro 200,245.0257,inclusive,vat,17.0,2025,1.9953,0
+LUX,ChatGPT Pro 500,545.6903,inclusive,vat,17.0,2025,4.4437,1
+LVA,ChatGPT Go,8.5598,inclusive,vat,21.0,2025,0.3858,0
+LVA,ChatGPT Plus,24.6096,inclusive,vat,21.0,2025,1.1092,0
+LVA,ChatGPT Pro 100,110.2080,inclusive,vat,21.0,2025,4.9675,1
+LVA,ChatGPT Pro 200,245.0257,inclusive,vat,21.0,2025,11.0442,1
+LVA,ChatGPT Pro 500,545.6903,inclusive,vat,21.0,2025,24.5962,1
+LBY,ChatGPT Go,5.5000,exclusive,other,,2025,1.1049,0
+LBY,ChatGPT Plus,20.0000,exclusive,other,,2025,4.0177,1
+LBY,ChatGPT Pro 100,100.0000,exclusive,other,,2025,20.0887,1
+LBY,ChatGPT Pro 200,200.0000,exclusive,other,,2025,40.1773,1
+LBY,ChatGPT Pro 500,500.0000,exclusive,other,,2025,100.4434,1
+MAR,ChatGPT Go,5.5000,exclusive,other,,2025,1.4003,0
+MAR,ChatGPT Plus,20.0000,exclusive,other,,2025,5.0918,1
+MAR,ChatGPT Pro 100,100.0000,exclusive,other,,2025,25.4592,1
+MAR,ChatGPT Pro 200,200.0000,exclusive,other,,2025,50.9184,1
+MAR,ChatGPT Pro 500,500.0000,inclusive,other,,2025,127.2960,1
+MDA,ChatGPT Go,7.0000,inclusive,other,,2025,0.9811,0
+MDA,ChatGPT Plus,20.0000,exclusive,other,,2025,2.8032,1
+MDA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,14.0161,1
+MDA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,28.0322,1
+MDA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,70.0805,1
+MNE,ChatGPT Go,7.4899,exclusive,other,,2025,0.5994,0
+MNE,ChatGPT Plus,24.6096,inclusive,other,,2025,1.9694,0
+MNE,ChatGPT Pro 100,90.9484,exclusive,other,,2025,7.2781,1
+MNE,ChatGPT Pro 200,245.0257,inclusive,other,,2025,19.6080,1
+MNE,ChatGPT Pro 500,454.7419,exclusive,other,,2025,36.3904,1
+MDG,ChatGPT Go,5.0000,exclusive,other,,2025,10.0850,1
+MDG,ChatGPT Plus,20.0000,exclusive,other,,2025,40.3401,1
+MDG,ChatGPT Pro 100,100.0000,exclusive,other,,2025,201.7003,1
+MDG,ChatGPT Pro 200,200.0000,exclusive,other,,2025,403.4005,1
+MDG,ChatGPT Pro 500,500.0000,exclusive,other,,2025,1008.5014,1
+MKD,ChatGPT Go,6.0000,inclusive,other,,2025,0.6482,0
+MKD,ChatGPT Plus,20.0000,exclusive,other,,2025,2.1606,1
+MKD,ChatGPT Pro 100,100.0000,exclusive,other,,2025,10.8031,1
+MKD,ChatGPT Pro 200,200.0000,exclusive,other,,2025,21.6062,1
+MKD,ChatGPT Pro 500,500.0000,exclusive,other,,2025,54.0154,1
+MLI,ChatGPT Go,5.0000,exclusive,other,,2025,5.0173,1
+MLI,ChatGPT Plus,20.0000,exclusive,other,,2025,20.0693,1
+MLI,ChatGPT Pro 100,100.0000,exclusive,other,,2025,100.3465,1
+MLI,ChatGPT Pro 200,200.0000,exclusive,other,,2025,200.6930,1
+MLI,ChatGPT Pro 500,500.0000,exclusive,other,,2025,501.7325,1
+MNG,ChatGPT Go,5.0000,exclusive,other,,2025,0.8450,0
+MNG,ChatGPT Plus,20.0000,exclusive,other,,2025,3.3800,1
+MNG,ChatGPT Pro 100,100.0000,exclusive,other,,2025,16.9001,1
+MNG,ChatGPT Pro 200,200.0000,exclusive,other,,2025,33.8002,1
+MNG,ChatGPT Pro 500,500.0000,exclusive,other,,2025,84.5005,1
+MLT,ChatGPT Go,8.5598,inclusive,vat,18.0,2025,0.2140,0
+MLT,ChatGPT Plus,24.6096,inclusive,vat,18.0,2025,0.6153,0
+MLT,ChatGPT Pro 100,110.2080,inclusive,vat,18.0,2025,2.7553,1
+MLT,ChatGPT Pro 200,245.0257,inclusive,vat,18.0,2025,6.1259,1
+MLT,ChatGPT Pro 500,545.6903,inclusive,vat,18.0,2025,13.6429,1
+MUS,ChatGPT Go,6.0000,exclusive,other,,2025,0.5083,0
+MUS,ChatGPT Plus,20.0000,exclusive,other,,2025,1.6944,0
+MUS,ChatGPT Pro 100,100.0000,exclusive,other,,2025,8.4721,1
+MUS,ChatGPT Pro 200,200.0000,exclusive,other,,2025,16.9441,1
+MUS,ChatGPT Pro 500,500.0000,exclusive,other,,2025,42.3604,1
+MDV,ChatGPT Go,6.0000,exclusive,other,0.0,2025,0.4926,0
+MDV,ChatGPT Plus,20.0000,exclusive,other,0.0,2025,1.6419,0
+MDV,ChatGPT Pro 100,100.0000,exclusive,other,0.0,2025,8.2096,1
+MDV,ChatGPT Pro 200,200.0000,exclusive,other,0.0,2025,16.4192,1
+MDV,ChatGPT Pro 500,500.0000,exclusive,other,0.0,2025,41.0481,1
+MWI,ChatGPT Go,5.0000,exclusive,other,,2025,9.4270,1
+MWI,ChatGPT Plus,20.0000,exclusive,other,,2025,37.7080,1
+MWI,ChatGPT Pro 100,100.0000,exclusive,other,,2025,188.5401,1
+MWI,ChatGPT Pro 200,200.0000,exclusive,other,,2025,377.0803,1
+MWI,ChatGPT Pro 500,500.0000,exclusive,other,,2025,942.7007,1
+MEX,ChatGPT Go,5.5353,inclusive,vat,16.0,2025,0.4776,0
+MEX,ChatGPT Plus,23.2905,exclusive,vat,16.0,2025,2.0096,1
+MEX,ChatGPT Pro 100,99.2325,exclusive,vat,16.0,2025,8.5623,1
+MEX,ChatGPT Pro 200,233.4299,exclusive,vat,16.0,2025,20.1415,1
+MEX,ChatGPT Pro 500,496.1625,exclusive,vat,16.0,2025,42.8114,1
+MYS,ChatGPT Go,5.7712,inclusive,vat,8.0,2025,0.5271,0
+MYS,ChatGPT Plus,24.0228,inclusive,vat,8.0,2025,2.1939,1
+MYS,ChatGPT Pro 100,100.9968,inclusive,vat,8.0,2025,9.2238,1
+MYS,ChatGPT Pro 200,240.4444,inclusive,vat,8.0,2025,21.9592,1
+MYS,ChatGPT Pro 500,504.9838,inclusive,vat,8.0,2025,46.1190,1
+MOZ,ChatGPT Go,5.0000,exclusive,other,,2025,9.0827,1
+MOZ,ChatGPT Plus,20.0000,exclusive,other,,2025,36.3308,1
+MOZ,ChatGPT Pro 100,100.0000,exclusive,other,,2025,181.6540,1
+MOZ,ChatGPT Pro 200,200.0000,exclusive,other,,2025,363.3081,1
+MOZ,ChatGPT Pro 500,500.0000,exclusive,other,,2025,908.2702,1
+NAM,ChatGPT Go,5.5000,exclusive,other,,2025,1.3536,0
+NAM,ChatGPT Plus,20.0000,exclusive,other,,2025,4.9221,1
+NAM,ChatGPT Pro 100,100.0000,exclusive,other,,2025,24.6107,1
+NAM,ChatGPT Pro 200,200.0000,exclusive,other,,2025,49.2214,1
+NAM,ChatGPT Pro 500,500.0000,exclusive,other,,2025,123.0536,1
+NER,ChatGPT Go,5.0000,exclusive,other,,2025,7.8903,1
+NER,ChatGPT Plus,20.0000,exclusive,other,,2025,31.5610,1
+NER,ChatGPT Pro 100,100.0000,exclusive,other,,2025,157.8050,1
+NER,ChatGPT Pro 200,200.0000,exclusive,other,,2025,315.6101,1
+NER,ChatGPT Pro 500,500.0000,exclusive,other,,2025,789.0252,1
+NGA,ChatGPT Go,5.0165,inclusive,vat,8.0,2025,4.9171,1
+NGA,ChatGPT Plus,22.5742,inclusive,vat,8.0,2025,22.1270,1
+NGA,ChatGPT Pro 100,103.8414,inclusive,vat,8.0,2025,101.7841,1
+NGA,ChatGPT Pro 200,214.9208,inclusive,vat,8.0,2025,210.6630,1
+NGA,ChatGPT Pro 500,501.5775,inclusive,vat,8.0,2025,491.6406,1
+NIC,ChatGPT Go,5.0000,exclusive,other,,2025,1.8908,0
+NIC,ChatGPT Plus,20.0000,exclusive,other,,2025,7.5630,1
+NIC,ChatGPT Pro 100,100.0000,exclusive,other,,2025,37.8151,1
+NIC,ChatGPT Pro 200,200.0000,exclusive,other,,2025,75.6301,1
+NIC,ChatGPT Pro 500,500.0000,exclusive,other,,2025,189.0753,1
+NLD,ChatGPT Go,8.5598,inclusive,vat,21.0,2025,0.1405,0
+NLD,ChatGPT Plus,24.6096,inclusive,vat,21.0,2025,0.4038,0
+NLD,ChatGPT Pro 100,110.2080,inclusive,vat,21.0,2025,1.8084,0
+NLD,ChatGPT Pro 200,245.0257,inclusive,vat,21.0,2025,4.0206,1
+NLD,ChatGPT Pro 500,545.6903,inclusive,vat,21.0,2025,8.9541,1
+NOR,ChatGPT Go,9.9494,inclusive,vat,25.0,2025,0.1262,0
+NOR,ChatGPT Plus,25.0242,inclusive,vat,25.0,2025,0.3175,0
+NOR,ChatGPT Pro 100,119.5935,inclusive,vat,25.0,2025,1.5171,0
+NOR,ChatGPT Pro 200,250.2419,inclusive,vat,25.0,2025,3.1745,1
+NOR,ChatGPT Pro 500,592.8421,inclusive,vat,25.0,2025,7.5207,1
+NPL,ChatGPT Go,5.6500,exclusive,other,13.0,2025,4.4144,1
+NPL,ChatGPT Plus,22.6000,exclusive,other,13.0,2025,17.6577,1
+NPL,ChatGPT Pro 100,113.0000,exclusive,other,13.0,2025,88.2883,1
+NPL,ChatGPT Pro 200,226.0000,exclusive,other,13.0,2025,176.5765,1
+NPL,ChatGPT Pro 500,565.0000,exclusive,other,13.0,2025,441.4414,1
+NZL,ChatGPT Go,7.5454,inclusive,gst,15.0,2025,0.1826,0
+NZL,ChatGPT Plus,21.5584,inclusive,gst,15.0,2025,0.5217,0
+NZL,ChatGPT Pro 100,102.4024,inclusive,gst,15.0,2025,2.4779,1
+NZL,ChatGPT Pro 200,215.5839,inclusive,gst,15.0,2025,5.2167,1
+NZL,ChatGPT Pro 500,512.0118,inclusive,gst,15.0,2025,12.3896,1
+OMN,ChatGPT Go,8.0000,inclusive,other,,2025,0.4807,0
+OMN,ChatGPT Plus,20.0000,exclusive,other,,2025,1.2018,0
+OMN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,6.0091,1
+OMN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,12.0182,1
+OMN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,30.0456,1
+PAN,ChatGPT Go,8.0000,exclusive,other,,2025,0.4838,0
+PAN,ChatGPT Plus,20.0000,exclusive,other,,2025,1.2096,0
+PAN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,6.0480,1
+PAN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,12.0959,1
+PAN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,30.2398,1
+PER,ChatGPT Go,5.7079,inclusive,vat,18.0,2025,0.7073,0
+PER,ChatGPT Plus,22.9177,inclusive,vat,18.0,2025,2.8397,1
+PER,ChatGPT Pro 100,113.2980,inclusive,vat,18.0,2025,14.0388,1
+PER,ChatGPT Pro 200,229.4356,inclusive,vat,18.0,2025,28.4295,1
+PER,ChatGPT Pro 500,565.0272,inclusive,vat,18.0,2025,70.0128,1
+PHL,ChatGPT Go,4.6797,inclusive,vat,12.0,2025,1.3464,0
+PHL,ChatGPT Plus,17.1588,inclusive,vat,12.0,2025,4.9369,1
+PHL,ChatGPT Pro 100,101.2369,inclusive,vat,12.0,2025,29.1279,1
+PHL,ChatGPT Pro 200,155.8330,inclusive,vat,12.0,2025,44.8363,1
+PHL,ChatGPT Pro 500,506.8082,inclusive,vat,12.0,2025,145.8188,1
+PAK,ChatGPT Go,5.0643,inclusive,vat,0.0,2025,3.7956,1
+PAK,ChatGPT Plus,20.6189,exclusive,vat,0.0,2025,15.4536,1
+PAK,ChatGPT Pro 100,101.2820,inclusive,vat,0.0,2025,75.9098,1
+PAK,ChatGPT Pro 200,180.5054,exclusive,vat,0.0,2025,135.2870,1
+PAK,ChatGPT Pro 500,506.4243,inclusive,vat,0.0,2025,379.5600,1
+POL,ChatGPT Go,8.4657,inclusive,vat,23.0,2025,0.3553,0
+POL,ChatGPT Plus,24.1921,inclusive,vat,23.0,2025,1.0153,0
+POL,ChatGPT Pro 100,106.2139,inclusive,vat,23.0,2025,4.4578,1
+POL,ChatGPT Pro 200,241.9427,inclusive,vat,23.0,2025,10.1543,1
+POL,ChatGPT Pro 500,532.0374,inclusive,vat,23.0,2025,22.3296,1
+PRI,ChatGPT Go,8.0000,exclusive,other,,2025,0.2363,0
+PRI,ChatGPT Plus,20.0000,exclusive,other,,2025,0.5908,0
+PRI,ChatGPT Pro 100,100.0000,exclusive,other,,2025,2.9542,1
+PRI,ChatGPT Pro 200,200.0000,exclusive,other,,2025,5.9084,1
+PRI,ChatGPT Pro 500,500.0000,exclusive,other,,2025,14.7710,1
+PRT,ChatGPT Go,8.5491,inclusive,vat,23.0,2025,0.3356,0
+PRT,ChatGPT Plus,24.6096,inclusive,vat,23.0,2025,0.9661,0
+PRT,ChatGPT Pro 100,110.2080,inclusive,vat,23.0,2025,4.3265,1
+PRT,ChatGPT Pro 200,245.0257,inclusive,vat,23.0,2025,9.6190,1
+PRT,ChatGPT Pro 500,545.6903,inclusive,vat,23.0,2025,21.4223,1
+PRY,ChatGPT Go,6.0000,exclusive,other,,2025,1.0247,0
+PRY,ChatGPT Plus,20.0000,exclusive,other,,2025,3.4156,1
+PRY,ChatGPT Pro 100,100.0000,exclusive,other,,2025,17.0779,1
+PRY,ChatGPT Pro 200,200.0000,exclusive,other,,2025,34.1558,1
+PRY,ChatGPT Pro 500,500.0000,exclusive,other,,2025,85.3896,1
+QAT,ChatGPT Go,7.9670,exclusive,other,,2025,0.1274,0
+QAT,ChatGPT Plus,19.2308,exclusive,other,,2025,0.3076,0
+QAT,ChatGPT Pro 100,100.2747,inclusive,other,,2025,1.6040,0
+QAT,ChatGPT Pro 200,192.3077,exclusive,other,,2025,3.0761,1
+QAT,ChatGPT Pro 500,500.0000,exclusive,other,,2025,7.9980,1
+ROU,ChatGPT Go,5.9993,inclusive,vat,21.0,2025,0.3176,0
+ROU,ChatGPT Plus,20.0023,inclusive,vat,21.0,2025,1.0588,0
+ROU,ChatGPT Pro 100,104.0222,inclusive,vat,21.0,2025,5.5061,1
+ROU,ChatGPT Pro 200,200.0407,inclusive,vat,21.0,2025,10.5885,1
+ROU,ChatGPT Pro 500,520.1111,inclusive,vat,21.0,2025,27.5304,1
+SRB,ChatGPT Go,5.3499,inclusive,vat,20.0,2025,0.4141,0
+SRB,ChatGPT Plus,29.5315,exclusive,vat,20.0,2025,2.2858,1
+SRB,ChatGPT Pro 100,109.1381,exclusive,vat,20.0,2025,8.4474,1
+SRB,ChatGPT Pro 200,294.0308,exclusive,vat,20.0,2025,22.7583,1
+SRB,ChatGPT Pro 500,545.6903,exclusive,vat,20.0,2025,42.2370,1
+RWA,ChatGPT Go,5.0000,exclusive,other,,2025,5.3393,1
+RWA,ChatGPT Plus,20.0000,exclusive,other,,2025,21.3573,1
+RWA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,106.7864,1
+RWA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,213.5728,1
+RWA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,533.9319,1
+SAU,ChatGPT Go,9.3333,inclusive,vat,15.0,2025,0.3252,0
+SAU,ChatGPT Plus,24.0000,inclusive,vat,15.0,2025,0.8361,0
+SAU,ChatGPT Pro 100,114.6667,inclusive,vat,15.0,2025,3.9948,1
+SAU,ChatGPT Pro 200,240.0000,inclusive,vat,15.0,2025,8.3612,1
+SAU,ChatGPT Pro 500,573.3333,inclusive,vat,15.0,2025,19.9739,1
+SWE,ChatGPT Go,8.0976,inclusive,vat,25.0,2025,0.1522,0
+SWE,ChatGPT Plus,23.7213,inclusive,vat,25.0,2025,0.4459,0
+SWE,ChatGPT Pro 100,106.6984,inclusive,vat,25.0,2025,2.0055,1
+SWE,ChatGPT Pro 200,237.6898,inclusive,vat,25.0,2025,4.4675,1
+SWE,ChatGPT Pro 500,533.3969,inclusive,vat,25.0,2025,10.0255,1
+SGP,ChatGPT Go,8.4689,inclusive,gst,9.0,2025,0.1028,0
+SGP,ChatGPT Plus,23.0970,inclusive,gst,9.0,2025,0.2805,0
+SGP,ChatGPT Pro 100,106.2464,inclusive,gst,9.0,2025,1.2903,0
+SGP,ChatGPT Pro 200,230.9704,inclusive,gst,9.0,2025,2.8049,1
+SGP,ChatGPT Pro 500,531.2318,inclusive,gst,9.0,2025,6.4513,1
+SVN,ChatGPT Go,8.5598,inclusive,vat,22.0,2025,0.2724,0
+SVN,ChatGPT Plus,24.6096,inclusive,vat,22.0,2025,0.7832,0
+SVN,ChatGPT Pro 100,110.2080,inclusive,vat,22.0,2025,3.5076,1
+SVN,ChatGPT Pro 200,245.0257,inclusive,vat,22.0,2025,7.7984,1
+SVN,ChatGPT Pro 500,545.6903,inclusive,vat,22.0,2025,17.3676,1
+SVK,ChatGPT Go,8.5598,inclusive,vat,23.0,2025,0.3599,0
+SVK,ChatGPT Plus,24.6096,inclusive,vat,23.0,2025,1.0347,0
+SVK,ChatGPT Pro 100,110.2080,inclusive,vat,23.0,2025,4.6338,1
+SVK,ChatGPT Pro 200,245.0257,inclusive,vat,23.0,2025,10.3023,1
+SVK,ChatGPT Pro 500,545.6903,inclusive,vat,23.0,2025,22.9439,1
+SEN,ChatGPT Go,5.0000,exclusive,other,,2025,2.6736,1
+SEN,ChatGPT Plus,20.0000,exclusive,other,,2025,10.6944,1
+SEN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,53.4722,1
+SEN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,106.9444,1
+SEN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,267.3611,1
+SLV,ChatGPT Go,5.0000,exclusive,other,,2025,1.0405,0
+SLV,ChatGPT Plus,20.0000,exclusive,other,,2025,4.1618,1
+SLV,ChatGPT Pro 100,100.0000,exclusive,other,,2025,20.8090,1
+SLV,ChatGPT Pro 200,200.0000,exclusive,other,,2025,41.6181,1
+SLV,ChatGPT Pro 500,500.0000,exclusive,other,,2025,104.0452,1
+TGO,ChatGPT Go,5.0000,exclusive,other,,2025,4.3356,1
+TGO,ChatGPT Plus,20.0000,exclusive,other,,2025,17.3423,1
+TGO,ChatGPT Pro 100,100.0000,exclusive,other,,2025,86.7115,1
+TGO,ChatGPT Pro 200,200.0000,exclusive,other,,2025,173.4230,1
+TGO,ChatGPT Pro 500,500.0000,exclusive,other,,2025,433.5574,1
+THA,ChatGPT Go,7.6313,inclusive,vat,7.0,2025,1.1368,0
+THA,ChatGPT Plus,20.5958,inclusive,vat,7.0,2025,3.0680,1
+THA,ChatGPT Pro 100,98.7066,inclusive,vat,7.0,2025,14.7036,1
+THA,ChatGPT Pro 200,206.2232,inclusive,vat,7.0,2025,30.7195,1
+THA,ChatGPT Pro 500,485.8723,inclusive,vat,7.0,2025,72.3767,1
+TUN,ChatGPT Go,5.0000,exclusive,other,,2025,1.2935,0
+TUN,ChatGPT Plus,20.0000,exclusive,other,,2025,5.1741,1
+TUN,ChatGPT Pro 100,100.0000,exclusive,other,,2025,25.8704,1
+TUN,ChatGPT Pro 200,200.0000,exclusive,other,,2025,51.7408,1
+TUN,ChatGPT Pro 500,500.0000,exclusive,other,,2025,129.3519,1
+TUR,ChatGPT Go,6.0000,inclusive,vat,20.0,2025,0.3858,0
+TUR,ChatGPT Plus,24.0000,exclusive,vat,20.0,2025,1.5431,0
+TUR,ChatGPT Pro 100,120.0000,inclusive,vat,20.0,2025,7.7153,1
+TUR,ChatGPT Pro 200,240.0000,exclusive,vat,20.0,2025,15.4306,1
+TUR,ChatGPT Pro 500,600.0000,inclusive,vat,20.0,2025,38.5764,1
+TTO,ChatGPT Go,8.0000,inclusive,other,,2025,0.5065,0
+TTO,ChatGPT Plus,20.0000,exclusive,other,,2025,1.2662,0
+TTO,ChatGPT Pro 100,100.0000,exclusive,other,,2025,6.3309,1
+TTO,ChatGPT Pro 200,200.0000,exclusive,other,,2025,12.6617,1
+TTO,ChatGPT Pro 500,500.0000,exclusive,other,,2025,31.6543,1
+TWN,ChatGPT Go,8.1740,inclusive,vat,5.0,NA,NA,NA
+TWN,ChatGPT Plus,20.8892,inclusive,vat,5.0,NA,NA,NA
+TWN,ChatGPT Pro 100,99.9050,inclusive,vat,5.0,NA,NA,NA
+TWN,ChatGPT Pro 200,211.6171,inclusive,vat,5.0,NA,NA,NA
+TWN,ChatGPT Pro 500,499.5252,inclusive,vat,5.0,NA,NA,NA
+TZA,ChatGPT Go,5.1698,inclusive,vat,18.0,2025,4.7040,1
+TZA,ChatGPT Plus,17.7912,inclusive,vat,18.0,2025,16.1883,1
+TZA,ChatGPT Pro 100,108.7081,inclusive,vat,18.0,2025,98.9141,1
+TZA,ChatGPT Pro 200,213.8866,inclusive,vat,18.0,2025,194.6164,1
+TZA,ChatGPT Pro 500,534.8055,inclusive,vat,18.0,2025,486.6221,1
+UKR,ChatGPT Go,7.0000,inclusive,other,,2025,1.4320,0
+UKR,ChatGPT Plus,20.0000,exclusive,other,,2025,4.0915,1
+UKR,ChatGPT Pro 100,100.0000,exclusive,other,,2025,20.4573,1
+UKR,ChatGPT Pro 200,200.0000,exclusive,other,,2025,40.9145,1
+UKR,ChatGPT Pro 500,499.1700,exclusive,other,,2025,102.1166,1
+UGA,ChatGPT Go,5.0000,exclusive,other,,2025,4.9739,1
+UGA,ChatGPT Plus,20.0000,exclusive,other,,2025,19.8955,1
+UGA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,99.4774,1
+UGA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,198.9547,1
+UGA,ChatGPT Pro 500,500.0000,inclusive,other,,2025,497.3869,1
+USA,ChatGPT Go,8.0000,exclusive,other,,2025,0.1066,0
+USA,ChatGPT Plus,20.0000,exclusive,other,,2025,0.2666,0
+USA,ChatGPT Pro 100,100.0000,exclusive,other,,2025,1.3329,0
+USA,ChatGPT Pro 200,200.0000,exclusive,other,,2025,2.6659,1
+USA,ChatGPT Pro 500,500.0000,exclusive,other,,2025,6.6647,1
+URY,ChatGPT Go,7.5000,inclusive,vat,22.0,2025,0.3569,0
+URY,ChatGPT Plus,24.4000,exclusive,vat,22.0,2025,1.1612,0
+URY,ChatGPT Pro 100,122.0000,exclusive,vat,22.0,2025,5.8059,1
+URY,ChatGPT Pro 200,244.0000,exclusive,vat,22.0,2025,11.6119,1
+URY,ChatGPT Pro 500,610.0000,exclusive,vat,22.0,2025,29.0297,1
+UZB,ChatGPT Go,5.0000,exclusive,other,,2025,1.3149,0
+UZB,ChatGPT Plus,20.0000,exclusive,other,,2025,5.2598,1
+UZB,ChatGPT Pro 100,100.0000,exclusive,other,,2025,26.2990,1
+UZB,ChatGPT Pro 200,200.0000,exclusive,other,,2025,52.5980,1
+UZB,ChatGPT Pro 500,500.0000,inclusive,other,,2025,131.4949,1
+VNM,ChatGPT Go,5.0841,inclusive,vat,10.0,2025,1.2043,0
+VNM,ChatGPT Plus,20.1245,inclusive,vat,10.0,2025,4.7670,1
+VNM,ChatGPT Pro 100,109.7312,inclusive,vat,10.0,2025,25.9924,1
+VNM,ChatGPT Pro 200,201.2445,inclusive,vat,10.0,2025,47.6695,1
+VNM,ChatGPT Pro 500,546.8844,inclusive,vat,10.0,2025,129.5425,1
+KOS,ChatGPT Go,7.4899,exclusive,other,,NA,NA,NA
+KOS,ChatGPT Plus,24.6096,inclusive,other,,NA,NA,NA
+KOS,ChatGPT Pro 100,90.9484,inclusive,other,,NA,NA,NA
+KOS,ChatGPT Pro 200,245.0257,inclusive,other,,NA,NA,NA
+KOS,ChatGPT Pro 500,454.7419,exclusive,other,,NA,NA,NA
+ZAF,ChatGPT Go,8.4015,inclusive,vat,15.0,2025,1.4517,0
+ZAF,ChatGPT Plus,22.4980,inclusive,vat,15.0,2025,3.8875,1
+ZAF,ChatGPT Pro 100,103.6940,inclusive,vat,15.0,2025,17.9174,1
+ZAF,ChatGPT Pro 200,225.5437,inclusive,vat,15.0,2025,38.9719,1
+ZAF,ChatGPT Pro 500,518.6954,inclusive,vat,15.0,2025,89.6258,1
+ZMB,ChatGPT Go,5.0000,exclusive,other,,2025,4.2037,1
+ZMB,ChatGPT Plus,20.0000,exclusive,other,,2025,16.8147,1
+ZMB,ChatGPT Pro 100,100.0000,exclusive,other,,2025,84.0737,1
+ZMB,ChatGPT Pro 200,200.0000,exclusive,other,,2025,168.1474,1
+ZMB,ChatGPT Pro 500,500.0000,exclusive,other,,2025,420.3686,1
+ZWE,ChatGPT Go,5.0000,exclusive,other,,2025,2.0857,1
+ZWE,ChatGPT Plus,20.0000,exclusive,other,,2025,8.3427,1
+ZWE,ChatGPT Pro 100,100.0000,exclusive,other,,2025,41.7133,1
+ZWE,ChatGPT Pro 200,200.0000,exclusive,other,,2025,83.4266,1
+ZWE,ChatGPT Pro 500,500.0000,exclusive,other,,2025,208.5665,1

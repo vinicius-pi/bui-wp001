@@ -1,0 +1,9 @@
+date,id,url,status,bytes,sha256,changed
+2026-12-26,canonB_p_anthropic,https://platform.claude.com/docs/en/about-claude/pricing,200,32687,8bc809c368bbccec45e490c5925d9cd55ec2d4f27a0453d4126e64901d5898fa,1
+2026-12-26,canonB_p_deepseek,https://api-docs.deepseek.com/quick_start/pricing,200,4154,d044dd0aef5f1bd7c6a0c1aa2df935c5477cef11932a18b0d293efe622c81950,1
+2026-12-26,canonB_p_openai,https://developers.openai.com/api/docs/pricing,200,24139,a2ce41e38b5e05e7f4cc1f3064874cd36f9f8b5121ee35ebef6291aabde2fe39,1
+2026-12-26,price_cg_pricing,https://chatgpt.com/pricing/,200,8481,93d32c46b30785d94eaf9e7ab6b46807c97880cb899ed4a0cb4e9877c21b2f70,1
+2026-12-26,price_claude_pricing,https://claude.com/pricing,200,24858,623a9535db3966c8f7f63eb2b505c10122c831af3706ef116d7b460682428a1c,1
+2026-12-26,price_oa_go,https://help.openai.com/en/articles/11989085-what-is-chatgpt-go,200,5476,8b0d654e4a56e54b22a942e346b52eddf411cd1c22b774f4f30f0cc43640bb59,1
+2026-12-26,price_oa_go_india,https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers,200,4650,4fb1cfc1e4d9693e58d495f26de44aff08f579930d754a189646189571d09410,1
+2026-12-26,price_oa_pro,https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers,200,11726,c4fe2a45c14fdc46540762c6533c1414e9973ee3586594c5305e5a3782f28d4c,1
