@@ -720,3 +720,44 @@ figure .narrow-plot, .column-choices { display: none; }
   .exhibit .note .cite { font-size: 8pt; }
   .exhibit table[aria-labelledby="table-3"] td:last-child { max-width: 75pt; }
 }
+
+/* Research notes */
+.brief { max-width: 740px; width: 90%; margin: clamp(30px,5vw,70px) auto 64px; font: 19px/1.52 var(--prose); }
+.brief .edition, .brief .by, .brief .caption, .brief summary, .brief .resources, .brief h3 {
+  font: 14px/1.45 var(--ui); color: var(--muted);
+}
+.brief .edition, .brief h3 { font-size: 12px; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+.brief h1 { font-size: clamp(31px,6vw,62px); line-height: 1.02; letter-spacing: -.04em; }
+.brief .edition { margin-bottom: 13px; }
+.brief h2 { font: bold clamp(24px,3.1vw,32px)/1.1 var(--prose); letter-spacing: -.02em; margin: 34px 0 12px; }
+.brief .standfirst { font: 1.2em/1.4 var(--prose); border-block: 1px solid; margin-top: 22px; padding: 20px 0; }
+.brief .arithmetic { display: grid; grid-template-columns: 1fr 1fr; margin: 22px 0 10px; border-block: 1px solid; }
+.brief .arithmetic div { padding: 15px 0; }
+.brief .arithmetic div + div { border-left: 1px solid var(--rule); padding-left: 24px; }
+.brief .arithmetic h3, .brief .arithmetic p { margin: 0 0 6px; }
+.brief .arithmetic strong { display: block; font: 32px/1.1 var(--prose); font-variant-numeric: tabular-nums; }
+.brief table { width: 100%; border-collapse: collapse; margin: 20px 0 10px; font: 16px/1.35 var(--ui); font-variant-numeric: tabular-nums; }
+.brief table :is(td,th) { text-align: right; border-bottom: 1px solid var(--rule); padding: 9px 4px; }
+.brief table th:first-child { text-align: left; }
+.brief table tbody th { font-weight: normal; }
+.brief thead th { font-size: .88em; border-top: 1px solid; }
+.brief table tr:last-child > * { border-bottom: 1px solid; }
+.brief .resources, .brief summary { font-weight: 600; color: var(--ink); }
+.brief details { border-block: 1px solid var(--rule); font-size: 16px; }
+.brief summary { cursor: pointer; padding: 13px 0; }
+@media (max-width: 670px) {
+  .brief { font-size: 17px; }
+  .brief .edition { font-size: 10px; }
+  .brief h1 br { display: none; }
+  .brief .arithmetic { grid-template-columns: 1fr; }
+  .brief .arithmetic div + div { border-left: none; padding-left: 0; border-top: 1px solid var(--rule); }
+  .brief table { font-size: 14px; }
+  .brief table th:first-child { width: 45%; }
+  .brief .resources { gap: .7em; }
+}
+@media print {
+  .brief { margin: 0 auto; width: 100%; font: 11pt/1.4 Georgia, serif; }
+  .brief h1 { font-size: 28pt; }
+  .brief h2 { font-size: 16pt; margin-top: 16pt; }
+  .brief .arithmetic, .brief table { break-inside: avoid; }
+}

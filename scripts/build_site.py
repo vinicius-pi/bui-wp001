@@ -49,7 +49,7 @@ def page(name,title,desc,body,wide=False,js=False,head=""):
     top=f"""<header class="top"><div class="frame">
 <a class="brand" href="index.html" aria-label="{BUREAU} home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
 <nav aria-label="Main">{nav}</nav></div></header>"""
-    layout={"index.html":"front","data.html":"explorer wide"}.get(name,"library wide" if wide else "reading")
+    layout={"index.html":"front","data.html":"explorer wide","note001.html":"fieldnote"}.get(name,"library wide" if wide else "reading")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -66,7 +66,7 @@ def page(name,title,desc,body,wide=False,js=False,head=""):
 </main>
 {art_credit(name) if name in ART else ""}
 <footer class="foot frame"><span>{BUREAU}</span>
-<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="{REPO}">GitHub</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="{REPO}">GitHub</a><a href="wp001.html#bibtex">{"Cite WP001" if name=="note001.html" else "Cite"}</a></nav></footer>
 {'<script src="compare.js"></script>' if name=="data.html" else ''}
 {'<script src="reader.js"></script>' if layout=="reading" else ''}
 {'<script src="table.js"></script>'+chr(10) if js else ''}</body>
@@ -284,6 +284,12 @@ def index():
 </table></div>
 <p class="note">Seven of 23 countries from <a href="wp001.html#s3-2">Table 1</a>. Gross pay from the Stack Overflow Developer Survey, 2024–2026, pooled nominal medians. The number of responses is in parentheses. OpenAI checkout prices and exchange rates as of {DATE}.</p>
 </section></div>
+<section id="note001" class="notes">
+<div><p class="edition">Research note 001 · December 2026</p>
+<h2><a href="note001.html">Seven correct verdicts from the wrong evidence</a></h2></div>
+<div><p>A small model on my laptop picked the wrong cells in a UK inflation table. The calculation still rejected the false claim. That happened seven times in 18 checks.</p>
+<p class="resources"><a href="note001.html">Read the note</a> <a href="note001.html#reproduce">Reproduce the checks</a></p></div>
+</section>
 <section id="about" class="notes">
 <div><h2>About the Bureau</h2>
 <p>I’m Vinicius, a law student in Brazil. I started the Bureau for Universal Intelligence to study who can afford to use AI. For now, the Bureau is just me.</p>
@@ -480,14 +486,22 @@ def audit():
 </article>
 """)
 
+def research_note():
+    cases=json.loads(read("scripts","site","note001.json"))
+    urls=" · ".join(f'<a href="{escape(doc["url"])}">{escape(doc["month"].split()[0])}</a>'
+                    for doc in cases["docs"].values())
+    return page("note001.html","Seven correct verdicts from the wrong evidence | BUI",
+                "A local model selected evidence for 18 claims about UK inflation. Seven verdicts were correct even though the cited cells were wrong. Data and offline checker included.",
+                read("scripts","site","note001.html.in").replace("{{MONTHS}}",urls))
+
 def build(out):
     for d in ("","figures","data","paper"): os.makedirs(os.path.join(out,d),exist_ok=True)
-    for n,h in (("index.html",index()),("wp001.html",paper()),("data.html",data()),("canon.html",canon()),("audit.html",audit()),(".nojekyll","")):
+    for n,h in (("index.html",index()),("wp001.html",paper()),("data.html",data()),("canon.html",canon()),("audit.html",audit()),("note001.html",research_note()),(".nojekyll","")):
         with open(os.path.join(out,n),"w",encoding="utf-8",newline="\n") as f: f.write(h)
     for f in sorted(os.listdir(P("figures"))):
         if f.endswith(".svg"): shutil.copyfile(P("figures",f),os.path.join(out,"figures",f))
     for f,_ in DOWNLOADS: shutil.copyfile(P(*f.split("/")),os.path.join(out,*f.split("/")))
-    for f in ("style.css","table.js","compare.js","reader.js","pilot.json","score_pilot.py","cole-1836.jpg",*(a["file"] for a in ART.values())):
+    for f in ("style.css","table.js","compare.js","reader.js","pilot.json","score_pilot.py","note001.json","check_note001.py","cole-1836.jpg",*(a["file"] for a in ART.values())):
         shutil.copyfile(P("scripts","site",f),os.path.join(out,f))
 if __name__=="__main__":
     build(P("docs")); print("docs/ built:",sum(len(f) for _,_,f in os.walk(P("docs"))),"files")

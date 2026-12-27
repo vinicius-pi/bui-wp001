@@ -41,7 +41,7 @@ H={f:read("docs",f) for f in sorted(os.listdir(DOCS)) if f.endswith(".html")}; G
 MD=read("paper","BUI_WP001.md"); BODY=MD.split("---",2)[2]
 
 # 1. links
-check("five pages",{"index.html","wp001.html","data.html","canon.html","audit.html"}^set(H))
+check("six pages",{"index.html","wp001.html","data.html","canon.html","audit.html","note001.html"}^set(H))
 bad=[]; n=0
 for f,g in G.items():
     for t,rel,u in g.links:
@@ -155,6 +155,33 @@ check("all five plan ratios use gross monthly developer pay",
       [(code,plan) for code,row in panel.items() for plan in ("go","plus","pro100","pro200","pro500")
        if not (abs(pay_share(code,plan)-float(row["pwr_"+plan+"_dev_pct"])) <= 0.0002)])
 import score_pilot
+import check_note001
+packet=check_note001.load()
+scores,changes=check_note001.audit(packet)
+note=H["note001.html"]
+expected_note=[["Method","Right verdict","Fully supported"]]+[
+    [label,str(scores[k]["verdict"])+" / 18",str(scores[k]["evidence"])+" / 18"]
+    for label,k in [("Qwen 2.5 1.5B","output"),("Same model, IDs beside values","copy_output"),
+                    ("Always reject","reject"),("Exact lookup","lookup")]]
+check("note 001: recorded replies, lookups, rejection control and 78 column changes",
+      ([] if G["note001.html"].tables==[expected_note] else ["results table"])+
+      [s for s in ("45 of 48","1 of 30","5.4 − 5.7 = −0.3","5.4 − 5.6 = −0.2",
+                   "7 / 18","Seven replies hit the 24-token limit","check_note001.py","note001.json","2021.semeval-1.39",
+                   "2106.05707","2025.findings-emnlp.135",*(d["url"] for d in packet["docs"].values()))
+       if s not in note]+[s for s in ('href="note001.html"','href="note001.html#reproduce"') if s not in home])
+bad=[]
+for c in packet["cases"]:
+    rows=check_note001.table(packet["docs"][c["doc"]])
+    for wrong in ("999A 888B","MISSING?","", "310B 310A plus another cell"):
+        if check_note001.decode(wrong,rows):bad.append(wrong)
+    if c["gold"]!="MISSING":
+        if check_note001.decode(" ".join(c["gold"].split()[::-1]),rows)==c["gold"]:bad.append(c["id"])
+for changed in (packet["cases"][:-1],packet["cases"][1:]+packet["cases"][1:2],
+                [dict(packet["cases"][0],gold="MISSING")]+packet["cases"][1:]):
+    try: check_note001.audit(dict(packet,cases=changed))
+    except ValueError: pass
+    else: bad.append("damaged note data accepted")
+check("note 001: missing, duplicate, invalid and mis-cited cases",bad)
 tasks=score_pilot.load_tasks()
 check("published prompt counts match the checked pilot",
       [lang for lang,n in (("en",[38,58,39]),("pt-BR",[45,62,48])) if [t["o200k_base"][lang] for t in tasks]!=n])

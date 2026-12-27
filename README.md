@@ -4,7 +4,7 @@
 
 ChatGPT Plus lists at a median of $20 across 130 countries, and its price rises by 0.04% for each 1% of national income. The paper sets checkout prices beside the median gross pay of software developers in 23 countries, Anthropic's country usage data and its interviews of Claude users. Plus costs 0.16% of a month's median developer pay in the United States, 1.4% in India and 7.2% in Nigeria; the $200 tier costs 1.6%, 14% and 68%. Usage, cost complaints and safety requests move with the price-to-wage ratio in the predicted direction, but national income predicts each at least as well, so price is not separately identified. Results that went against the argument are reported with the rest.
 
-The paper is `paper/BUI_WP001.md`; the website in `docs/` is built from it.
+The paper is `paper/BUI_WP001.md`. The website in `docs/` also includes [Research Note 001](https://vinicius-pi.github.io/bui-wp001/note001.html) on verifying UK inflation claims. Reproduce its scores and all 78 column changes offline with `python -B docs/check_note001.py --details` (Python 3.11 or later). The adjacent JSON includes the extracted ONS tables, prompts, recorded replies and answer keys. The checker documents optional local model replay.
 
 ## Contents
 

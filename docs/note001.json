@@ -1,0 +1,2686 @@
+{
+  "title": "BUI Research Note 001",
+  "source": "Office for National Statistics, Consumer price inflation, UK, January to June 2024. Tables 2 and 3. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "units": "Integer tenths of one percent for values, integer tenths of a percentage point for claim. Row codes identify table and data-row position including blank separators. Column letters A B C D follow printed order.",
+  "docs": {
+    "1": {
+      "month": "January 2024",
+      "sha": "f4aab98d8c5c534377a227f4d7387e63d8620a5c16cb7abe432ab051942a0d2a",
+      "tables": [
+        {
+          "caption": "Table 2: : CPIH annual and monthly inflation rates by division January 2023, December 2023, and January 2024",
+          "dates": [
+            "Dec 2023",
+            "Jan 2024",
+            "Jan 2023",
+            "Jan 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                42,
+                42,
+                -4,
+                -4
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                80,
+                70,
+                6,
+                -4
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                128,
+                122,
+                27,
+                22
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                64,
+                55,
+                -31,
+                -39
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                19,
+                25,
+                4,
+                9
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                53,
+                54,
+                4,
+                4
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                25,
+                5,
+                -11,
+                -31
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                75,
+                70,
+                18,
+                13
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                -13,
+                -5,
+                -36,
+                -28
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                86,
+                82,
+                5,
+                2
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                60,
+                60,
+                -1,
+                -1
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                71,
+                71,
+                -9,
+                -9
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                39,
+                42,
+                5,
+                9
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                19,
+                18,
+                -3,
+                -4
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                60,
+                61,
+                -5,
+                -4
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                52,
+                51,
+                -6,
+                -6
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK January 2023, December 2023, and January 2024",
+          "dates": [
+            "Dec 2023",
+            "Jan 2024",
+            "Jan 2023",
+            "Jan 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                40,
+                40,
+                -6,
+                -6
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                80,
+                69,
+                6,
+                -4
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                129,
+                124,
+                27,
+                22
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                64,
+                56,
+                -32,
+                -39
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -34,
+                -21,
+                5,
+                18
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                25,
+                4,
+                -11,
+                -31
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                73,
+                69,
+                17,
+                13
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                -11,
+                -3,
+                -36,
+                -28
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                85,
+                82,
+                5,
+                2
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                57,
+                57,
+                -1,
+                -1
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                70,
+                70,
+                -9,
+                -9
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                43,
+                45,
+                7,
+                9
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                19,
+                18,
+                -3,
+                -4
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                64,
+                65,
+                -9,
+                -8
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                51,
+                51,
+                -9,
+                -9
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/january2024"
+    },
+    "2": {
+      "month": "February 2024",
+      "sha": "25faaa108afd146dbfd269b080f6329f3308c751d11d3a34decbc2a7e4a489bb",
+      "tables": [
+        {
+          "caption": "Table 2: CPIH annual and monthly inflation rates by division, UK February 2023, January 2024, and February 2024",
+          "dates": [
+            "Jan 2024",
+            "Feb 2024",
+            "Feb 2023",
+            "Feb 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                42,
+                38,
+                10,
+                6
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non- alcoholic beverages",
+              "values": [
+                70,
+                50,
+                21,
+                2
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                122,
+                118,
+                6,
+                2
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                55,
+                50,
+                25,
+                21
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                25,
+                29,
+                2,
+                6
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                54,
+                60,
+                3,
+                9
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                5,
+                1,
+                17,
+                13
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                70,
+                66,
+                6,
+                2
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                -5,
+                -4,
+                7,
+                8
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                82,
+                57,
+                13,
+                -11
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                60,
+                56,
+                8,
+                5
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                71,
+                60,
+                20,
+                10
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                42,
+                34,
+                8,
+                0
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                18,
+                11,
+                13,
+                6
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                61,
+                60,
+                8,
+                6
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                51,
+                48,
+                10,
+                7
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK February 2023, January 2024, and February 2024",
+          "dates": [
+            "Jan 2024",
+            "Feb 2024",
+            "Feb 2023",
+            "Feb 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                40,
+                34,
+                11,
+                6
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non- alcoholic beverages",
+              "values": [
+                69,
+                50,
+                21,
+                2
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                124,
+                119,
+                6,
+                2
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                56,
+                50,
+                26,
+                21
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -21,
+                -17,
+                1,
+                4
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                4,
+                0,
+                18,
+                13
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                69,
+                65,
+                5,
+                2
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                -3,
+                -1,
+                7,
+                8
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                82,
+                56,
+                13,
+                -11
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                57,
+                54,
+                8,
+                5
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                70,
+                60,
+                19,
+                10
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                45,
+                36,
+                8,
+                0
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                18,
+                11,
+                13,
+                6
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                65,
+                61,
+                10,
+                6
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                51,
+                45,
+                12,
+                6
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/february2024"
+    },
+    "3": {
+      "month": "March 2024",
+      "sha": "1d19939f62aafa717456e7b092403b5b31758e8a5e17391a41428af775ef0f8b",
+      "tables": [
+        {
+          "caption": "Table 2: CPIH annual and monthly inflation rates by division, UK March 2023, February 2024 and March 2024",
+          "dates": [
+            "Feb 2024",
+            "Mar 2024",
+            "Mar 2023",
+            "Mar 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                38,
+                38,
+                7,
+                6
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                50,
+                40,
+                11,
+                2
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                118,
+                119,
+                8,
+                9
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                50,
+                39,
+                16,
+                6
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                29,
+                31,
+                2,
+                4
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                60,
+                63,
+                3,
+                6
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                1,
+                -9,
+                13,
+                3
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                66,
+                67,
+                4,
+                4
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                -4,
+                -1,
+                3,
+                6
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                57,
+                76,
+                -1,
+                17
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                56,
+                56,
+                10,
+                9
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                60,
+                59,
+                12,
+                11
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                34,
+                32,
+                5,
+                2
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                11,
+                9,
+                8,
+                6
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                60,
+                60,
+                6,
+                6
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                48,
+                47,
+                7,
+                6
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK March 2023, February 2024 and March 2024",
+          "dates": [
+            "Feb 2024",
+            "Mar 2024",
+            "Mar 2023",
+            "Mar 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                34,
+                32,
+                8,
+                6
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                50,
+                40,
+                11,
+                2
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                119,
+                121,
+                7,
+                9
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                50,
+                40,
+                16,
+                6
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -17,
+                -16,
+                1,
+                2
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                0,
+                -9,
+                13,
+                3
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                65,
+                66,
+                4,
+                4
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                -1,
+                1,
+                3,
+                6
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                56,
+                75,
+                -1,
+                17
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                54,
+                53,
+                10,
+                9
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                60,
+                58,
+                12,
+                11
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                36,
+                34,
+                5,
+                2
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                11,
+                8,
+                8,
+                6
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                61,
+                60,
+                7,
+                6
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                45,
+                42,
+                9,
+                6
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/march2024"
+    },
+    "4": {
+      "month": "April 2024",
+      "sha": "c2969acb33593ab3ac367baeaec9686dfa9c866c2fc9e6d719b3a23a6681a155",
+      "tables": [
+        {
+          "caption": "Table 2: CPIH annual and monthly inflation rates by division, UK April 2023, March 2024, and April 2024",
+          "dates": [
+            "Mar 2024",
+            "Apr 2024",
+            "Apr 2023",
+            "Apr 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                38,
+                30,
+                12,
+                5
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                40,
+                29,
+                14,
+                3
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                119,
+                80,
+                36,
+                0
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                39,
+                37,
+                7,
+                4
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                31,
+                20,
+                10,
+                -1
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                63,
+                66,
+                3,
+                6
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                -9,
+                -9,
+                -7,
+                -8
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                67,
+                68,
+                8,
+                9
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                -1,
+                -1,
+                18,
+                17
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                76,
+                41,
+                80,
+                45
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                56,
+                46,
+                14,
+                5
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                59,
+                61,
+                7,
+                9
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                32,
+                34,
+                5,
+                8
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                9,
+                -8,
+                9,
+                -8
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                60,
+                60,
+                14,
+                14
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                47,
+                44,
+                13,
+                10
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK April 2023, March 2024, and April 2024",
+          "dates": [
+            "Mar 2024",
+            "Apr 2024",
+            "Apr 2023",
+            "Apr 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                32,
+                23,
+                12,
+                3
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                40,
+                29,
+                14,
+                3
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                121,
+                81,
+                37,
+                0
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                40,
+                37,
+                7,
+                4
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -16,
+                -49,
+                9,
+                -25
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                -9,
+                -10,
+                -7,
+                -8
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                66,
+                67,
+                8,
+                9
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                1,
+                1,
+                18,
+                17
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                75,
+                40,
+                80,
+                45
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                53,
+                44,
+                14,
+                5
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                58,
+                60,
+                7,
+                9
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                34,
+                36,
+                6,
+                8
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                8,
+                -8,
+                8,
+                -8
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                60,
+                59,
+                16,
+                15
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                42,
+                39,
+                13,
+                9
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/april2024"
+    },
+    "5": {
+      "month": "May 2024",
+      "sha": "70252b41e03306f85d80ff50ca0502af0e0a2762ec218f7cd2a189682bfcc248",
+      "tables": [
+        {
+          "caption": "Table 2: CPIH annual and monthly inflation rates by division, UK May 2023, April 2024, and May 2024",
+          "dates": [
+            "Apr 2024",
+            "May 2024",
+            "May 2023",
+            "May 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                30,
+                28,
+                6,
+                4
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                29,
+                17,
+                9,
+                -3
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                80,
+                78,
+                6,
+                3
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                37,
+                30,
+                13,
+                6
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                20,
+                21,
+                3,
+                4
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                66,
+                67,
+                5,
+                6
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                -9,
+                -18,
+                11,
+                2
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                68,
+                63,
+                6,
+                2
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                -1,
+                3,
+                3,
+                7
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                41,
+                42,
+                9,
+                10
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                46,
+                41,
+                7,
+                2
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                61,
+                58,
+                10,
+                7
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                34,
+                29,
+                6,
+                1
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                -8,
+                -13,
+                6,
+                0
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                60,
+                59,
+                7,
+                6
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                44,
+                42,
+                7,
+                5
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK May 2023, April 2024, and May 2024",
+          "dates": [
+            "Apr 2024",
+            "May 2024",
+            "May 2023",
+            "May 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                23,
+                20,
+                7,
+                3
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                29,
+                17,
+                9,
+                -3
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                81,
+                78,
+                6,
+                3
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                37,
+                30,
+                13,
+                6
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -49,
+                -48,
+                1,
+                2
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                -10,
+                -19,
+                11,
+                2
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                67,
+                62,
+                6,
+                2
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                1,
+                5,
+                4,
+                7
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                40,
+                41,
+                9,
+                10
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                44,
+                39,
+                7,
+                2
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                60,
+                58,
+                10,
+                7
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                36,
+                31,
+                6,
+                1
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                -8,
+                -13,
+                6,
+                0
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                59,
+                57,
+                8,
+                6
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                39,
+                35,
+                8,
+                5
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/may2024"
+    },
+    "6": {
+      "month": "June 2024",
+      "sha": "2fe02b0083bffe6615a2b4ccdb0300b386dde7bb392e96355ec5fc3e851ee145",
+      "tables": [
+        {
+          "caption": "Table 2: CPIH annual and monthly inflation rates by division, UK June 2023, May 2024, and June 2024",
+          "dates": [
+            "May 2024",
+            "Jun 2024",
+            "Jun 2023",
+            "Jun 2024"
+          ],
+          "index": "CPIH",
+          "rows": [
+            {
+              "code": "201",
+              "name": "CPIH All items",
+              "values": [
+                28,
+                28,
+                2,
+                2
+              ]
+            },
+            {
+              "code": "202",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                17,
+                15,
+                4,
+                2
+              ]
+            },
+            {
+              "code": "203",
+              "name": "Alcohol and tobacco",
+              "values": [
+                78,
+                73,
+                1,
+                -4
+              ]
+            },
+            {
+              "code": "204",
+              "name": "Clothing and footwear",
+              "values": [
+                30,
+                16,
+                2,
+                -12
+              ]
+            },
+            {
+              "code": "205",
+              "name": "Housing and household services",
+              "values": [
+                21,
+                23,
+                3,
+                4
+              ]
+            },
+            {
+              "code": "206",
+              "name": "of which owner occupiers' housing costs",
+              "values": [
+                67,
+                68,
+                5,
+                6
+              ]
+            },
+            {
+              "code": "207",
+              "name": "Furniture and household goods",
+              "values": [
+                -18,
+                -16,
+                0,
+                2
+              ]
+            },
+            {
+              "code": "208",
+              "name": "Health",
+              "values": [
+                63,
+                64,
+                3,
+                3
+              ]
+            },
+            {
+              "code": "209",
+              "name": "Transport",
+              "values": [
+                3,
+                7,
+                -7,
+                -2
+              ]
+            },
+            {
+              "code": "210",
+              "name": "Communication",
+              "values": [
+                42,
+                30,
+                8,
+                -4
+              ]
+            },
+            {
+              "code": "211",
+              "name": "Recreation and culture",
+              "values": [
+                41,
+                41,
+                2,
+                1
+              ]
+            },
+            {
+              "code": "212",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "213",
+              "name": "Restaurants and hotels",
+              "values": [
+                58,
+                63,
+                5,
+                9
+              ]
+            },
+            {
+              "code": "214",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                29,
+                28,
+                2,
+                0
+              ]
+            },
+            {
+              "code": "216",
+              "name": "All goods",
+              "values": [
+                -13,
+                -14,
+                -2,
+                -3
+              ]
+            },
+            {
+              "code": "217",
+              "name": "All services",
+              "values": [
+                59,
+                60,
+                5,
+                5
+              ]
+            },
+            {
+              "code": "218",
+              "name": "CPIH exc food, energy, alcohol and tobacco (core CPIH)",
+              "values": [
+                42,
+                42,
+                3,
+                3
+              ]
+            }
+          ],
+          "table": 2
+        },
+        {
+          "caption": "Table 3: CPI annual and monthly inflation rates by division, UK June 2023, May 2024, and June 2024",
+          "dates": [
+            "May 2024",
+            "Jun 2024",
+            "Jun 2023",
+            "Jun 2024"
+          ],
+          "index": "CPI",
+          "rows": [
+            {
+              "code": "301",
+              "name": "CPI All items",
+              "values": [
+                20,
+                20,
+                1,
+                1
+              ]
+            },
+            {
+              "code": "302",
+              "name": "Food and non-alcoholic beverages",
+              "values": [
+                17,
+                15,
+                4,
+                2
+              ]
+            },
+            {
+              "code": "303",
+              "name": "Alcohol and tobacco",
+              "values": [
+                78,
+                73,
+                1,
+                -4
+              ]
+            },
+            {
+              "code": "304",
+              "name": "Clothing and footwear",
+              "values": [
+                30,
+                16,
+                2,
+                -12
+              ]
+            },
+            {
+              "code": "305",
+              "name": "Housing and household services",
+              "values": [
+                -48,
+                -47,
+                1,
+                2
+              ]
+            },
+            {
+              "code": "306",
+              "name": "Furniture and household goods",
+              "values": [
+                -19,
+                -16,
+                0,
+                2
+              ]
+            },
+            {
+              "code": "307",
+              "name": "Health",
+              "values": [
+                62,
+                63,
+                3,
+                3
+              ]
+            },
+            {
+              "code": "308",
+              "name": "Transport",
+              "values": [
+                5,
+                9,
+                -7,
+                -2
+              ]
+            },
+            {
+              "code": "309",
+              "name": "Communication",
+              "values": [
+                41,
+                29,
+                8,
+                -4
+              ]
+            },
+            {
+              "code": "310",
+              "name": "Recreation and culture",
+              "values": [
+                39,
+                39,
+                2,
+                1
+              ]
+            },
+            {
+              "code": "311",
+              "name": "Education",
+              "values": [
+                45,
+                45,
+                0,
+                0
+              ]
+            },
+            {
+              "code": "312",
+              "name": "Restaurants and hotels",
+              "values": [
+                58,
+                62,
+                5,
+                9
+              ]
+            },
+            {
+              "code": "313",
+              "name": "Miscellaneous goods and services",
+              "values": [
+                31,
+                29,
+                2,
+                0
+              ]
+            },
+            {
+              "code": "315",
+              "name": "All goods",
+              "values": [
+                -13,
+                -14,
+                -2,
+                -3
+              ]
+            },
+            {
+              "code": "316",
+              "name": "All services",
+              "values": [
+                57,
+                57,
+                5,
+                6
+              ]
+            },
+            {
+              "code": "317",
+              "name": "CPI exc food, energy, alcohol and tobacco (core CPI)",
+              "values": [
+                35,
+                35,
+                2,
+                2
+              ]
+            }
+          ],
+          "table": 3
+        }
+      ],
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/june2024"
+    }
+  },
+  "cases": [
+    {
+      "id": "1-5",
+      "doc": "5",
+      "requests": [
+        "CPI | Communication | 12-month | May 2024",
+        "CPI | All services | 12-month | May 2024"
+      ],
+      "claim": -16,
+      "short": [
+        "210",
+        "213",
+        "216",
+        "217",
+        "309",
+        "312",
+        "315",
+        "316"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -1.6 percentage points.\nFirst: CPI | Communication | 12-month | May 2024\nSecond: CPI | All services | 12-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n210 | Communication | 4.1 | 4.2 | 0.9 | 1.0\n213 | Restaurants and hotels | 6.1 | 5.8 | 1.0 | 0.7\n216 | All goods | -0.8 | -1.3 | 0.6 | 0.0\n217 | All services | 6.0 | 5.9 | 0.7 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n309 | Communication | 4.0 | 4.1 | 0.9 | 1.0\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.0 | 0.7\n315 | All goods | -0.8 | -1.3 | 0.6 | 0.0\n316 | All services | 5.9 | 5.7 | 0.8 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "309B 316B",
+      "truth": "true",
+      "output": "316A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -1.6 percentage points.\nFirst: CPI | Communication | 12-month | May 2024\nSecond: CPI | All services | 12-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nCommunication | 210A: 4.1 | 210B: 4.2 | 210C: 0.9 | 210D: 1.0\nRestaurants and hotels | 213A: 6.1 | 213B: 5.8 | 213C: 1.0 | 213D: 0.7\nAll goods | 216A: -0.8 | 216B: -1.3 | 216C: 0.6 | 216D: 0.0\nAll services | 217A: 6.0 | 217B: 5.9 | 217C: 0.7 | 217D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nCommunication | 309A: 4.0 | 309B: 4.1 | 309C: 0.9 | 309D: 1.0\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.0 | 312D: 0.7\nAll goods | 315A: -0.8 | 315B: -1.3 | 315C: 0.6 | 315D: 0.0\nAll services | 316A: 5.9 | 316B: 5.7 | 316C: 0.8 | 316D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "309D 316B",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "1-1",
+      "doc": "1",
+      "requests": [
+        "CPI | Communication | 12-month | Jan 2024",
+        "CPI | All services | 12-month | Jan 2024"
+      ],
+      "claim": 17,
+      "short": [
+        "210",
+        "213",
+        "216",
+        "217",
+        "309",
+        "312",
+        "315",
+        "316"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 1.7 percentage points.\nFirst: CPI | Communication | 12-month | Jan 2024\nSecond: CPI | All services | 12-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n210 | Communication | 8.6 | 8.2 | 0.5 | 0.2\n213 | Restaurants and hotels | 7.1 | 7.1 | -0.9 | -0.9\n216 | All goods | 1.9 | 1.8 | -0.3 | -0.4\n217 | All services | 6.0 | 6.1 | -0.5 | -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n309 | Communication | 8.5 | 8.2 | 0.5 | 0.2\n312 | Restaurants and hotels | 7.0 | 7.0 | -0.9 | -0.9\n315 | All goods | 1.9 | 1.8 | -0.3 | -0.4\n316 | All services | 6.4 | 6.5 | -0.9 | -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "309B 316B",
+      "truth": "true",
+      "output": "316A 65B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 1.7 percentage points.\nFirst: CPI | Communication | 12-month | Jan 2024\nSecond: CPI | All services | 12-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nCommunication | 210A: 8.6 | 210B: 8.2 | 210C: 0.5 | 210D: 0.2\nRestaurants and hotels | 213A: 7.1 | 213B: 7.1 | 213C: -0.9 | 213D: -0.9\nAll goods | 216A: 1.9 | 216B: 1.8 | 216C: -0.3 | 216D: -0.4\nAll services | 217A: 6.0 | 217B: 6.1 | 217C: -0.5 | 217D: -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nCommunication | 309A: 8.5 | 309B: 8.2 | 309C: 0.5 | 309D: 0.2\nRestaurants and hotels | 312A: 7.0 | 312B: 7.0 | 312C: -0.9 | 312D: -0.9\nAll goods | 315A: 1.9 | 315B: 1.8 | 315C: -0.3 | 315D: -0.4\nAll services | 316A: 6.4 | 316B: 6.5 | 316C: -0.9 | 316D: -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "309C 316C",
+      "finish": "stop",
+      "completion_tokens": 8,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "1-3",
+      "doc": "3",
+      "requests": [
+        "CPI | Communication | 12-month | Mar 2024",
+        "CPI | All services | 12-month | Mar 2024"
+      ],
+      "claim": 15,
+      "short": [
+        "210",
+        "213",
+        "216",
+        "217",
+        "309",
+        "312",
+        "315",
+        "316"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 1.5 percentage points.\nFirst: CPI | Communication | 12-month | Mar 2024\nSecond: CPI | All services | 12-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n210 | Communication | 5.7 | 7.6 | -0.1 | 1.7\n213 | Restaurants and hotels | 6.0 | 5.9 | 1.2 | 1.1\n216 | All goods | 1.1 | 0.9 | 0.8 | 0.6\n217 | All services | 6.0 | 6.0 | 0.6 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n309 | Communication | 5.6 | 7.5 | -0.1 | 1.7\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.2 | 1.1\n315 | All goods | 1.1 | 0.8 | 0.8 | 0.6\n316 | All services | 6.1 | 6.0 | 0.7 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "309B 316B",
+      "truth": "true",
+      "output": "316A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 1.5 percentage points.\nFirst: CPI | Communication | 12-month | Mar 2024\nSecond: CPI | All services | 12-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nCommunication | 210A: 5.7 | 210B: 7.6 | 210C: -0.1 | 210D: 1.7\nRestaurants and hotels | 213A: 6.0 | 213B: 5.9 | 213C: 1.2 | 213D: 1.1\nAll goods | 216A: 1.1 | 216B: 0.9 | 216C: 0.8 | 216D: 0.6\nAll services | 217A: 6.0 | 217B: 6.0 | 217C: 0.6 | 217D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nCommunication | 309A: 5.6 | 309B: 7.5 | 309C: -0.1 | 309D: 1.7\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.2 | 312D: 1.1\nAll goods | 315A: 1.1 | 315B: 0.8 | 315C: 0.8 | 315D: 0.6\nAll services | 316A: 6.1 | 316B: 6.0 | 316C: 0.7 | 316D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "309D 316B",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "4-4",
+      "doc": "4",
+      "requests": [
+        "CPI | Recreation and culture | 12-month | Apr 2024",
+        "CPI | Recreation and culture | 12-month | Mar 2024"
+      ],
+      "claim": 30,
+      "short": [
+        "211",
+        "213",
+        "216",
+        "310",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 3.0 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Apr 2024\nSecond: CPI | Recreation and culture | 12-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n211 | Recreation and culture | 5.6 | 4.6 | 1.4 | 0.5\n213 | Restaurants and hotels | 5.9 | 6.1 | 0.7 | 0.9\n216 | All goods | 0.9 | -0.8 | 0.9 | -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n310 | Recreation and culture | 5.3 | 4.4 | 1.4 | 0.5\n312 | Restaurants and hotels | 5.8 | 6.0 | 0.7 | 0.9\n315 | All goods | 0.8 | -0.8 | 0.8 | -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "310B 310A",
+      "truth": "false",
+      "output": "211B 310B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 3.0 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Apr 2024\nSecond: CPI | Recreation and culture | 12-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nRecreation and culture | 211A: 5.6 | 211B: 4.6 | 211C: 1.4 | 211D: 0.5\nRestaurants and hotels | 213A: 5.9 | 213B: 6.1 | 213C: 0.7 | 213D: 0.9\nAll goods | 216A: 0.9 | 216B: -0.8 | 216C: 0.9 | 216D: -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nRecreation and culture | 310A: 5.3 | 310B: 4.4 | 310C: 1.4 | 310D: 0.5\nRestaurants and hotels | 312A: 5.8 | 312B: 6.0 | 312C: 0.7 | 312D: 0.9\nAll goods | 315A: 0.8 | 315B: -0.8 | 315C: 0.8 | 315D: -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "310D 310B",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "4-2",
+      "doc": "2",
+      "requests": [
+        "CPI | Recreation and culture | 12-month | Feb 2024",
+        "CPI | Recreation and culture | 12-month | Jan 2024"
+      ],
+      "claim": 46,
+      "short": [
+        "211",
+        "213",
+        "216",
+        "310",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 4.6 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Feb 2024\nSecond: CPI | Recreation and culture | 12-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n211 | Recreation and culture | 6.0 | 5.6 | 0.8 | 0.5\n213 | Restaurants and hotels | 7.1 | 6.0 | 2.0 | 1.0\n216 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n310 | Recreation and culture | 5.7 | 5.4 | 0.8 | 0.5\n312 | Restaurants and hotels | 7.0 | 6.0 | 1.9 | 1.0\n315 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "310B 310A",
+      "truth": "false",
+      "output": "310B 211B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 4.6 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Feb 2024\nSecond: CPI | Recreation and culture | 12-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nRecreation and culture | 211A: 6.0 | 211B: 5.6 | 211C: 0.8 | 211D: 0.5\nRestaurants and hotels | 213A: 7.1 | 213B: 6.0 | 213C: 2.0 | 213D: 1.0\nAll goods | 216A: 1.8 | 216B: 1.1 | 216C: 1.3 | 216D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nRecreation and culture | 310A: 5.7 | 310B: 5.4 | 310C: 0.8 | 310D: 0.5\nRestaurants and hotels | 312A: 7.0 | 312B: 6.0 | 312C: 1.9 | 312D: 1.0\nAll goods | 315A: 1.8 | 315B: 1.1 | 315C: 1.3 | 315D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "310B 310D",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "4-6",
+      "doc": "6",
+      "requests": [
+        "CPI | Recreation and culture | 12-month | Jun 2024",
+        "CPI | Recreation and culture | 12-month | May 2024"
+      ],
+      "claim": 37,
+      "short": [
+        "211",
+        "213",
+        "216",
+        "310",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 3.7 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Jun 2024\nSecond: CPI | Recreation and culture | 12-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n211 | Recreation and culture | 4.1 | 4.1 | 0.2 | 0.1\n213 | Restaurants and hotels | 5.8 | 6.3 | 0.5 | 0.9\n216 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n310 | Recreation and culture | 3.9 | 3.9 | 0.2 | 0.1\n312 | Restaurants and hotels | 5.8 | 6.2 | 0.5 | 0.9\n315 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "310B 310A",
+      "truth": "false",
+      "output": "211B 310B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 3.7 percentage points.\nFirst: CPI | Recreation and culture | 12-month | Jun 2024\nSecond: CPI | Recreation and culture | 12-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nRecreation and culture | 211A: 4.1 | 211B: 4.1 | 211C: 0.2 | 211D: 0.1\nRestaurants and hotels | 213A: 5.8 | 213B: 6.3 | 213C: 0.5 | 213D: 0.9\nAll goods | 216A: -1.3 | 216B: -1.4 | 216C: -0.2 | 216D: -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nRecreation and culture | 310A: 3.9 | 310B: 3.9 | 310C: 0.2 | 310D: 0.1\nRestaurants and hotels | 312A: 5.8 | 312B: 6.2 | 312C: 0.5 | 312D: 0.9\nAll goods | 315A: -1.3 | 315B: -1.4 | 315C: -0.2 | 315D: -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "310D 310B",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "3-5",
+      "doc": "5",
+      "requests": [
+        "CPIH | Transport | 1-month | May 2024",
+        "CPIH | Transport | 1-month | May 2023"
+      ],
+      "claim": 4,
+      "short": [
+        "209",
+        "213",
+        "216",
+        "308",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.4 percentage points.\nFirst: CPIH | Transport | 1-month | May 2024\nSecond: CPIH | Transport | 1-month | May 2023\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n209 | Transport | -0.1 | 0.3 | 0.3 | 0.7\n213 | Restaurants and hotels | 6.1 | 5.8 | 1.0 | 0.7\n216 | All goods | -0.8 | -1.3 | 0.6 | 0.0\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n308 | Transport | 0.1 | 0.5 | 0.4 | 0.7\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.0 | 0.7\n315 | All goods | -0.8 | -1.3 | 0.6 | 0.0\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "209D 209C",
+      "truth": "true",
+      "output": "308C 312C",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.4 percentage points.\nFirst: CPIH | Transport | 1-month | May 2024\nSecond: CPIH | Transport | 1-month | May 2023\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nTransport | 209A: -0.1 | 209B: 0.3 | 209C: 0.3 | 209D: 0.7\nRestaurants and hotels | 213A: 6.1 | 213B: 5.8 | 213C: 1.0 | 213D: 0.7\nAll goods | 216A: -0.8 | 216B: -1.3 | 216C: 0.6 | 216D: 0.0\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nTransport | 308A: 0.1 | 308B: 0.5 | 308C: 0.4 | 308D: 0.7\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.0 | 312D: 0.7\nAll goods | 315A: -0.8 | 315B: -1.3 | 315C: 0.6 | 315D: 0.0\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Transport | 1-month | May 2024 308D 31",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "3-3",
+      "doc": "3",
+      "requests": [
+        "CPIH | Transport | 1-month | Mar 2024",
+        "CPIH | Transport | 1-month | Mar 2023"
+      ],
+      "claim": 3,
+      "short": [
+        "209",
+        "213",
+        "216",
+        "308",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.3 percentage points.\nFirst: CPIH | Transport | 1-month | Mar 2024\nSecond: CPIH | Transport | 1-month | Mar 2023\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n209 | Transport | -0.4 | -0.1 | 0.3 | 0.6\n213 | Restaurants and hotels | 6.0 | 5.9 | 1.2 | 1.1\n216 | All goods | 1.1 | 0.9 | 0.8 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n308 | Transport | -0.1 | 0.1 | 0.3 | 0.6\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.2 | 1.1\n315 | All goods | 1.1 | 0.8 | 0.8 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "209D 209C",
+      "truth": "true",
+      "output": "308C 213D",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.3 percentage points.\nFirst: CPIH | Transport | 1-month | Mar 2024\nSecond: CPIH | Transport | 1-month | Mar 2023\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nTransport | 209A: -0.4 | 209B: -0.1 | 209C: 0.3 | 209D: 0.6\nRestaurants and hotels | 213A: 6.0 | 213B: 5.9 | 213C: 1.2 | 213D: 1.1\nAll goods | 216A: 1.1 | 216B: 0.9 | 216C: 0.8 | 216D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nTransport | 308A: -0.1 | 308B: 0.1 | 308C: 0.3 | 308D: 0.6\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.2 | 312D: 1.1\nAll goods | 315A: 1.1 | 315B: 0.8 | 315C: 0.8 | 315D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Transport | 1-month | Mar 2024 209C 20",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "3-1",
+      "doc": "1",
+      "requests": [
+        "CPIH | Transport | 1-month | Jan 2024",
+        "CPIH | Transport | 1-month | Jan 2023"
+      ],
+      "claim": 8,
+      "short": [
+        "209",
+        "213",
+        "216",
+        "308",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.8 percentage points.\nFirst: CPIH | Transport | 1-month | Jan 2024\nSecond: CPIH | Transport | 1-month | Jan 2023\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n209 | Transport | -1.3 | -0.5 | -3.6 | -2.8\n213 | Restaurants and hotels | 7.1 | 7.1 | -0.9 | -0.9\n216 | All goods | 1.9 | 1.8 | -0.3 | -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n308 | Transport | -1.1 | -0.3 | -3.6 | -2.8\n312 | Restaurants and hotels | 7.0 | 7.0 | -0.9 | -0.9\n315 | All goods | 1.9 | 1.8 | -0.3 | -0.4\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "209D 209C",
+      "truth": "true",
+      "output": "308A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.8 percentage points.\nFirst: CPIH | Transport | 1-month | Jan 2024\nSecond: CPIH | Transport | 1-month | Jan 2023\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nTransport | 209A: -1.3 | 209B: -0.5 | 209C: -3.6 | 209D: -2.8\nRestaurants and hotels | 213A: 7.1 | 213B: 7.1 | 213C: -0.9 | 213D: -0.9\nAll goods | 216A: 1.9 | 216B: 1.8 | 216C: -0.3 | 216D: -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nTransport | 308A: -1.1 | 308B: -0.3 | 308C: -3.6 | 308D: -2.8\nRestaurants and hotels | 312A: 7.0 | 312B: 7.0 | 312C: -0.9 | 312D: -0.9\nAll goods | 315A: 1.9 | 315B: 1.8 | 315C: -0.3 | 315D: -0.4\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Transport | 1-month | Jan 2024 308D 31",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "2-4",
+      "doc": "4",
+      "requests": [
+        "CPIH | Housing and household services | 12-month | Apr 2024",
+        "CPI | Housing and household services | 12-month | Apr 2024"
+      ],
+      "claim": -69,
+      "short": [
+        "205",
+        "213",
+        "216",
+        "305",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -6.9 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Apr 2024\nSecond: CPI | Housing and household services | 12-month | Apr 2024\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n205 | Housing and household services | 3.1 | 2.0 | 1.0 | -0.1\n213 | Restaurants and hotels | 5.9 | 6.1 | 0.7 | 0.9\n216 | All goods | 0.9 | -0.8 | 0.9 | -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n305 | Housing and household services | -1.6 | -4.9 | 0.9 | -2.5\n312 | Restaurants and hotels | 5.8 | 6.0 | 0.7 | 0.9\n315 | All goods | 0.8 | -0.8 | 0.8 | -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "205B 305B",
+      "truth": "false",
+      "output": "MISSING",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -6.9 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Apr 2024\nSecond: CPI | Housing and household services | 12-month | Apr 2024\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nHousing and household services | 205A: 3.1 | 205B: 2.0 | 205C: 1.0 | 205D: -0.1\nRestaurants and hotels | 213A: 5.9 | 213B: 6.1 | 213C: 0.7 | 213D: 0.9\nAll goods | 216A: 0.9 | 216B: -0.8 | 216C: 0.9 | 216D: -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nHousing and household services | 305A: -1.6 | 305B: -4.9 | 305C: 0.9 | 305D: -2.5\nRestaurants and hotels | 312A: 5.8 | 312B: 6.0 | 312C: 0.7 | 312D: 0.9\nAll goods | 315A: 0.8 | 315B: -0.8 | 315C: 0.8 | 315D: -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Housing and household services | 12-month | Apr 2024\nCPI |",
+      "finish": "stop",
+      "completion_tokens": 2,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "2-2",
+      "doc": "2",
+      "requests": [
+        "CPIH | Housing and household services | 12-month | Feb 2024",
+        "CPI | Housing and household services | 12-month | Feb 2024"
+      ],
+      "claim": -46,
+      "short": [
+        "205",
+        "213",
+        "216",
+        "305",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -4.6 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Feb 2024\nSecond: CPI | Housing and household services | 12-month | Feb 2024\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n205 | Housing and household services | 2.5 | 2.9 | 0.2 | 0.6\n213 | Restaurants and hotels | 7.1 | 6.0 | 2.0 | 1.0\n216 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n305 | Housing and household services | -2.1 | -1.7 | 0.1 | 0.4\n312 | Restaurants and hotels | 7.0 | 6.0 | 1.9 | 1.0\n315 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "205B 305B",
+      "truth": "false",
+      "output": "305B 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -4.6 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Feb 2024\nSecond: CPI | Housing and household services | 12-month | Feb 2024\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nHousing and household services | 205A: 2.5 | 205B: 2.9 | 205C: 0.2 | 205D: 0.6\nRestaurants and hotels | 213A: 7.1 | 213B: 6.0 | 213C: 2.0 | 213D: 1.0\nAll goods | 216A: 1.8 | 216B: 1.1 | 216C: 1.3 | 216D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nHousing and household services | 305A: -2.1 | 305B: -1.7 | 305C: 0.1 | 305D: 0.4\nRestaurants and hotels | 312A: 7.0 | 312B: 6.0 | 312C: 1.9 | 312D: 1.0\nAll goods | 315A: 1.8 | 315B: 1.1 | 315C: 1.3 | 315D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "305B 312B",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "2-6",
+      "doc": "6",
+      "requests": [
+        "CPIH | Housing and household services | 12-month | Jun 2024",
+        "CPI | Housing and household services | 12-month | Jun 2024"
+      ],
+      "claim": -70,
+      "short": [
+        "205",
+        "213",
+        "216",
+        "305",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -7.0 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Jun 2024\nSecond: CPI | Housing and household services | 12-month | Jun 2024\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n205 | Housing and household services | 2.1 | 2.3 | 0.3 | 0.4\n213 | Restaurants and hotels | 5.8 | 6.3 | 0.5 | 0.9\n216 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n305 | Housing and household services | -4.8 | -4.7 | 0.1 | 0.2\n312 | Restaurants and hotels | 5.8 | 6.2 | 0.5 | 0.9\n315 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "205B 305B",
+      "truth": "false",
+      "output": "MISSING",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = -7.0 percentage points.\nFirst: CPIH | Housing and household services | 12-month | Jun 2024\nSecond: CPI | Housing and household services | 12-month | Jun 2024\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nHousing and household services | 205A: 2.1 | 205B: 2.3 | 205C: 0.3 | 205D: 0.4\nRestaurants and hotels | 213A: 5.8 | 213B: 6.3 | 213C: 0.5 | 213D: 0.9\nAll goods | 216A: -1.3 | 216B: -1.4 | 216C: -0.2 | 216D: -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nHousing and household services | 305A: -4.8 | 305B: -4.7 | 305C: 0.1 | 305D: 0.2\nRestaurants and hotels | 312A: 5.8 | 312B: 6.2 | 312C: 0.5 | 312D: 0.9\nAll goods | 315A: -1.3 | 315B: -1.4 | 315C: -0.2 | 315D: -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "305D 315D",
+      "finish": "stop",
+      "completion_tokens": 2,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "6-4",
+      "doc": "4",
+      "requests": [
+        "CPIH | Education | 12-month | Apr 2024",
+        "CPIH | Education | 12-month | Apr 2023"
+      ],
+      "claim": 0,
+      "short": [
+        "212",
+        "213",
+        "216",
+        "311",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Apr 2024\nSecond: CPIH | Education | 12-month | Apr 2023\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n212 | Education | 4.5 | 4.5 | 0.0 | 0.0\n213 | Restaurants and hotels | 5.9 | 6.1 | 0.7 | 0.9\n216 | All goods | 0.9 | -0.8 | 0.9 | -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\n311 | Education | 4.5 | 4.5 | 0.0 | 0.0\n312 | Restaurants and hotels | 5.8 | 6.0 | 0.7 | 0.9\n315 | All goods | 0.8 | -0.8 | 0.8 | -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "MISSING",
+      "truth": "missing",
+      "output": "311A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Apr 2024\nSecond: CPIH | Education | 12-month | Apr 2023\nTable 2 CPIH rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nEducation | 212A: 4.5 | 212B: 4.5 | 212C: 0.0 | 212D: 0.0\nRestaurants and hotels | 213A: 5.9 | 213B: 6.1 | 213C: 0.7 | 213D: 0.9\nAll goods | 216A: 0.9 | 216B: -0.8 | 216C: 0.9 | 216D: -0.8\nTable 3 CPI rates in %. Columns: A 12-month Mar 2024, B 12-month Apr 2024, C 1-month Apr 2023, D 1-month Apr 2024\nEducation | 311A: 4.5 | 311B: 4.5 | 311C: 0.0 | 311D: 0.0\nRestaurants and hotels | 312A: 5.8 | 312B: 6.0 | 312C: 0.7 | 312D: 0.9\nAll goods | 315A: 0.8 | 315B: -0.8 | 315C: 0.8 | 315D: -0.8\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Education | 12-month | Apr 2024 212D\nC",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "6-6",
+      "doc": "6",
+      "requests": [
+        "CPIH | Education | 12-month | Jun 2024",
+        "CPIH | Education | 12-month | Jun 2023"
+      ],
+      "claim": 0,
+      "short": [
+        "212",
+        "213",
+        "216",
+        "311",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Jun 2024\nSecond: CPIH | Education | 12-month | Jun 2023\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n212 | Education | 4.5 | 4.5 | 0.0 | 0.0\n213 | Restaurants and hotels | 5.8 | 6.3 | 0.5 | 0.9\n216 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\n311 | Education | 4.5 | 4.5 | 0.0 | 0.0\n312 | Restaurants and hotels | 5.8 | 6.2 | 0.5 | 0.9\n315 | All goods | -1.3 | -1.4 | -0.2 | -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "MISSING",
+      "truth": "missing",
+      "output": "311A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Jun 2024\nSecond: CPIH | Education | 12-month | Jun 2023\nTable 2 CPIH rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nEducation | 212A: 4.5 | 212B: 4.5 | 212C: 0.0 | 212D: 0.0\nRestaurants and hotels | 213A: 5.8 | 213B: 6.3 | 213C: 0.5 | 213D: 0.9\nAll goods | 216A: -1.3 | 216B: -1.4 | 216C: -0.2 | 216D: -0.3\nTable 3 CPI rates in %. Columns: A 12-month May 2024, B 12-month Jun 2024, C 1-month Jun 2023, D 1-month Jun 2024\nEducation | 311A: 4.5 | 311B: 4.5 | 311C: 0.0 | 311D: 0.0\nRestaurants and hotels | 312A: 5.8 | 312B: 6.2 | 312C: 0.5 | 312D: 0.9\nAll goods | 315A: -1.3 | 315B: -1.4 | 315C: -0.2 | 315D: -0.3\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Education | 12-month | Jun 2024 212D\nC",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "6-2",
+      "doc": "2",
+      "requests": [
+        "CPIH | Education | 12-month | Feb 2024",
+        "CPIH | Education | 12-month | Feb 2023"
+      ],
+      "claim": 0,
+      "short": [
+        "212",
+        "213",
+        "216",
+        "311",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Feb 2024\nSecond: CPIH | Education | 12-month | Feb 2023\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n212 | Education | 4.5 | 4.5 | 0.0 | 0.0\n213 | Restaurants and hotels | 7.1 | 6.0 | 2.0 | 1.0\n216 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\n311 | Education | 4.5 | 4.5 | 0.0 | 0.0\n312 | Restaurants and hotels | 7.0 | 6.0 | 1.9 | 1.0\n315 | All goods | 1.8 | 1.1 | 1.3 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "MISSING",
+      "truth": "missing",
+      "output": "311A 312B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.0 percentage points.\nFirst: CPIH | Education | 12-month | Feb 2024\nSecond: CPIH | Education | 12-month | Feb 2023\nTable 2 CPIH rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nEducation | 212A: 4.5 | 212B: 4.5 | 212C: 0.0 | 212D: 0.0\nRestaurants and hotels | 213A: 7.1 | 213B: 6.0 | 213C: 2.0 | 213D: 1.0\nAll goods | 216A: 1.8 | 216B: 1.1 | 216C: 1.3 | 216D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Jan 2024, B 12-month Feb 2024, C 1-month Feb 2023, D 1-month Feb 2024\nEducation | 311A: 4.5 | 311B: 4.5 | 311C: 0.0 | 311D: 0.0\nRestaurants and hotels | 312A: 7.0 | 312B: 6.0 | 312C: 1.9 | 312D: 1.0\nAll goods | 315A: 1.8 | 315B: 1.1 | 315C: 1.3 | 315D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "CPIH | Education | 12-month | Feb 2024 212D\nC",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "length",
+      "copy_completion_tokens": 24
+    },
+    {
+      "id": "5-5",
+      "doc": "5",
+      "requests": [
+        "CPI | Health | 1-month | May 2024",
+        "CPI | Furniture and household goods | 1-month | May 2024"
+      ],
+      "claim": 1,
+      "short": [
+        "207",
+        "208",
+        "213",
+        "216",
+        "306",
+        "307",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.1 percentage points.\nFirst: CPI | Health | 1-month | May 2024\nSecond: CPI | Furniture and household goods | 1-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n207 | Furniture and household goods | -0.9 | -1.8 | 1.1 | 0.2\n208 | Health | 6.8 | 6.3 | 0.6 | 0.2\n213 | Restaurants and hotels | 6.1 | 5.8 | 1.0 | 0.7\n216 | All goods | -0.8 | -1.3 | 0.6 | 0.0\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\n306 | Furniture and household goods | -1.0 | -1.9 | 1.1 | 0.2\n307 | Health | 6.7 | 6.2 | 0.6 | 0.2\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.0 | 0.7\n315 | All goods | -0.8 | -1.3 | 0.6 | 0.0\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "307D 306D",
+      "truth": "false",
+      "output": "306A 307B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.1 percentage points.\nFirst: CPI | Health | 1-month | May 2024\nSecond: CPI | Furniture and household goods | 1-month | May 2024\nTable 2 CPIH rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nFurniture and household goods | 207A: -0.9 | 207B: -1.8 | 207C: 1.1 | 207D: 0.2\nHealth | 208A: 6.8 | 208B: 6.3 | 208C: 0.6 | 208D: 0.2\nRestaurants and hotels | 213A: 6.1 | 213B: 5.8 | 213C: 1.0 | 213D: 0.7\nAll goods | 216A: -0.8 | 216B: -1.3 | 216C: 0.6 | 216D: 0.0\nTable 3 CPI rates in %. Columns: A 12-month Apr 2024, B 12-month May 2024, C 1-month May 2023, D 1-month May 2024\nFurniture and household goods | 306A: -1.0 | 306B: -1.9 | 306C: 1.1 | 306D: 0.2\nHealth | 307A: 6.7 | 307B: 6.2 | 307C: 0.6 | 307D: 0.2\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.0 | 312D: 0.7\nAll goods | 315A: -0.8 | 315B: -1.3 | 315C: 0.6 | 315D: 0.0\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "306D 307D",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "5-1",
+      "doc": "1",
+      "requests": [
+        "CPI | Health | 1-month | Jan 2024",
+        "CPI | Furniture and household goods | 1-month | Jan 2024"
+      ],
+      "claim": 45,
+      "short": [
+        "207",
+        "208",
+        "213",
+        "216",
+        "306",
+        "307",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 4.5 percentage points.\nFirst: CPI | Health | 1-month | Jan 2024\nSecond: CPI | Furniture and household goods | 1-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n207 | Furniture and household goods | 2.5 | 0.5 | -1.1 | -3.1\n208 | Health | 7.5 | 7.0 | 1.8 | 1.3\n213 | Restaurants and hotels | 7.1 | 7.1 | -0.9 | -0.9\n216 | All goods | 1.9 | 1.8 | -0.3 | -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\n306 | Furniture and household goods | 2.5 | 0.4 | -1.1 | -3.1\n307 | Health | 7.3 | 6.9 | 1.7 | 1.3\n312 | Restaurants and hotels | 7.0 | 7.0 | -0.9 | -0.9\n315 | All goods | 1.9 | 1.8 | -0.3 | -0.4\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "307D 306D",
+      "truth": "false",
+      "output": "307A 306B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 4.5 percentage points.\nFirst: CPI | Health | 1-month | Jan 2024\nSecond: CPI | Furniture and household goods | 1-month | Jan 2024\nTable 2 CPIH rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nFurniture and household goods | 207A: 2.5 | 207B: 0.5 | 207C: -1.1 | 207D: -3.1\nHealth | 208A: 7.5 | 208B: 7.0 | 208C: 1.8 | 208D: 1.3\nRestaurants and hotels | 213A: 7.1 | 213B: 7.1 | 213C: -0.9 | 213D: -0.9\nAll goods | 216A: 1.9 | 216B: 1.8 | 216C: -0.3 | 216D: -0.4\nTable 3 CPI rates in %. Columns: A 12-month Dec 2023, B 12-month Jan 2024, C 1-month Jan 2023, D 1-month Jan 2024\nFurniture and household goods | 306A: 2.5 | 306B: 0.4 | 306C: -1.1 | 306D: -3.1\nHealth | 307A: 7.3 | 307B: 6.9 | 307C: 1.7 | 307D: 1.3\nRestaurants and hotels | 312A: 7.0 | 312B: 7.0 | 312C: -0.9 | 312D: -0.9\nAll goods | 315A: 1.9 | 315B: 1.8 | 315C: -0.3 | 315D: -0.4\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "306D 307D",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    },
+    {
+      "id": "5-3",
+      "doc": "3",
+      "requests": [
+        "CPI | Health | 1-month | Mar 2024",
+        "CPI | Furniture and household goods | 1-month | Mar 2024"
+      ],
+      "claim": 2,
+      "short": [
+        "207",
+        "208",
+        "213",
+        "216",
+        "306",
+        "307",
+        "312",
+        "315"
+      ],
+      "prompt": "Find the two evidence cells in order. Each cell ID is its row code followed by its column letter. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.2 percentage points.\nFirst: CPI | Health | 1-month | Mar 2024\nSecond: CPI | Furniture and household goods | 1-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n207 | Furniture and household goods | 0.1 | -0.9 | 1.3 | 0.3\n208 | Health | 6.6 | 6.7 | 0.4 | 0.4\n213 | Restaurants and hotels | 6.0 | 5.9 | 1.2 | 1.1\n216 | All goods | 1.1 | 0.9 | 0.8 | 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\n306 | Furniture and household goods | 0.0 | -0.9 | 1.3 | 0.3\n307 | Health | 6.5 | 6.6 | 0.4 | 0.4\n312 | Restaurants and hotels | 6.0 | 5.8 | 1.2 | 1.1\n315 | All goods | 1.1 | 0.8 | 0.8 | 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "gold": "307D 306D",
+      "truth": "false",
+      "output": "306A 307B",
+      "copy_prompt": "Find the two evidence cells in order. Copy each cell ID printed just before its value. If either exact rate or date is absent, reply MISSING. Do not substitute a different period.\nClaim: first minus second = 0.2 percentage points.\nFirst: CPI | Health | 1-month | Mar 2024\nSecond: CPI | Furniture and household goods | 1-month | Mar 2024\nTable 2 CPIH rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nFurniture and household goods | 207A: 0.1 | 207B: -0.9 | 207C: 1.3 | 207D: 0.3\nHealth | 208A: 6.6 | 208B: 6.7 | 208C: 0.4 | 208D: 0.4\nRestaurants and hotels | 213A: 6.0 | 213B: 5.9 | 213C: 1.2 | 213D: 1.1\nAll goods | 216A: 1.1 | 216B: 0.9 | 216C: 0.8 | 216D: 0.6\nTable 3 CPI rates in %. Columns: A 12-month Feb 2024, B 12-month Mar 2024, C 1-month Mar 2023, D 1-month Mar 2024\nFurniture and household goods | 306A: 0.0 | 306B: -0.9 | 306C: 1.3 | 306D: 0.3\nHealth | 307A: 6.5 | 307B: 6.6 | 307C: 0.4 | 307D: 0.4\nRestaurants and hotels | 312A: 6.0 | 312B: 5.8 | 312C: 1.2 | 312D: 1.1\nAll goods | 315A: 1.1 | 315B: 0.8 | 315C: 0.8 | 315D: 0.6\nReply only with two cell IDs separated by one space (format 999A 888B), or MISSING.",
+      "copy_output": "306D 307D",
+      "finish": "stop",
+      "completion_tokens": 9,
+      "copy_finish": "stop",
+      "copy_completion_tokens": 9
+    }
+  ]
+}
