@@ -14,7 +14,7 @@ The paper is `paper/BUI_WP001.md`; the website in `docs/` is built from it.
 | `data/bui_wp001_panel.csv` | The 23-country panel, 69 columns; missing values are NA |
 | `data/results.json` | Every computed number in the paper |
 | `data/sources.json` | Sources, access dates and the 66 documented gaps |
-| `data/canon.json` | The 25 reviewed works, with what each gets right and misses |
+| `data/canon.json` | 26 works with contributions, limitations and evidence level |
 | `data/prespec.json` | Hypotheses, signs and the kill rule fixed before the analysis |
 | `data/raw/` | Inputs, as collected |
 | `data/snapshots/` | Recurring price, exchange-rate and pricing-page snapshots (written by the scheduled workflow) |
@@ -24,10 +24,11 @@ The paper is `paper/BUI_WP001.md`; the website in `docs/` is built from it.
 
 ## Replicate
 
-Python 3.11 or later. No network is needed for the first step.
+Use Python 3.11 or later. After installing the dependencies, the rebuild runs offline.
 
 ```
 python -m pip install -r requirements.txt
+python scripts/build_sources.py
 python scripts/run_analysis.py      # panel, results, figures, paper
 python scripts/build_site.py        # docs/
 python scripts/verify_site.py       # site equals the paper and data; leak and size checks

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "invoices",
+    "o200k_base": {"en": 38, "pt-BR": 45},
+    "pt-BR": "Some apenas as faturas em aberto. A lista é 125 (paga), 74 (em aberto), 39 (em aberto) e 8 (cancelada). Responda apenas com o número inteiro.",
+    "en": "Add only the outstanding invoices. The list is 125 (paid), 74 (outstanding), 39 (outstanding) and 8 (cancelled). Return only the integer.",
+    "answer": "113"
+  },
+  {
+    "id": "stock",
+    "o200k_base": {"en": 58, "pt-BR": 62},
+    "pt-BR": "Cada item indica código, estoque e mínimo. A lista é A 7 7, B 2 4, C 9 5, D 0 1. Retorne apenas os códigos com estoque abaixo do mínimo, em ordem alfabética, separados por vírgula e sem espaços.",
+    "en": "Each entry gives a code, stock level and minimum. The list is A 7 7, B 2 4, C 9 5, D 0 1. Return only the codes with stock below the minimum, in alphabetical order, separated by commas without spaces.",
+    "answer": "B,D"
+  },
+  {
+    "id": "deduplicate",
+    "o200k_base": {"en": 39, "pt-BR": 48},
+    "pt-BR": "Remova os códigos repetidos de 07,13,04,13,07,10. Preserve a primeira ocorrência de cada código e os zeros à esquerda. Retorne apenas a lista separada por vírgulas, sem espaços.",
+    "en": "Remove duplicate codes from 07,13,04,13,07,10. Keep the first occurrence of each code and preserve leading zeros. Return only the comma-separated list, without spaces.",
+    "answer": "07,13,04,10"
+  }
+]

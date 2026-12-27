@@ -1,6 +1,6 @@
 {
- "accessed": "2026-12-25",
- "n_sources": 498,
+ "accessed": "2026-12-26",
+ "n_sources": 499,
  "sources": [
   {
    "id": "aei_v1",
@@ -6477,6 +6477,19 @@
    "used_for": "Definition of the 2% affordability line: denominator is monthly GNI per capita, scope low- and middle-income countries",
    "key_quote": "By 2025, entry-level broadband services should be made affordable in low- and middle-income countries (LMICs) at less than 2% of monthly Gross National Income (GNI) per capita",
    "collector": "manual"
+  },
+  {
+   "id": "review_aihours",
+   "title": "It’s Not Me, It’s You: The Unequal Labour Cost of Premium AI Across Countries",
+   "author_org": "Lilia-Eliana Popescu-Apreutesei; Mihai-Sorin Iosupescu",
+   "date_published": "2026-10-12",
+   "url": "https://ssrn.com/abstract=7602177",
+   "accessed": "2026-12-26",
+   "source_type": "primary",
+   "evidence_level": "abstract",
+   "used_for": "Previous work on hours of pay. Abstract and metadata only. No estimates used as inputs.",
+   "key_quote": "We compare the labour cost of monthly AI subscriptions across 43 OECD and European Union countries.",
+   "collector": "review"
   }
  ],
  "gaps": [

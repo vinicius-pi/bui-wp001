@@ -114,6 +114,70 @@ with tempfile.TemporaryDirectory() as tmp:
     check("docs/ is current: a fresh build gives the same bytes, SVG and data files included",[f for f in fs if not os.path.isfile(os.path.join(DOCS,f)) or not filecmp.cmp(os.path.join(tmp,f),os.path.join(DOCS,f),shallow=False)],f"({len(fs)} files)")
 check("figures in docs/ are the files written by run_analysis.py",[f for f in os.listdir(os.path.join(ROOT,"figures")) if not filecmp.cmp(os.path.join(ROOT,"figures",f),os.path.join(DOCS,"figures",f),shallow=False) or f'src="figures/{f}"' not in H["wp001.html"]])
 
+# Independent checks for the first screen, linked evidence and offline pilot.
+home=H["index.html"]
+panel={r[0]:dict(zip(C[0],r)) for r in C[1:]}
+def pay_share(code,plan):
+    row=panel[code]
+    return 100*float(row[plan+"_checkout_usd"])/float(row["dev_wage_month_gross_nominal_usd"])
+interviews=json.loads(read("data","results.json"))["E2_builders_lower_prices"]["all"]
+facts=[f'Go costs <strong>{pay_share("NGA","go"):.2f}%</strong>',
+       f'{pay_share("USA","pro200")*40*52/1200:.1f} hours of median gross developer pay in the US and {pay_share("KEN","pro200")*40*52/1200:.1f} hours in Kenya',
+       f'In the US, <strong>{pay_share("USA","pro200"):.1f}%</strong>',
+       f'{pay_share("BRA","pro200")*40*52/1200:.1f} hours here and {pay_share("USA","pro200")*40*52/1200:.1f} there',
+       f'{interviews["mh_rd_pp"]:.1f} percentage points',f'{interviews["n"]:,} interviews',
+       '135 tokens in English','155 in Brazilian Portuguese', 'No paid runs have been made',
+       'wp001.html#s3-2','wp001.html#s4-3','wp001.html#s3-3','audit.html#where-the-thesis-failed-or-weakened']
+check("homepage findings match checkout data and interview analysis",[f for f in facts if f not in home])
+check("identity, support, disclosures and replication route",
+      [f for f,h in H.items() if any(s not in h for s in ('index.html#about','index.html#support','https://github.com/vinicius-pi/bui-wp001'))]
+      +[s for s in ('Vinicius','use AI extensively','API credits','disclose support','no right to approve','Proposed study') if s not in home]
+      +[f for f in ('wp001.html','audit.html') if 'github.com/vinicius-pi/bui-wp001/tree/' not in H[f]])
+
+sys.path.insert(0,os.path.join(ROOT,"scripts","site"))
+review_key="popescu2026aihours"
+cited=set(re.findall(r"@(\w+)",BODY))
+bib=set(re.findall(r"(?m)^@\w+\{(\w+),",read("paper","BUI_WP001.bib")))
+sources=json.loads(read("data","sources.json"))
+sources_by_id={s["id"]:s for s in sources["sources"]}
+check("all bibliography keys cited and the literature update is traceable",
+      list(cited^bib)+list(cited^set(R))+
+      [key for key in ("oh2026localised",review_key) if key not in S or key not in cited or key not in G["canon.html"].ids]+
+      [key for key in ("review_aihours","bbc_target2") if key not in sources_by_id]+
+      [key for key in ("title","url") if S[review_key][key]!=sources_by_id["review_aihours"][key]]+
+      [s for s in ("modelled net earnings","median gross developer pay","26 literature entries") if s not in BODY]+
+      [s for s in ("#popescu2026aihours","#oh2026localised","SSRN abstract") if s not in H["canon.html"]])
+check("research agenda, sponsorship and pilot are distinct and reachable",
+      [f for f,h in H.items() if 'index.html#agenda' not in h]+
+      [i for i in ("entry","work","justice","agenda","support","pilot","about") if i not in G["index.html"].ids]+
+      [s for s in ("personal sponsor","directly from a provider","spending limit","spreadsheet","legal aid","payment method") if s not in home])
+check("all five plan ratios use gross monthly developer pay",
+      [(code,plan) for code,row in panel.items() for plan in ("go","plus","pro100","pro200","pro500")
+       if not (abs(pay_share(code,plan)-float(row["pwr_"+plan+"_dev_pct"])) <= 0.0002)])
+import score_pilot
+tasks=score_pilot.load_tasks()
+check("published prompt counts match the checked pilot",
+      [lang for lang,n in (("en",[38,58,39]),("pt-BR",[45,62,48])) if [t["o200k_base"][lang] for t in tasks]!=n])
+expected_answers={"invoices":str(74+39),"stock":"B,D","deduplicate":",".join(dict.fromkeys("07,13,04,13,07,10".split(",")))}
+bad=[] if {t['id']:t['answer'] for t in tasks}==expected_answers else ["answer key"]
+attempts=[dict(id=t["id"],language=l,output=" "+t["answer"]+" " if l=="en" else "",usd="0.01")
+          for t in tasks for l in ("en","pt-BR")]
+for t in tasks:
+    for key in ("pt-BR","en","answer"):
+        if t[key] not in home: bad.append(t["id"]+" missing "+key)
+attempts[0]["output"]="incorrect"
+result=score_pilot.score(tasks,attempts)
+en,pt=[result["by_language"][lang] for lang in ("en","pt-BR")]
+if not result["complete"] or en["correct"]!=2 or str(en["usd_per_correct"])!="0.015": bad.append("cost of failures")
+if pt["correct"] or pt["usd_per_correct"] is not None or str(pt["usd"])!="0.03": bad.append("no correct answers")
+partial=score_pilot.score(tasks,attempts[:-1])
+if partial["complete"] or any(v["usd_per_correct"] is not None for v in partial["by_language"].values()): bad.append("partial batch")
+for change in (dict(usd="-1"),dict(usd="NaN"),dict(language="fr"),dict(output=None),dict(id="stock")):
+    try: score_pilot.score(tasks,[dict(attempts[0],**change)]+attempts[1:])
+    except ValueError: continue
+    bad.append("accepted invalid response "+repr(change))
+check("paired tasks, failed attempts, partial runs, no successes and invalid input",bad)
+
 # 5. size
 r=subprocess.run(["git","-C",ROOT,"-c","core.quotepath=off","ls-files","-co","--exclude-standard"],capture_output=True,text=True,encoding="utf-8")
 fs=[f for f in r.stdout.splitlines() if os.path.isfile(os.path.join(ROOT,f))]; mb=sum(os.path.getsize(os.path.join(ROOT,f)) for f in fs)/1e6

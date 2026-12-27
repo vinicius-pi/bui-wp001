@@ -43,7 +43,7 @@
   // On short lines readers can compare a few related measures at a time.
   // Column one stays visible. The complete table is also the no-script fallback.
   const views = {
-    "table-1": {Pro: [6,7,8], "Go & Plus": [4,5,9], Pay: [2,3]},
+    "table-1": {Plans: [4,5,7], Pro: [6,7,8], "Go & Plus": [4,5,9], Pay: [2,3]},
     "table-2": {Results: [2,3,4], Checks: [5,6], "Partial ρ": [7,8]},
     "table-3": {Bounds: [4,5], "No assumption": [2,3], Observed: [6]},
     "table-4": {Interviews: [2,3], Difference: [4], Income: [5,6]},

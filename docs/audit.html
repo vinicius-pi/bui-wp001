@@ -11,7 +11,7 @@
 <body class="reading">
 <header class="top"><div class="frame">
 <a class="brand" href="index.html" aria-label="Bureau for Universal Intelligence home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
-<nav aria-label="Main"><a href="wp001.html">Research</a><a href="data.html">Compare countries</a><a href="audit.html" aria-current=page>Methods</a><a href="index.html#about">About</a></nav></div></header><main>
+<nav aria-label="Main"><a href="wp001.html">Research</a><a href="data.html">Compare countries</a><a href="audit.html" aria-current=page>Methods</a><a href="index.html#agenda">Agenda</a><a href="index.html#about">About</a><a href="index.html#support">Support</a></nav></div></header><main>
 <article id="audit" class="frame">
 <header class="opener" id="start"><div><p class="edition screen">Methods <span>/</span> December 2026</p>
 <h1>Replication <em>audit</em><span class="colon">:</span> <span class="subtitle">BUI Working Paper No. 001</span></h1></div><a class="landscape" href="#art" title="William Michael Harnett, The Banker’s Table (1877). The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21." data-credit="William Michael Harnett, The Banker’s Table (1877). The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21.">
@@ -20,7 +20,8 @@
 <div class="reader"><nav class="toc" aria-label="Contents">
 <div class="toc-head"><span>Contents</span><button type="button" hidden aria-expanded="false" aria-controls="sections">Contents</button><a href="#start" aria-label="Back to the top">Top ↑</a></div>
 <ol id="sections"><li><a href="#primary-source-checks">Primary-source checks</a></li><li><a href="#strongest-findings">Strongest findings</a></li><li><a href="#where-the-thesis-failed-or-weakened">Where the thesis failed or weakened</a></li><li><a href="#links-and-size">Links and size</a></li><li><a href="#na-gaps-all-66-with-reasons-are-in-data-sources-json">NA gaps</a></li><li><a href="#still-open">Still open</a></li><li><a href="#replicate">Replicate</a></li></ol></nav><div class="text">
-<p>25 December 2026. Rebuild with <code>python scripts/run_analysis.py</code> (add <code>--urls</code> to re-test links). All 9 built-in sanity checks pass. On one machine, two runs with different hash seeds give identical files. Across machines (Windows with Python 3.11, Linux with Python 3.13) every number in <code>data/results.json</code> agrees to a relative tolerance of 1e-9; the largest difference seen is 3.5e-11, which is floating-point noise. The paper, its tables, the figures and the website are identical byte for byte.</p>
+<p>The original 25 December 2026 release passed all 9 built-in sanity checks. Across machines (Windows with Python 3.11, Linux with Python 3.13) every number in <code>data/results.json</code> agreed within a relative tolerance of 1e-9. The largest difference was 3.5e-11.</p>
+<p>The 26 December 2026 revision adds an earlier study of hours of pay, clarifies who was interviewed and distinguishes model assumptions from observed costs and behaviour. It also restores the Broadband Commission source to the rebuild inputs. The panel and statistical results are unchanged. The proposed studies on the homepage are separate from WP001.</p>
 <h2 id="primary-source-checks">Primary-source checks</h2>
 <ol>
 <li><strong>Anthropic's accounts come from its own filing.</strong> Note 8 (Supplemental Financial Information) and the statement of operations were read in full in Amendment No. 2 to Form S-1, filed 10 November 2026; the table file of the final prospectus (Form 424B4, 19 November 2026) has the same figures. Nine months to September 2026, US$ billion, unaudited: revenue 33.242, cost of revenue 4.812, all compute 18.808, R&amp;D 19.240, operating loss 1.260. The filing reports no gross-margin line, so 85.5% is our division. 43% is the margin after all compute, before staff and marketing; the operating margin is −3.8%.</li>
@@ -51,8 +52,8 @@
 </ul>
 <h2 id="links-and-size">Links and size</h2>
 <ul>
-<li><strong>Sources:</strong> 481 of 493 URLs load (97.6%). Ten refuse scripts (403), among them sec.gov and TechCrunch, and two gave no answer to the scripted check: the Microsoft Q2 PDF and planalto.gov.br. None is dead.</li>
-<li><strong>Gap log:</strong> 45 more URLs, mostly failed attempts kept as a record: 16 load, 21 refuse, 8 are dead.</li>
+<li><strong>Sources checked on 26 December 2026.</strong> Of 495 distinct URLs, 481 loaded, 12 refused scripted access (including SSRN), and two gave no answer (the Microsoft Q1 PDF and planalto.gov.br). No source returned 404 or 410. A response does not verify a claim.</li>
+<li><strong>Gap log.</strong> Of 45 additional URLs documenting gaps, 16 loaded, 20 refused scripted access, one timed out and eight returned 404 or 410. These are failed or incomplete leads, separate from the source list.</li>
 <li><strong>Folder:</strong> about 8 MB with the website in <code>docs/</code>, no single file over 5 MB.</li>
 </ul>
 <h2 id="na-gaps-all-66-with-reasons-are-in-data-sources-json">NA gaps (all 66, with reasons, are in <code>data/sources.json</code>)</h2>
@@ -72,13 +73,14 @@
 <li><strong>India's weight:</strong> it supplies 545 of the 954 answers from high-ratio countries behind finding 4.</li>
 <li><strong>Keyword matching</strong> in Table 4 is imperfect: in a manual read, about 28 of 40 public-provision and 34 of 40 regional-pricing matches were right.</li>
 <li><strong>Plan versus practice:</strong> the plan named no test month and left the H2 measure loose. Both choices are disclosed in section 2.2 and <code>data/prespec.json</code>.</li>
-<li><strong>Close prior work:</strong> Oh (2026) on prices and Anthropic's own income gradients. New here are the developer-pay ratio, the within-country builder comparison and the governance test.</li>
-<li><strong>Length:</strong> 8,477 words of prose against a limit of 8,500; about 9,800 with tables.</li>
+<li><strong>Close prior work.</strong> Oh (2026) studies international pricing. Popescu-Apreutesei and Iosupescu (2026) already compare AI subscriptions in hours of work. Their abstract describes modelled net earnings at the national average wage. BUI uses gross developer medians and also compares requests within countries. Anthropic has reported the income gradient in usage. BUI makes no priority claim for these measures.</li>
+<li><strong>Length.</strong> The revised paper has 8,355 words of prose against a limit of 8,500. Including tables, the count is 9,662.</li>
 </ol>
-<h2 id="replicate">Replicate</h2>
-<p>Run from the root of the repository. Tested with Python 3.11 on Windows and Python 3.13 on Linux. The first script needs no network: it reads the files in <code>data/raw</code> and rebuilds the panel, tables, figures and paper.</p>
+<h2 id="replicate">Replicate</h2><p class="screen">Start with the <a href="https://github.com/vinicius-pi/bui-wp001/tree/main">WP001 source code and inputs on GitHub</a>. These are BUI’s own checks. Independent replication is welcome.</p>
+<p>Run from the root of the repository. After installing dependencies, the scripts rebuild the sources, literature review, panel, tables, figures, paper and website offline.</p>
 <ol>
 <li><code>python -m pip install -r requirements.txt</code></li>
+<li><code>python scripts/build_sources.py</code></li>
 <li><code>python scripts/run_analysis.py</code></li>
 <li><code>python scripts/build_site.py</code></li>
 <li><code>python scripts/verify_site.py</code></li>
@@ -92,7 +94,7 @@
 </main>
 <p class="frame art-credit screen" id="art">William Michael Harnett, <a href="https://www.metmuseum.org/art/collection/search/10994"><em>The Banker’s Table</em></a>, 1877. The Metropolitan Museum of Art, Purchase, Elihu Root Jr. Gift, 1956, 56.21. Public domain.</p>
 <footer class="foot frame"><span>Bureau for Universal Intelligence</span>
-<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="https://github.com/vinicius-pi/bui-wp001">GitHub</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
 
 <script src="reader.js"></script>
 </body>

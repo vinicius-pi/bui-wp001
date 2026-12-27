@@ -1,6 +1,8 @@
 # Replication audit: BUI Working Paper No. 001
 
-25 December 2026. Rebuild with `python scripts/run_analysis.py` (add `--urls` to re-test links). All 9 built-in sanity checks pass. On one machine, two runs with different hash seeds give identical files. Across machines (Windows with Python 3.11, Linux with Python 3.13) every number in `data/results.json` agrees to a relative tolerance of 1e-9; the largest difference seen is 3.5e-11, which is floating-point noise. The paper, its tables, the figures and the website are identical byte for byte.
+The original 25 December 2026 release passed all 9 built-in sanity checks. Across machines (Windows with Python 3.11, Linux with Python 3.13) every number in `data/results.json` agreed within a relative tolerance of 1e-9. The largest difference was 3.5e-11.
+
+The 26 December 2026 revision adds an earlier study of hours of pay, clarifies who was interviewed and distinguishes model assumptions from observed costs and behaviour. It also restores the Broadband Commission source to the rebuild inputs. The panel and statistical results are unchanged. The proposed studies on the homepage are separate from WP001.
 
 ## Primary-source checks
 
@@ -30,8 +32,8 @@
 
 ## Links and size
 
-- **Sources:** 481 of 493 URLs load (97.6%). Ten refuse scripts (403), among them sec.gov and TechCrunch, and two gave no answer to the scripted check: the Microsoft Q2 PDF and planalto.gov.br. None is dead.
-- **Gap log:** 45 more URLs, mostly failed attempts kept as a record: 16 load, 21 refuse, 8 are dead.
+- **Sources checked on 26 December 2026.** Of 495 distinct URLs, 481 loaded, 12 refused scripted access (including SSRN), and two gave no answer (the Microsoft Q1 PDF and planalto.gov.br). No source returned 404 or 410. A response does not verify a claim.
+- **Gap log.** Of 45 additional URLs documenting gaps, 16 loaded, 20 refused scripted access, one timed out and eight returned 404 or 410. These are failed or incomplete leads, separate from the source list.
 - **Folder:** about 8 MB with the website in `docs/`, no single file over 5 MB.
 
 ## NA gaps (all 66, with reasons, are in `data/sources.json`)
@@ -51,17 +53,18 @@
 3. **India's weight:** it supplies 545 of the 954 answers from high-ratio countries behind finding 4.
 4. **Keyword matching** in Table 4 is imperfect: in a manual read, about 28 of 40 public-provision and 34 of 40 regional-pricing matches were right.
 5. **Plan versus practice:** the plan named no test month and left the H2 measure loose. Both choices are disclosed in section 2.2 and `data/prespec.json`.
-6. **Close prior work:** Oh (2026) on prices and Anthropic's own income gradients. New here are the developer-pay ratio, the within-country builder comparison and the governance test.
-7. **Length:** 8,477 words of prose against a limit of 8,500; about 9,800 with tables.
+6. **Close prior work.** Oh (2026) studies international pricing. Popescu-Apreutesei and Iosupescu (2026) already compare AI subscriptions in hours of work. Their abstract describes modelled net earnings at the national average wage. BUI uses gross developer medians and also compares requests within countries. Anthropic has reported the income gradient in usage. BUI makes no priority claim for these measures.
+7. **Length.** The revised paper has 8,355 words of prose against a limit of 8,500. Including tables, the count is 9,662.
 
 ## Replicate
 
-Run from the root of the repository. Tested with Python 3.11 on Windows and Python 3.13 on Linux. The first script needs no network: it reads the files in `data/raw` and rebuilds the panel, tables, figures and paper.
+Run from the root of the repository. After installing dependencies, the scripts rebuild the sources, literature review, panel, tables, figures, paper and website offline.
 
 1. `python -m pip install -r requirements.txt`
-2. `python scripts/run_analysis.py`
-3. `python scripts/build_site.py`
-4. `python scripts/verify_site.py`
+2. `python scripts/build_sources.py`
+3. `python scripts/run_analysis.py`
+4. `python scripts/build_site.py`
+5. `python scripts/verify_site.py`
 
 Two optional checks. The first tests every source link again. The second compares the paper's Anthropic figures with a copy of the S-1/A saved from sec.gov in a browser.
 

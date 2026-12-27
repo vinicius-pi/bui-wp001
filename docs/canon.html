@@ -4,22 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Literature review | BUI Working Paper No. 001</title>
-<meta name="description" content="25 reviewed works, each with what it gets right and what it misses.">
+<meta name="description" content="26 reviewed works, each with what it gets right and what it misses.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="library wide">
 <header class="top"><div class="frame">
 <a class="brand" href="index.html" aria-label="Bureau for Universal Intelligence home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
-<nav aria-label="Main"><a href="wp001.html">Research</a><a href="data.html">Compare countries</a><a href="audit.html">Methods</a><a href="index.html#about">About</a></nav></div></header><main>
+<nav aria-label="Main"><a href="wp001.html">Research</a><a href="data.html">Compare countries</a><a href="audit.html">Methods</a><a href="index.html#agenda">Agenda</a><a href="index.html#about">About</a><a href="index.html#support">Support</a></nav></div></header><main>
 <div class="frame">
 <header class="opener" id="start"><div>
 <p class="edition">Working Paper 001 <span>/</span> December 2026</p>
 <h1>Literature <em>review</em></h1>
-<p class="intro">What 25 works tell us about who can afford AI, and what they leave unanswered.</p>
+<p class="intro">What 26 works tell us about who can afford AI, and what they leave unanswered.</p>
 </div><a class="landscape" href="#art" title="John Frederick Peto, Take Your Choice (1885). National Gallery of Art, Washington, John Wilmerding Collection, 2025.89.13." data-credit="John Frederick Peto, Take Your Choice (1885). National Gallery of Art, Washington, John Wilmerding Collection, 2025.89.13.">
 <img src="peto-1885.jpg" width="1320" height="867" alt="Worn books in blue, red and brown bindings spill out of a wooden crate."></a></header>
 <div class="tools"><a href="wp001.html">Read the paper ↗</a><a href="wp001.html#references">All references</a><a href="data/canon.json" download>Download JSON ↓</a></div>
+<section id="prior" class="notes">
+<div><h2>Who earns the wage?</h2>
+<p>Two subscriptions can cost the same number of dollars and take very different amounts of work to buy. The choice of worker matters just as much as the choice of plan.</p></div>
+<div><p><a href="#oh2026localised">TaeHwan Oh</a> compares subscription prices with income per person. <a href="#popescu2026aihours">Lilia-Eliana Popescu-Apreutesei and Mihai-Sorin Iosupescu</a> introduced an earlier comparison in hours of work. Their AI Hours benchmark uses modelled net earnings for a single worker without children at the national average wage in 43 OECD and EU countries.</p>
+<p><a href="wp001.html#s3-2">BUI’s figures</a> use median gross pay reported by software developers in 23 countries. They cannot be read as hours of take-home pay or compared directly with AI Hours. BUI also examines <a href="wp001.html#s4-3">which users asked for lower prices</a> within each country.</p>
+<p class="note">Literature update, 26 December 2026. The AI Hours entry draws on the SSRN abstract and metadata. All WP001 estimates are unchanged.</p></div></section>
 <form class="filter" data-for="canon" hidden>
 <label>Search the literature<input name="rows" type="search" placeholder="Author, title or keyword" autocomplete="off"></label>
 <output></output>
@@ -51,6 +57,7 @@
 <tr id="oh2026localised"><td data-s="Oh">TaeHwan Oh</td><td>2026</td><td><a href="https://github.com/Noah-TaeHwan/affording-generative-ai">Localised Entry, Global Frontier: How Generative-AI Subscriptions Are Priced Across Countries</a><span class="meta">Preprint v3.1 with replication package (earlier SSRN 7535900); not peer reviewed; independent researcher</span></td><td>Closest direct evidence for the price half of the thesis: frontier tiers are sold at US-anchored prices worldwide and only capped tiers are localised.</td><td>Uses per-capita income, not local skilled wages, so it can overstate exclusion for high-earning builders; measures list prices, not who actually fails to buy; no link to public-compute demand.</td></tr>
 <tr id="openai2026industrial"><td data-s="OpenAI">OpenAI</td><td>2026</td><td><a href="https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf">Industrial Policy for the Intelligence Age: Ideas to Keep People First</a><span class="meta">Company policy paper (web page carries an update dated 2026-06-09)</span></td><td>A frontier vendor itself treats unequal access as a public-policy problem.</td><td>US-focused ("as a starting point"), non-binding, interested party; says nothing on local-currency pricing of its own $20 tier.</td></tr>
 <tr id="petreski2026compute"><td data-s="Petreski">Vanja Petreski</td><td>2026</td><td><a href="https://vanja.io/universal-basic-compute/">Universal Basic Compute: What Your Share Would Be Worth</a><span class="meta">Personal blog (not peer reviewed)</span></td><td>Best located statement of the company-scrip critique, with conditions (portability, cash redemption, outside funding).</td><td>Low authority; back-of-envelope valuation; addresses compute dividends, not subscription affordability for builders.</td></tr>
+<tr id="popescu2026aihours"><td data-s="Popescu-Apreutesei">Lilia-Eliana Popescu-Apreutesei, Mihai-Sorin Iosupescu</td><td>2026</td><td><a href="https://ssrn.com/abstract=7602177">It’s Not Me, It’s You: The Unequal Labour Cost of Premium AI Across Countries</a><span class="meta">SSRN working paper 7602177 (abstract reviewed)</span></td><td>Measures subscription prices in hours of work using modelled 2025 net earnings for a single employee without children at the national average wage.</td><td>The benchmark answers a different question from BUI’s median gross developer pay. Neither measure shows who actually bought a plan or who went without.</td></tr>
 <tr id="unsg2026challenges"><td data-s="United Nations Secretary-General">United Nations Secretary-General</td><td>2026</td><td><a href="https://documents.un.org/api/symbol/access?s=A/80/817&amp;l=en">Unique challenges faced by developing countries in artificial intelligence capacity-building: Report of the Secretary-General (A/80/817)</a><span class="meta">UN General Assembly document A/80/817</span></td><td>The multilateral redistribution response exists on paper and cites a floor for compute, data, skills and models.</td><td>Voluntary and unfunded as far as found; a $3bn fund is small beside the over $500bn annual private investment the report cites. Targets state capacity, not individual subscription affordability.</td></tr>
 <tr id="worldbank2025dptr"><td data-s="World Bank">World Bank</td><td>2025</td><td><a href="https://openknowledge.worldbank.org/server/api/core/bitstreams/d2ac1ea9-b70e-4080-b5de-8b31098e992f/content">Digital Progress and Trends Report 2025: Strengthening AI Foundations (Overview)</a><span class="meta">World Bank flagship report</span></td><td>Documents the compute divide and proposes public compute subsidies or vouchers, the policy the thesis predicts.</td><td>Names connectivity, compute, context and skills, not model subscription price, as the constraints; its factsheet also reports middle-income countries (led by Brazil, India) as over 40% of ChatGPT traffic, which cuts against blanket exclusion. The 29% is broadband, not AI.</td></tr>
 </tbody>
@@ -58,7 +65,7 @@
 </main>
 <p class="frame art-credit screen" id="art">John Frederick Peto, <a href="https://www.nga.gov/artworks/126162-take-your-choice"><em>Take Your Choice</em></a>, 1885. National Gallery of Art, Washington, John Wilmerding Collection, 2025.89.13. Public domain.</p>
 <footer class="foot frame"><span>Bureau for Universal Intelligence</span>
-<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="https://github.com/vinicius-pi/bui-wp001">GitHub</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
 
 
 <script src="table.js"></script>

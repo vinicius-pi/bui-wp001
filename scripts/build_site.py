@@ -8,6 +8,8 @@ P=lambda *a: os.path.join(ROOT,*a)
 def read(*a):
     with open(P(*a),encoding="utf-8") as f: return f.read()
 BUREAU="Bureau for Universal Intelligence"
+REPO="https://github.com/vinicius-pi/bui-wp001"
+EDITION=REPO+"/tree/main"
 ART={
     "wp001.html": dict(file="lackawanna-valley.jpg", width=1600, height=1074,
         artist="George Inness", title="The Lackawanna Valley", date="c. 1856",
@@ -42,7 +44,7 @@ def md(text,tab=4):
     return h.replace("<table>",'<div class="tw"><table>').replace("</table>","</table></div>")
 
 def page(name,title,desc,body,wide=False,js=False,head=""):
-    routes=(("wp001.html","Research"),("data.html","Compare countries"),("audit.html","Methods"),("index.html#about","About"))
+    routes=(("wp001.html","Research"),("data.html","Compare countries"),("audit.html","Methods"),("index.html#agenda","Agenda"),("index.html#about","About"),("index.html#support","Support"))
     nav="".join(f'<a href="{u}"{" aria-current=page" if u==name else ""}>{t}</a>' for u,t in routes)
     top=f"""<header class="top"><div class="frame">
 <a class="brand" href="index.html" aria-label="{BUREAU} home"><strong>BUI</strong><span>Bureau for<br>Universal<br>Intelligence</span></a>
@@ -64,7 +66,7 @@ def page(name,title,desc,body,wide=False,js=False,head=""):
 </main>
 {art_credit(name) if name in ART else ""}
 <footer class="foot frame"><span>{BUREAU}</span>
-<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
+<nav aria-label="Resources"><a href="canon.html">Literature</a><a href="data.html#downloads">Downloads</a><a href="audit.html#replicate">Replication</a><a href="{REPO}">GitHub</a><a href="wp001.html#bibtex">Cite</a></nav></footer>
 {'<script src="compare.js"></script>' if name=="data.html" else ''}
 {'<script src="reader.js"></script>' if layout=="reading" else ''}
 {'<script src="table.js"></script>'+chr(10) if js else ''}</body>
@@ -105,7 +107,8 @@ def reading_guide(key):
     if key == "table-1":
         header, rows = table1()
         pro = header.index("Pro 200")
-        return (f"Pro 200 costs {rows['United States'][pro]} of median monthly developer pay in the United States, "
+        return (f"Go in Nigeria costs {rows['Nigeria'][header.index('Go')]} of median gross monthly developer pay. "
+                f"Pro 200 costs {rows['United States'][pro]} in the United States, "
                 f"{rows['Brazil'][pro]} in Brazil and {rows['Nigeria'][pro]} in Nigeria.")
     return {
         "table-2": "The symbol ρ measures how closely two rankings agree. A negative value means they tend to run in opposite directions.",
@@ -171,11 +174,12 @@ def paper():
     abstract=re.sub(r' (?=Four results follow\.|Second, usage|The third and fourth|Fourth, people)', '</p>\n<p>',abstract)
     body=f"""<article id="paper" class="frame">
 <header id="start" class="opener">
-<div>{first.strip()}</div>{artwork("wp001.html")}
+<div>{first.strip()}
+<p class="screen project">Led by Vinicius in Brazil · <a href="index.html#about">Authorship and AI assistance</a><br>Literature updated 26 December 2026 · <a href="canon.html#prior">Prior work</a></p></div>{artwork("wp001.html")}
 </header>
 <div class="tools screen" id="print">
 <a href="#abstract">Read paper ↓</a><a href="#bibtex">Cite</a>
-<a href="data.html#downloads">Data</a><a href="canon.html">Literature</a><a href="audit.html">Audit</a>
+<a href="data.html#downloads">Data</a><a href="{EDITION}">Code</a><a href="canon.html">Literature</a><a href="audit.html">Audit</a>
 <button type="button" class="print" hidden>Print / PDF</button>
 <noscript>Press Ctrl+P or Cmd+P to print or save a PDF.</noscript>
 </div>
@@ -228,6 +232,13 @@ def index():
     tr="\n".join("<tr>"+"".join(f"<td{cls(i)}>{escape(rows[c][i])}</td>" for i in HEADCOLS)+"</tr>" for c in HEADLINE)
     panel=comparisons()
     us,ke=panel["USA"],panel["KEN"]
+    interview=json.loads(read("data","results.json"))["E2_builders_lower_prices"]["all"]
+    go=rows["Nigeria"][head.index("Go")]
+    pro=rows["United States"][head.index("Pro 200")]
+    tasks=json.loads(read("scripts","site","pilot.json"))
+    counts={lang:sum(t["o200k_base"][lang] for t in tasks) for lang in ("en","pt-BR")}
+    pairs="".join(f'<li><p lang="pt-BR">{escape(t["pt-BR"])}</p><p>{escape(t["en"])}</p>'
+                  f'<p>Expected output <code>{escape(t["answer"])}</code></p></li>' for t in tasks)
     if us["price"]!=ke["price"]: raise ValueError("Revisit the cover comparison after a price change")
     return page("index.html",BUREAU,"Working papers on who can afford advanced AI, released with their data, sources and replication audit.",f"""
 <div class="frame">
@@ -235,8 +246,9 @@ def index():
 <div class="lead">
 <p class="edition">Working Paper 001 <span>/</span> {MONTH} {YEAR}</p>
 <h1>The Second <em>Wall</em></h1>
-<p class="dek">One month of ChatGPT Pro costs {us["price"]} in both the United States and Kenya. What does that price mean in hours of work?</p>
-<a class="read" href="wp001.html">Read the paper <span aria-hidden="true">↗</span></a>
+<p class="dek">At {us["price"]} a month, ChatGPT Pro costs {us["hours"]} hours of median gross developer pay in the US and {ke["hours"]} hours in Kenya.</p>
+<div><a class="read" href="wp001.html">Read the paper <span aria-hidden="true">↗</span></a>
+<p class="project">By <a href="#about">Vinicius, a law student in Brazil</a></p></div>
 </div>
 <a class="plate" href="#art" aria-label="About The Oxbow by Thomas Cole"><img src="cole-1836.jpg" width="2000" height="1366" alt="Storm clouds clear over a sunlit bend of the Connecticut River, seen from the wooded slopes of Mount Holyoke."></a>
 </section>
@@ -247,11 +259,23 @@ def index():
 <p>United States<strong>{us["hours"]}&#8239;h</strong></p>
 <p>Kenya<strong>{ke["hours"]}&#8239;h</strong></p>
 </section>
+<div class="findings">
+<section id="go-pro">
+<h2>What {pro} of pay buys</h2>
+<p>In Nigeria, ChatGPT Go costs <strong>{go}</strong> of median gross monthly developer pay. In the US, <strong>{pro}</strong> buys the $200 Pro plan.</p>
+<p class="note">The plans have different usage limits. Pay estimates draw on {panel["NGA"]["n"]} Nigerian and {us["n"]} US survey responses.</p>
+<a href="wp001.html#s3-2">Check both plans in Table 1</a></section>
+<section id="interviews">
+<h2>Who asked for lower prices?</h2>
+<p>In Anthropic’s interviews, people who last used AI for software asked for lower prices <strong>{interview["mh_rd_pp"]:.1f} percentage points</strong> more often than other users in the same country.</p>
+<p class="note">Exploratory analysis of {interview["n"]:,} interviews with Claude users. People who never tried Claude are missing.</p>
+<a href="wp001.html#s4-3">Read the interview analysis</a></section>
+</div>
 <div class="notes">
 <section><h2>What a subscription costs</h2>
 <p>The US and Kenyan prices match. The same subscription takes {us["share"]} of a US developer’s median gross monthly pay and {ke["share"]} in Kenya. The estimates use {us["n"]} US pay responses and {ke["n"]} Kenyan responses, assuming a 40-hour workweek. <a href="data.html#hours">See the calculation</a>.</p>
 <p>Across the 23 countries, national income predicts usage at least as well as the price-to-pay ratio. The study cannot isolate the effect of price on usage.</p>
-<p class="resources"><a href="wp001.html#print">Print / PDF</a> <a href="wp001.html#bibtex">Cite paper</a> <a href="audit.html">Replication audit</a></p></section>
+<p class="resources"><a href="canon.html#prior">Related studies</a> <a href="wp001.html#print">Print / PDF</a> <a href="wp001.html#bibtex">Cite paper</a> <a href="audit.html">Replication audit</a></p></section>
 <section>
 <h2>Prices as a share of monthly pay</h2>
 <div class="tw" tabindex="0" role="region" aria-label="Selected countries"><table>
@@ -262,10 +286,57 @@ def index():
 </section></div>
 <section id="about" class="notes">
 <div><h2>About the Bureau</h2>
-<p>The Bureau for Universal Intelligence studies who can afford advanced AI. Each working paper comes with its <a href="data.html#table">data</a>, <a href="canon.html">literature review</a> and <a href="audit.html">replication audit</a>.</p></div>
-<div id="art"><h2>Cover painting</h2>
-<p>Thomas Cole, <a href="https://www.metmuseum.org/art/collection/search/10497"><em>View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow</em></a>, 1836. The Metropolitan Museum of Art, Gift of Mrs. Russell Sage, 1908. 08.228. <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access">CC0</a>.</p></div>
+<p>I’m Vinicius, a law student in Brazil. I started the Bureau for Universal Intelligence to study who can afford to use AI. For now, the Bureau is just me.</p>
+<p class="resources"><a href="#agenda">Research agenda</a> <a href="#support">Support BUI</a> <a href="{REPO}">GitHub</a></p></div>
+<div><h2>Why I started BUI</h2>
+<p>I use AI extensively for programming, research and writing. It helped me build the software behind this page. That left me wondering how much it costs to do this kind of work when you’re paying for the tools yourself.</p>
+<p>In Brazil the checkout price for ChatGPT Pro was lower than in the US. Measured in median gross developer pay, it still took {panel["BRA"]["hours"]} hours here and {us["hours"]} there.</p>
+<p>I thought that gap might help explain where people use AI. <a href="audit.html#where-the-thesis-failed-or-weakened">National income predicted usage at least as well.</a> I can measure a price difference. I still can’t tell you how many people it kept out.</p>
+<p class="note">I direct the research and take responsibility for what BUI publishes. The <a href="{EDITION}">code and inputs</a> are available for anyone to check.</p></div>
 </section>
+<section id="agenda" class="notes">
+<div><h2>Research agenda</h2>
+<p>How far can someone get with AI when they have no research budget?</p>
+<p class="note"><a href="wp001.html">The Second Wall</a> measures the price of a month’s access. These are the questions I want to investigate next.</p></div>
+<div class="questions">
+<section id="entry"><p class="edition">Proposed study · Brazil</p>
+<h3>What does it cost to get started?</h3>
+<p>A task can cost a fraction of a cent and still require money up front. <a href="https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing">OpenAI’s prepaid API billing</a> has a $5 initial minimum. <a href="https://ai.google.dev/gemini-api/docs/billing">Google offers a free tier</a>. <a href="https://console.groq.com/docs/billing-faqs">Groq’s paid upgrade</a> requires a payment method but has no immediate charge.</p>
+<p>Those are published terms. I want to test which routes actually work in Brazil, recording any payment requirement, the minimum deposit and the amount used separately.</p></section>
+<section id="work"><h3>Can a free tool do the whole job?</h3>
+<p>Take a claim from a research paper and check it against the underlying data. Can a student reproduce the result, spot a planted error and show the calculation? I’d compare a spreadsheet, a free or locally run model and a paid API on the same tasks in Portuguese and English.</p>
+<p>I’d count mistakes, retries, time and hardware requirements. If the spreadsheet wins, that’s the method I want people to be able to copy.</p></section>
+<section id="justice"><h3>Who can afford to check the evidence?</h3>
+<p>As a law student, I’d like to explore what the same constraints mean for legal aid and independent journalism. A first test could ask whether a reader can trace a claim to the right passage in a public decision with free tools. That would measure one research task. It couldn’t establish an effect on court outcomes.</p></section>
+</div>
+</section>
+<section id="support" class="notes">
+<div><h2>Support the Bureau</h2>
+<p>I’m looking for a personal sponsor for BUI’s next study. A contribution would pay for my time designing the tests, checking answers and publishing the results. Help securing API credits directly from a provider would cover the paid model runs.</p>
+<p>If I wrote to you, reply to my email or DM. I’ll send a one-page plan with the research time and model costs listed separately.</p>
+<p class="note">For public questions about the work, <a href="{REPO}/issues">open a GitHub issue</a>. Please keep personal and payment details private.</p></div>
+<div><h2>What I’d publish</h2>
+<p>A guide to the least expensive way I found to complete a research task in Brazil, with the data, prompts, open-source scoring code and a record of what failed. Readers could repeat the comparison elsewhere.</p>
+<p>Before accepting support, I’ll agree on a scope and a spending limit with you. I’ll disclose support with the results. Sponsors have no right to approve findings or prevent publication.</p>
+<p class="resources"><a href="#entry">See the proposed research</a> <a href="#pilot">Inspect the pilot</a> <a href="audit.html">Check the first paper</a></p></div>
+</section>
+<section id="pilot" class="notes">
+<div><p class="edition">Methods note · Pilot</p>
+<h2>What a token count leaves out</h2>
+<p class="note">A small, reproducible check of the scoring procedure. The funded study would need more tasks, independent checks of the translations and alternative phrasings.</p></div>
+<div><p>Three prompts ask a model to total unpaid invoices, flag low stock and remove duplicate records. Their text takes <strong>{counts["en"]} tokens in English</strong> and <strong>{counts["pt-BR"]} in Brazilian Portuguese</strong> with <a href="wp001.html#s3-3">one tokenizer</a>.</p>
+<p>I can count the tokens for free. It takes a model run to find out whether the answer is right. One mistake could wipe out the savings from a shorter prompt.</p>
+<details><summary>Inspect the tasks and scoring rules</summary>
+<p>These counts cover only the wording below, using <code>o200k_base</code>. Wording matters. No paid runs have been made for this pilot.</p>
+<ol>{pairs}</ol>
+<p>Use one fixed model version and settings, a fresh session per prompt, one attempt each and no tools. Send only the prompt. Score the exact answer after trimming outer whitespace. Count failures and their costs.</p>
+<p>For each language, divide the total metered cost by the number of correct answers. If none pass, report the failures and total cost without a ratio. If the cap stops the run, report it as incomplete.</p>
+<p>This pilot tests the procedure. A few examples cannot establish a general language effect.</p>
+<p><a href="pilot.json" download>Prompt pairs and answer key (JSON)</a> · <a href="score_pilot.py" download>Offline scorer (Python)</a></p>
+<p>Save both files together. Run <code>python score_pilot.py</code> for a blank response sheet. To recheck the counts, run <code>python score_pilot.py --tokens</code> with tiktoken and the vocabulary cached.</p></details>
+<p class="note">For each run I’d report the model version, settings, usage, rates and scores, including any advantage for Portuguese.</p></div>
+</section>
+<p id="art" class="note credit">Cover painting by Thomas Cole, <a href="https://www.metmuseum.org/art/collection/search/10497"><em>View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow</em></a>, 1836. The Metropolitan Museum of Art, Gift of Mrs. Russell Sage, 1908. 08.228. <a href="https://www.metmuseum.org/about-the-met/policies-and-documents/open-access">CC0</a>.</p>
 </div>
 """)
 
@@ -374,6 +445,12 @@ def canon():
 <p class="intro">What {len(C)} works tell us about who can afford AI, and what they leave unanswered.</p>
 </div>{artwork("canon.html")}</header>
 <div class="tools"><a href="wp001.html">Read the paper ↗</a><a href="wp001.html#references">All references</a><a href="data/canon.json" download>Download JSON ↓</a></div>
+<section id="prior" class="notes">
+<div><h2>Who earns the wage?</h2>
+<p>Two subscriptions can cost the same number of dollars and take very different amounts of work to buy. The choice of worker matters just as much as the choice of plan.</p></div>
+<div><p><a href="#oh2026localised">TaeHwan Oh</a> compares subscription prices with income per person. <a href="#popescu2026aihours">Lilia-Eliana Popescu-Apreutesei and Mihai-Sorin Iosupescu</a> introduced an earlier comparison in hours of work. Their AI Hours benchmark uses modelled net earnings for a single worker without children at the national average wage in 43 OECD and EU countries.</p>
+<p><a href="wp001.html#s3-2">BUI’s figures</a> use median gross pay reported by software developers in 23 countries. They cannot be read as hours of take-home pay or compared directly with AI Hours. BUI also examines <a href="wp001.html#s4-3">which users asked for lower prices</a> within each country.</p>
+<p class="note">Literature update, 26 December 2026. The AI Hours entry draws on the SSRN abstract and metadata. All WP001 estimates are unchanged.</p></div></section>
 <form class="filter" data-for="canon" hidden>
 <label>Search the literature<input name="rows" type="search" placeholder="Author, title or keyword" autocomplete="off"></label>
 <output></output>
@@ -391,6 +468,7 @@ def audit():
     h=md(read("PUBLIC_AUDIT.md"),tab=3)
     h=re.sub(r"<h2>(.*?)</h2>",lambda m:f'<h2 id="{slug(re.sub(r"<[^>]+>","",m[1]))}">{m[1]}</h2>',h)
     title,body=h.split("</h1>",1)
+    body=body.replace('<h2 id="replicate">Replicate</h2>',f'<h2 id="replicate">Replicate</h2><p class="screen">Start with the <a href="{EDITION}">WP001 source code and inputs on GitHub</a>. These are BUI’s own checks. Independent replication is welcome.</p>')
     title=title.replace("Replication audit: ","Replication <em>audit</em><span class=\"colon\">:</span> <span class=\"subtitle\">")
     sections=[(anchor,text.split(" (")[0]) for anchor,text in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>',body)]
     return page("audit.html","Audit and replication | BUI Working Paper No. 001","Replication audit of Working Paper No. 001: checks, failures, gaps and the commands to rebuild it.",f"""
@@ -409,7 +487,7 @@ def build(out):
     for f in sorted(os.listdir(P("figures"))):
         if f.endswith(".svg"): shutil.copyfile(P("figures",f),os.path.join(out,"figures",f))
     for f,_ in DOWNLOADS: shutil.copyfile(P(*f.split("/")),os.path.join(out,*f.split("/")))
-    for f in ("style.css","table.js","compare.js","reader.js","cole-1836.jpg",*(a["file"] for a in ART.values())):
+    for f in ("style.css","table.js","compare.js","reader.js","pilot.json","score_pilot.py","cole-1836.jpg",*(a["file"] for a in ART.values())):
         shutil.copyfile(P("scripts","site",f),os.path.join(out,f))
 if __name__=="__main__":
     build(P("docs")); print("docs/ built:",sum(len(f) for _,_,f in os.walk(P("docs"))),"files")

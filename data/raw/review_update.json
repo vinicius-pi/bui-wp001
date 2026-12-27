@@ -1,0 +1,52 @@
+{
+ "sources": [
+  {
+   "id": "bbc_target2",
+   "title": "2025 Targets: Target 2, Affordability",
+   "author_org": "Broadband Commission for Sustainable Development (ITU and UNESCO)",
+   "date_published": "2018",
+   "url": "https://www.broadbandcommission.org/advocacy-targets/2-affordability/",
+   "accessed": "2026-12-25",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Definition of the 2% affordability line: denominator is monthly GNI per capita, scope low- and middle-income countries",
+   "key_quote": "By 2025, entry-level broadband services should be made affordable in low- and middle-income countries (LMICs) at less than 2% of monthly Gross National Income (GNI) per capita",
+   "collector": "manual"
+  },
+  {
+   "id": "review_aihours",
+   "title": "It’s Not Me, It’s You: The Unequal Labour Cost of Premium AI Across Countries",
+   "author_org": "Lilia-Eliana Popescu-Apreutesei; Mihai-Sorin Iosupescu",
+   "date_published": "2026-10-12",
+   "url": "https://ssrn.com/abstract=7602177",
+   "accessed": "2026-12-26",
+   "source_type": "primary",
+   "evidence_level": "abstract",
+   "used_for": "Previous work on hours of pay. Abstract and metadata only. No estimates used as inputs.",
+   "key_quote": "We compare the labour cost of monthly AI subscriptions across 43 OECD and European Union countries.",
+   "collector": "review"
+  }
+ ],
+ "canon": [
+  {
+   "id": "review_aihours",
+   "bibkey": "popescu2026aihours",
+   "title": "It’s Not Me, It’s You: The Unequal Labour Cost of Premium AI Across Countries",
+   "authors": [
+    "Lilia-Eliana Popescu-Apreutesei",
+    "Mihai-Sorin Iosupescu"
+   ],
+   "year": 2026,
+   "date": "2026-10-12",
+   "venue": "SSRN working paper 7602177 (abstract reviewed)",
+   "url": "https://ssrn.com/abstract=7602177",
+   "doi_or_arxiv": "10.2139/ssrn.7602177",
+   "category": "a",
+   "key_finding": "AI Hours measures the cost of monthly AI subscriptions in hours of modelled net earnings across 43 OECD and EU countries.",
+   "verbatim_quote": "We compare the labour cost of monthly AI subscriptions across 43 OECD and European Union countries.",
+   "gets_right": "Measures subscription prices in hours of work using modelled 2025 net earnings for a single employee without children at the national average wage.",
+   "misses": "The benchmark answers a different question from BUI’s median gross developer pay. Neither measure shows who actually bought a plan or who went without.",
+   "evidence_level": "abstract"
+  }
+ ]
+}

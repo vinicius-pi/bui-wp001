@@ -16,8 +16,11 @@ for i in ("NY.GDP.PCAP.CD","NY.GDP.PCAP.PP.CD","PA.NUS.GDP.PLI","IT.NET.USER.ZS"
 for r in csv.DictReader(open(os.path.join(raw,"openai_checkout_all.csv"),encoding="utf-8")):
     if r["source_url"] not in have:
         have.add(r["source_url"]); S.append(dict(id="cfg_"+r["iso2"].lower(),title="ChatGPT checkout pricing config "+r["iso2"],author_org="OpenAI",date_published="NA",url=r["source_url"],accessed="2026-12-25",source_type="primary",evidence_level="fetched",used_for="openai_checkout_all.csv: wide price cross-section",key_quote=f'{r["plan"]} {r["amount"]} {r["currency"]}',collector="main"))
+review=json.load(open(os.path.join(raw,"review_update.json"),encoding="utf-8"))
+S.extend(review["sources"])
 assert len({s["id"] for s in S})==len(S)
-json.dump(dict(accessed="2026-12-25",n_sources=len(S),sources=S,gaps=G),open(os.path.join(R,"data","sources.json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
+with open(os.path.join(R,"data","sources.json"),"w",encoding="utf-8",newline="\r\n") as f:
+    json.dump(dict(accessed=max(s["accessed"] for s in S),n_sources=len(S),sources=S,gaps=G),f,indent=1,ensure_ascii=False)
 C=[]
 for f in ("canon_A.json","canon_B.json"): C+=json.load(open(os.path.join(raw,f),encoding="utf-8"))
 C.append(dict(id="usage_cage",bibkey="datta2026whopays",title="Who Pays for AI?",authors=["Nikhil Datta","Peter John Lambert","Patrick Schneider"],year=2026,date="2026-11-05",venue="Warwick Economics Research Papers 1640 / CAGE Working Paper 828",url="https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1640-datta-et-al.pdf",doi_or_arxiv="NA",category="a",
@@ -25,7 +28,10 @@ C.append(dict(id="usage_cage",bibkey="datta2026whopays",title="Who Pays for AI?"
  verbatim_quote="The sub-\u00a310 tier thus primarily brought new mobile users into paid AI rather than poaching or cannibalizing existing subscribers.",
  gets_right="Transaction data on who pays, with an income gradient and direct evidence that a cheap tier adds payers more than it cannibalises.",
  misses="One rich country; two thirds of the income gradient is explained by occupation, industry, location and demographics, so income alone is a modest barrier there. Says nothing about countries where the same price is 10 to 40 times larger relative to pay.",evidence_level="fetched"))
-DROP={"RudolfDrago2025Curse","mcti2025pbia"}             # kept to 25: one has no empirical content, one is a budget plan (stays in sources.json)
+DROP={"RudolfDrago2025Curse","mcti2025pbia"}             # one has no empirical content, one is a budget plan (stays in sources.json)
 C=[c for c in C if c["bibkey"] not in DROP]
-json.dump(C,open(os.path.join(R,"data","canon.json"),"w",encoding="utf-8"),indent=1,ensure_ascii=False)
+C.extend(review["canon"])
+assert len({c["bibkey"] for c in C})==len(C)
+with open(os.path.join(R,"data","canon.json"),"w",encoding="utf-8",newline="\r\n") as f:
+    json.dump(C,f,indent=1,ensure_ascii=False)
 print(len(S),"sources",len({s['url'] for s in S}),"distinct URLs",len(G),"gaps",len(C),"canon entries",{k:sum(c['category']==k for c in C) for k in 'abcde'})

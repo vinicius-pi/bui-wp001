@@ -18,9 +18,9 @@ ChatGPT Plus lists at a median of ${{price_income_elasticity.ChatGPT Plus.median
 
 A frontier AI subscription is one of the few professional tools sold at nearly the same dollar price in Lagos and in San Francisco. Rent, labour and lunch adjust to local income. This does not. The consequence is easy to state and has rarely been measured: the same product is a rounding error for one engineer and a budget decision for another.
 
-Two literatures sit on either side of that fact. One studies how AI firms set prices. Bergemann, Bonatti and Smolin show why a seller of tokens would offer a menu of committed budgets, which is what subscription tiers are [@bergemann2026menu]. Demirer and co-authors document an API market in which open models cost 90% less than comparable closed ones [@demirer2025emerging]. The other literature studies divergence between countries. The IMF's model has the growth gain in advanced economies more than double that in low-income countries [@cerutti2025gap], and the World Bank counts 77% of global colocation data-centre capacity in high-income countries [@worldbank2025dptr]. Neither asks what a subscription costs a skilled person who could use it to build something.
+Two literatures bear on this question. On pricing, Bergemann, Bonatti and Smolin explain why token sellers offer subscription tiers [@bergemann2026menu]. Demirer and co-authors find that open models cost 90% less than comparable closed ones on the API market [@demirer2025emerging]. On international divergence, the IMF's model projects more than twice the growth gain in advanced economies as in low-income countries [@cerutti2025gap]. The World Bank locates 77% of global colocation data-centre capacity in high-income countries [@worldbank2025dptr].
 
-The closest prior work is Oh, who finds that a $20 plan costs 0.65% of per-capita income in the median high-income economy and 29% in the median low-income one, and that only capped entry tiers are localised [@oh2026localised]. We confirm the pricing result independently and change three things. We measure price against the pay of software developers, since per-capita income overstates the burden on exactly the people who build. We link price to what users say and do. And we test the political step: whether people priced out of private AI ask for public AI.
+Oh finds that a $20 plan costs 0.65% of per-capita income in the median high-income economy and 29% in the median low-income one, with localisation concentrated in capped entry tiers [@oh2026localised]. Popescu-Apreutesei and Iosupescu already express subscriptions in hours of work across 43 OECD and EU countries. Their AI Hours measure uses modelled net earnings for a single, childless employee at the national average wage [@popescu2026aihours]. We use surveyed median gross developer pay in 23 countries. The hours are therefore not directly comparable. We also examine usage, requests for lower prices within countries and whether people raising price concerns ask for public provision.
 
 That last step matters because it is widely assumed. The UN Secretary-General has recommended a fund with initial commitments of about $3 billion over two to four years [@unsg2026challenges]. OpenAI has proposed a "Right to AI" [@openai2026industrial]. Anthropic has listed AI levies, digital dividends and sovereign wealth funds as options for severe labour-market scenarios [@anthropic2026framework]. If subscription pricing feeds such demands, a firm's price list is also a political document, and the people writing it should know.
 
@@ -180,7 +180,7 @@ These respond to a different shortage. They supply hardware to laboratories, sta
 
 The labs' own proposals start elsewhere. OpenAI's paper calls for a baseline of capability through free or low-cost access points and commits no price [@openai2026industrial]. Anthropic's framework ties levies and dividends to unemployment, with the United States in view [@anthropic2026framework]. Neither mentions the price of its own $20 plan abroad.
 
-### 5.2 Do priced-out users ask for public AI? (exploratory)
+### 5.2 Do users who raise price concerns ask for public AI? (exploratory)
 
 If exclusion feeds demand for public provision, people who complain about price should be likelier than their compatriots to call for it. We searched the respondents' side of {{ENGN|,}} English-language interviews for four themes. The test and its direction were written down before the search was run. The two patterns that mattered most turned out to be loose, so each was given a strict version after reading a sample of matches, and both are shown.
 
@@ -236,17 +236,17 @@ A simple calculation carries that to other countries. Let *G* and *L* be the mon
 
 *Prices from OpenAI's checkout files, net of any tax included in them. API input list prices, 25 December 2026; output tokens cost five times as much. List prices exceed the vendor's own marginal cost, so token quantities are conservative.*
 
-Two conclusions follow. The cheap tier clears the bar comfortably in every country shown: India could absorb a downgrade ratio of {{INDBREAK|.2f}}, well above either British estimate, before serving costs. And the budget left for serving is thin. An Indian Go subscriber can be given about {{cannibalisation.IND.mtok_uncached_sonnet|.1f}} million uncached Sonnet input tokens a month before the plan loses money at list prices, less than half of one average agentic task. That is an honest commercial reason why Go limits agent use, and it is the hardest constraint on every proposal below.
+Before serving costs, India's break-even downgrade ratio of {{INDBREAK|.2f}} exceeds both British estimates. The remaining monthly budget buys about {{cannibalisation.IND.mtok_uncached_sonnet|.1f}} million uncached Sonnet input tokens at list prices, less than half the token count of an average agentic task. This benchmark cannot establish OpenAI's marginal cost or explain why it sets Go's limits.
 
-### 6.4 Mechanisms that survive resale
+### 6.4 Proposals to limit resale
 
 **Meter the discount.** Discount a fixed block of tokens and nothing beyond it. If the block is worth $5 at list price and sells for $2, a reseller gains at most $3 per verified account per month. Networks of 20,000 accounts exist, so that alone still allows $60,000 a month, and the cap has to be paired with verification. Bergemann, Bonatti and Smolin's optimal menu already has this form, a budget the buyer allocates across models priced at marginal cost [@bergemann2026menu]. Unmetered regional plans are the ones that leak.
 
-**Sell fewer tokens of the good model.** Go gives a builder many tokens of a weaker model and an advertisement. A builder plan at the same price would give a small number of frontier-agent tokens. The serving budget in Table 5 is identical. The difference is who shows up: the first attracts casual chat, the second attracts people with something to build.
+**Test a smaller allowance on a stronger model.** At the same price, a builder plan might attract heavier users or more downgrades than Go. Either change could exhaust the budget in Table 5. Measure both before expanding the offer.
 
-**Verify the builder and the payment instrument.** Eligibility can rest on a locally issued card or instant-payment account, a phone number, and evidence of work such as a repository history or enrolment. None is strong alone. The design works if together they cost a fraud ring more than $3 per account per month, which is an assumption a pilot should test.
+**Test verification.** A local payment method, a phone number and a work history could deter resale but also exclude legitimate users. The $3 threshold assumes resale at list price and one allowance per account. Test account pooling, proxy use and false rejections.
 
-**Index and maintain the price list.** Re-setting local prices each quarter against the exchange rate would cost nothing and would have caught Colombia.
+**Review local prices quarterly.** Exchange-rate checks could flag discrepancies like Colombia's. We have no estimate of the cost of updating prices.
 
 **Normalise allowances by language.** Where limits are counted in tokens, count them in language-adjusted tokens. For Hindi this is a factor of {{D.IND.tokens_vs_english_o200k|.1f}}. For Amharic it is {{D.ETH.tokens_vs_english_o200k|.1f}} and would be expensive per user, though the number of users is small.
 
@@ -254,7 +254,7 @@ Two conclusions follow. The cheap tier clears the bar comfortably in every count
 
 Anthropic's S-1/A states an intent to direct "a meaningful portion of our resources, which may include compute" toward broad access (p. 151) and lists "programs designed to make Claude accessible to underserved communities" (pp. 149, 243). It has placed 846,840,960 non-voting Class N shares, 5% of fully diluted shares, in an Anthropic Public Benefit Fund whose allocations its board controls, and the board may add up to 2% of outstanding shares at each 50% share-price milestone (pp. 13, 149). The same filing warns that "the availability of free tiers may cannibalize potential paid subscriptions" (p. 82) and names no developing-country programme [@anthropic2026s1a]. A non-transferable, metered voucher meets that objection: it can be neither resold nor used in place of a plan its holder would have bought.
 
-We rank them by evidence. Price maintenance needs none. A metered builder tier rests on UK downgrade data that may not travel. Portable vouchers rest on argument alone and should be piloted before being scaled.
+The off-peak discount is illustrative. Local waiting times and the value of spare capacity are unknown. The UK downgrade estimates may not travel. Test portable vouchers before scaling them.
 
 ## 7. Limitations, cruxes and quantitative falsifiers
 
@@ -291,7 +291,7 @@ The common complaint about AI pricing is half right. Twenty dollars does not shu
 
 ## Data and code
 
-The panel is `data/bui_wp001_panel.csv`. `scripts/run_analysis.py` rebuilds the panel, tables, figures and almost every computed number in the text from files in `data/raw`; a few inputs and simple derivations are typed in. Sources, access dates and gaps are in `data/sources.json`; the 25 reviewed works, each with what it gets right and what it misses, are in `data/canon.json`.
+The panel is `data/bui_wp001_panel.csv`. From `data/raw`, `scripts/run_analysis.py` rebuilds the panel, tables, figures and most numbers. A few inputs and simple derivations are typed in. See `data/sources.json` for sources, dates and gaps and `data/canon.json` for 26 literature entries. The 26 December 2026 revision adds AI Hours to the literature review. Estimates are unchanged.
 
 ## References
 

@@ -521,5 +521,25 @@
   "gets_right": "Transaction data on who pays, with an income gradient and direct evidence that a cheap tier adds payers more than it cannibalises.",
   "misses": "One rich country; two thirds of the income gradient is explained by occupation, industry, location and demographics, so income alone is a modest barrier there. Says nothing about countries where the same price is 10 to 40 times larger relative to pay.",
   "evidence_level": "fetched"
+ },
+ {
+  "id": "review_aihours",
+  "bibkey": "popescu2026aihours",
+  "title": "It’s Not Me, It’s You: The Unequal Labour Cost of Premium AI Across Countries",
+  "authors": [
+   "Lilia-Eliana Popescu-Apreutesei",
+   "Mihai-Sorin Iosupescu"
+  ],
+  "year": 2026,
+  "date": "2026-10-12",
+  "venue": "SSRN working paper 7602177 (abstract reviewed)",
+  "url": "https://ssrn.com/abstract=7602177",
+  "doi_or_arxiv": "10.2139/ssrn.7602177",
+  "category": "a",
+  "key_finding": "AI Hours measures the cost of monthly AI subscriptions in hours of modelled net earnings across 43 OECD and EU countries.",
+  "verbatim_quote": "We compare the labour cost of monthly AI subscriptions across 43 OECD and European Union countries.",
+  "gets_right": "Measures subscription prices in hours of work using modelled 2025 net earnings for a single employee without children at the national average wage.",
+  "misses": "The benchmark answers a different question from BUI’s median gross developer pay. Neither measure shows who actually bought a plan or who went without.",
+  "evidence_level": "abstract"
  }
 ]
