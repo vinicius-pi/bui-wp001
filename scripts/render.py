@@ -23,7 +23,7 @@ def run(ROOT,RES,D,P):
     t2=["| Hypothesis (expected sign) | n | ρ with price-to-wage | Holm p | Leave-one-out range | ρ with log GDP per capita | Partial ρ, price-to-wage given GDP (p) | Partial ρ, GDP given price-to-wage |","|---|---:|---:|---:|---:|---:|---:|---:|"]
     for h,t in T.items(): t2.append(f'| {h}: {lab[h]} ({"+" if t["expected_sign"]>0 else "−"}) | {t["n"]} | {t["rho"]:.2f} | {pv(t["p_holm"])} | {t["loo_min"]:.2f} to {t["loo_max"]:.2f} | {t["rho_gdp"]:.2f} | {t["partial_given_gdp"]:.2f} ({pv(t["p_partial"])}) | {t["partial_gdp_given_pwr"]:.2f} |')
     B=RES["bounds"]["by_country"]
-    t3=["| Country | AI users, millions (15–64) | Upper bound, no assumption | Upper bound, income-monotone | Same, 120M payers | Observed payer share |","|---|---:|---:|---:|---:|---|"]
+    t3=["| Country | Estimated AI users, millions (ages 15–64) | No income restriction, 100M payers | Income-monotone, 100M payers | Income-monotone, 120M payers | Separate estimates of payment for AI |","|---|---:|---:|---:|---:|---|"]
     ob={"USA":"13% of adults (survey); 2.9% (cards)","GBR":"5% of adults (survey); 5.1% (bank data)","ARG":"10% of adults (survey)","DEU":"13% of AI users (survey)"}
     for c in sorted(P,key=lambda c:B[c]["upper_monotone"]):
         b=B[c]; f=lambda v: "100% (uninformative)" if v>=.9995 else f"{100*v:.1f}%"

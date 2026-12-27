@@ -112,7 +112,7 @@ def reading_guide(key):
                 f"{rows['Brazil'][pro]} in Brazil and {rows['Nigeria'][pro]} in Nigeria.")
     return {
         "table-2": "The symbol ρ measures how closely two rankings agree. A negative value means they tend to run in opposite directions.",
-        "table-3": "An upper bound is the largest share that could pay under a given assumption. “Income-monotone” means the share never falls as income rises.",
+        "table-3": "Each bound is the highest possible share of weekly ChatGPT users who pay under the stated assumptions. The income restriction requires that share to stay level or rise as income increases.",
         "table-4": "Compare people who asked for lower prices with everyone else. The difference within countries is measured in percentage points.",
         "table-5": "The break-even ratio tells you how many Plus subscribers can switch to Go for each new buyer before revenue falls.",
     }[key]
@@ -170,12 +170,10 @@ def paper():
     toc.extend([("references","References"),("bibtex","Cite this paper")])
     first,rest=h.split('<h2 id="abstract">',1)
     abstract,chapters=rest.split('<h2 id="s1">',1)
-    # Separate findings at sentence boundaries, retaining the source text.
-    abstract=re.sub(r' (?=Four results follow\.|Second, usage|The third and fourth|Fourth, people)', '</p>\n<p>',abstract)
     body=f"""<article id="paper" class="frame">
 <header id="start" class="opener">
 <div>{first.strip()}
-<p class="screen project">Led by Vinicius in Brazil · <a href="index.html#about">Authorship and AI assistance</a><br>Literature updated 26 December 2026 · <a href="canon.html#prior">Prior work</a></p></div>{artwork("wp001.html")}
+<p class="screen project">Led by Vinicius in Brazil · <a href="index.html#about">Authorship and AI assistance</a><br>Paper revised 27 December 2026 · <a href="canon.html#prior">Prior work</a></p></div>{artwork("wp001.html")}
 </header>
 <div class="tools screen" id="print">
 <a href="#abstract">Read paper ↓</a><a href="#bibtex">Cite</a>
@@ -268,14 +266,14 @@ def index():
 <a href="wp001.html#s3-2">Check both plans in Table 1</a></section>
 <section id="interviews">
 <h2>Who asked for lower prices?</h2>
-<p>In Anthropic’s interviews, people who last used AI for software asked for lower prices <strong>{interview["mh_rd_pp"]:.1f} percentage points</strong> more often than other users in the same country.</p>
+<p>In Anthropic’s interviews, people who last used AI for software or automation were <strong>{interview["mh_rd_pp"]:.1f} percentage points</strong> more likely to ask for lower prices than other users in the same country.</p>
 <p class="note">Exploratory analysis of {interview["n"]:,} interviews with Claude users. People who never tried Claude are missing.</p>
 <a href="wp001.html#s4-3">Read the interview analysis</a></section>
 </div>
 <div class="notes">
 <section><h2>What a subscription costs</h2>
 <p>The US and Kenyan prices match. The same subscription takes {us["share"]} of a US developer’s median gross monthly pay and {ke["share"]} in Kenya. The estimates use {us["n"]} US pay responses and {ke["n"]} Kenyan responses, assuming a 40-hour workweek. <a href="data.html#hours">See the calculation</a>.</p>
-<p>Across the 23 countries, national income predicts usage at least as well as the price-to-pay ratio. The study cannot isolate the effect of price on usage.</p>
+<p>In the 22 countries with usage data, national income predicts Claude usage at least as well as the price-to-pay ratio. The study cannot isolate the effect of price on usage.</p>
 <p class="resources"><a href="canon.html#prior">Related studies</a> <a href="wp001.html#print">Print / PDF</a> <a href="wp001.html#bibtex">Cite paper</a> <a href="audit.html">Replication audit</a></p></section>
 <section>
 <h2>Prices as a share of monthly pay</h2>

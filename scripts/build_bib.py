@@ -7,7 +7,7 @@ ALIAS=dict(stackoverflow2026="devpay_so2026",stackoverflow2025="devpay_so2025",s
  businesstoday2026india="",openai2026goindia="price_oa_go_india",altman2025losing="canonB_altman",anthropic2025weekly="canonB_weekly",github2026billing="canonB_ghc",steam2020vpn="canonB_steam2020",steam2023usd="canonB_steam",youtube2024vpn="canonB_yt",
  anthropic2026distill="canonB_distill",chinatalk2026tokens="canonB_chinatalk",fool2026margin="canonB_s1fool",fortune2025compute="canonB_fortunecm",cheapregions2026="canonB_asp",cnbc2026openrouter="canonB_cnbc",atom2026="canonB_atom",shadow2026="canonB_shadow",
  prism2024="canonB_prism",goqa2023="canonB_goqa",unsg2025financing="canonA_unsg2025",indiaai2026="canonA_india",brazil2025pbia="canonA_pbia",eurohpc2026="canonA_ehpc",openai2026ipage="canonA_oaipage",worldbank2025factsheet="canonA_wbfact",
- techcrunch2026india="usage_snip_india",insider2026s1="usage_insider_s1",bitkom2026="usage_bitkom",statcounter2026="usage_sc_platform",anthropic2026plans="price_claude_pricing",msft2026capex="canonB_sec_msft",alphabet2026capex="canonB_sec_goog",meta2026capex="canonB_sec_meta")
+ openai2026indiausers="oa_india_weekly",openai2026worldusers="oa_world_weekly",insider2026s1="usage_insider_s1",bitkom2026="usage_bitkom",statcounter2026="usage_sc_platform",anthropic2026plans="price_claude_pricing",msft2026capex="canonB_sec_msft",alphabet2026capex="canonB_sec_goog",meta2026capex="canonB_sec_meta")
 esc=lambda s: re.sub(r"([&%$#_])",r"\\\1",s)
 def run(ROOT):
     S={s["id"]:s for s in json.load(open(os.path.join(ROOT,"data","sources.json"),encoding="utf-8"))["sources"]}

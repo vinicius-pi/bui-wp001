@@ -1,6 +1,6 @@
 {
- "accessed": "2026-12-26",
- "n_sources": 499,
+ "accessed": "2026-12-27",
+ "n_sources": 501,
  "sources": [
   {
    "id": "aei_v1",
@@ -6464,6 +6464,32 @@
    "used_for": "openai_checkout_all.csv: wide price cross-section",
    "key_quote": "ChatGPT Go 5.0 USD",
    "collector": "main"
+  },
+  {
+   "id": "oa_india_weekly",
+   "title": "Introducing OpenAI for India",
+   "author_org": "OpenAI",
+   "date_published": "2026-02-18",
+   "url": "https://openai.com/index/openai-for-india/",
+   "accessed": "2026-12-27",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Table 3 sensitivity check. The India figure is a lower limit, reported nine days before the global figure.",
+   "key_quote": "more than 100 million weekly ChatGPT users",
+   "collector": "manual"
+  },
+  {
+   "id": "oa_world_weekly",
+   "title": "Scaling AI for everyone",
+   "author_org": "OpenAI",
+   "date_published": "2026-02-27",
+   "url": "https://openai.com/index/scaling-ai-for-everyone/",
+   "accessed": "2026-12-27",
+   "source_type": "primary",
+   "evidence_level": "fetched",
+   "used_for": "Worldwide denominator for the illustrative 11% India scenario. Both published counts are lower limits.",
+   "key_quote": "more than 900M weekly active users",
+   "collector": "manual"
   },
   {
    "id": "bbc_target2",
