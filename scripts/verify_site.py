@@ -151,6 +151,18 @@ check("research agenda, sponsorship and pilot are distinct and reachable",
       [f for f,h in H.items() if 'index.html#agenda' not in h]+
       [i for i in ("entry","work","justice","agenda","support","pilot","about") if i not in G["index.html"].ids]+
       [s for s in ("personal sponsor","directly from a provider","spending limit","spreadsheet","legal aid","payment method") if s not in home])
+agenda=home.split('<section id="agenda"',1)[-1].split('<section id="support"',1)[0]
+support=home.split('<section id="support"',1)[-1].split('<section id="pilot"',1)[0]
+check("proposed hardware comparison keeps evidence, speed and model changes distinct",
+      [s for s in ('Proposed study','i3-1315U','8 GB RAM','24 claims','same model file',
+                   'four versions together','verdict and the evidence separately','elapsed time',
+                   'combination of model and machine','search script','href="#support"') if s not in agenda]+
+      [s for s in ('id="hardware"', 'href="#agenda"') if s not in home])
+check("equipment sponsorship, costs and editorial independence are explicit",
+      [s for s in ('loaned workstation','remote GPU','reply to my email or DM','covered up front',
+                   'optional hosted comparison','disclose support','no right to approve',
+                   'href="#hardware"','note001.html#reproduce','rules for retries','/issues') if s not in support]+
+      [s for s in ('href="index.html#agenda">Here’s how I’d test',) if s not in H["note001.html"]])
 check("all five plan ratios use gross monthly developer pay",
       [(code,plan) for code,row in panel.items() for plan in ("go","plus","pro100","pro200","pro500")
        if not (abs(pay_share(code,plan)-float(row["pwr_"+plan+"_dev_pct"])) <= 0.0002)])
