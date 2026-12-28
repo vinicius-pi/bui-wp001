@@ -1,0 +1,661 @@
+iso2,iso3,plan,amount,currency,tax_flag,tax_type,tax_percent
+AD,AND,ChatGPT Go,7.0,EUR,exclusive,other,
+AD,AND,ChatGPT Plus,23.0,EUR,inclusive,other,
+AD,AND,ChatGPT Pro 100,85.0,EUR,inclusive,other,
+AD,AND,ChatGPT Pro 200,229.0,EUR,inclusive,other,
+AD,AND,ChatGPT Pro 500,425.0,EUR,exclusive,other,
+AE,ARE,ChatGPT Go,30.0,AED,inclusive,vat,5.0
+AE,ARE,ChatGPT Plus,80.0,AED,inclusive,vat,5.0
+AE,ARE,ChatGPT Pro 100,385.0,AED,inclusive,vat,5.0
+AE,ARE,ChatGPT Pro 200,800.0,AED,inclusive,vat,5.0
+AE,ARE,ChatGPT Pro 500,1920.0,AED,inclusive,vat,5.0
+AL,ALB,ChatGPT Go,7.0,USD,inclusive,other,
+AL,ALB,ChatGPT Plus,20.0,USD,exclusive,other,
+AL,ALB,ChatGPT Pro 100,100.0,USD,exclusive,other,
+AL,ALB,ChatGPT Pro 200,200.0,USD,exclusive,other,
+AL,ALB,ChatGPT Pro 500,500.0,USD,exclusive,other,
+AM,ARM,ChatGPT Go,7.0,USD,inclusive,other,
+AM,ARM,ChatGPT Plus,20.0,USD,exclusive,other,
+AM,ARM,ChatGPT Pro 100,100.0,USD,exclusive,other,
+AM,ARM,ChatGPT Pro 200,200.0,USD,exclusive,other,
+AM,ARM,ChatGPT Pro 500,500.0,USD,exclusive,other,
+AO,AGO,ChatGPT Go,5.0,USD,exclusive,other,
+AO,AGO,ChatGPT Plus,20.0,USD,exclusive,other,
+AO,AGO,ChatGPT Pro 100,100.0,USD,exclusive,other,
+AO,AGO,ChatGPT Pro 200,200.0,USD,exclusive,other,
+AO,AGO,ChatGPT Pro 500,500.0,USD,exclusive,other,
+AR,ARG,ChatGPT Go,6.0,USD,exclusive,other,
+AR,ARG,ChatGPT Plus,20.0,USD,exclusive,other,
+AR,ARG,ChatGPT Pro 100,100.0,USD,exclusive,other,
+AR,ARG,ChatGPT Pro 200,200.0,USD,exclusive,other,
+AR,ARG,ChatGPT Pro 500,500.0,USD,exclusive,other,
+AT,AUT,ChatGPT Go,7.99,EUR,inclusive,vat,20.0
+AT,AUT,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0
+AT,AUT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0
+AT,AUT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0
+AT,AUT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0
+AU,AUS,ChatGPT Go,13.0,AUD,inclusive,gst,10.0
+AU,AUS,ChatGPT Plus,30.0,AUD,inclusive,gst,10.0
+AU,AUS,ChatGPT Pro 100,155.0,AUD,inclusive,gst,10.0
+AU,AUS,ChatGPT Pro 200,300.0,AUD,inclusive,gst,10.0
+AU,AUS,ChatGPT Pro 500,770.0,AUD,inclusive,gst,10.0
+AZ,AZE,ChatGPT Go,6.0,USD,inclusive,other,
+AZ,AZE,ChatGPT Plus,20.0,USD,exclusive,other,
+AZ,AZE,ChatGPT Pro 100,100.0,USD,exclusive,other,
+AZ,AZE,ChatGPT Pro 200,200.0,USD,exclusive,other,
+AZ,AZE,ChatGPT Pro 500,500.0,USD,exclusive,other,
+BA,BIH,ChatGPT Go,6.0,USD,inclusive,other,
+BA,BIH,ChatGPT Plus,20.0,USD,exclusive,other,
+BA,BIH,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BA,BIH,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BA,BIH,ChatGPT Pro 500,500.0,USD,exclusive,other,
+BD,BGD,ChatGPT Go,5.0,USD,exclusive,other,15.0
+BD,BGD,ChatGPT Plus,20.0,USD,exclusive,other,15.0
+BD,BGD,ChatGPT Pro 100,100.0,USD,exclusive,other,15.0
+BD,BGD,ChatGPT Pro 200,200.0,USD,exclusive,other,15.0
+BD,BGD,ChatGPT Pro 500,500.0,USD,inclusive,other,15.0
+BE,BEL,ChatGPT Go,8.0,EUR,inclusive,vat,21.0
+BE,BEL,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0
+BE,BEL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0
+BE,BEL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0
+BE,BEL,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0
+BF,BFA,ChatGPT Go,5.0,USD,exclusive,other,
+BF,BFA,ChatGPT Plus,20.0,USD,exclusive,other,
+BF,BFA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BF,BFA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BF,BFA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+BG,BGR,ChatGPT Go,6.5,EUR,inclusive,vat,20.0
+BG,BGR,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0
+BG,BGR,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0
+BG,BGR,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0
+BG,BGR,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0
+BH,BHR,ChatGPT Go,7.25,USD,inclusive,other,
+BH,BHR,ChatGPT Plus,20.0,USD,exclusive,other,
+BH,BHR,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BH,BHR,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BH,BHR,ChatGPT Pro 500,500.0,USD,inclusive,other,
+BJ,BEN,ChatGPT Go,5.0,USD,exclusive,other,
+BJ,BEN,ChatGPT Plus,20.0,USD,exclusive,other,
+BJ,BEN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BJ,BEN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BJ,BEN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+BO,BOL,ChatGPT Go,5.0,USD,exclusive,other,
+BO,BOL,ChatGPT Plus,20.0,USD,exclusive,other,
+BO,BOL,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BO,BOL,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BO,BOL,ChatGPT Pro 500,500.0,USD,exclusive,other,
+BR,BRA,ChatGPT Go,39.99,BRL,exclusive,vat,0.0
+BR,BRA,ChatGPT Plus,99.9,BRL,exclusive,vat,0.0
+BR,BRA,ChatGPT Pro 100,525.0,BRL,inclusive,vat,0.0
+BR,BRA,ChatGPT Pro 200,999.9,BRL,exclusive,vat,0.0
+BR,BRA,ChatGPT Pro 500,2600.0,BRL,exclusive,vat,0.0
+BW,BWA,ChatGPT Go,6.0,USD,exclusive,other,
+BW,BWA,ChatGPT Plus,20.0,USD,exclusive,other,
+BW,BWA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+BW,BWA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+BW,BWA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CA,CAN,ChatGPT Go,11.0,CAD,exclusive,other,
+CA,CAN,ChatGPT Plus,25.0,CAD,exclusive,other,
+CA,CAN,ChatGPT Pro 100,136.0,CAD,exclusive,other,
+CA,CAN,ChatGPT Pro 200,250.0,CAD,exclusive,other,
+CA,CAN,ChatGPT Pro 500,680.0,CAD,exclusive,other,
+CD,COD,ChatGPT Go,5.0,USD,exclusive,other,
+CD,COD,ChatGPT Plus,20.0,USD,exclusive,other,
+CD,COD,ChatGPT Pro 100,100.0,USD,exclusive,other,
+CD,COD,ChatGPT Pro 200,200.0,USD,exclusive,other,
+CD,COD,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CG,COG,ChatGPT Go,5.0,USD,exclusive,other,
+CG,COG,ChatGPT Plus,20.0,USD,exclusive,other,
+CG,COG,ChatGPT Pro 100,100.0,USD,exclusive,other,
+CG,COG,ChatGPT Pro 200,200.0,USD,exclusive,other,
+CG,COG,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CH,CHE,ChatGPT Go,7.0,CHF,inclusive,vat,8.1
+CH,CHE,ChatGPT Plus,20.0,CHF,inclusive,vat,8.1
+CH,CHE,ChatGPT Pro 100,83.0,CHF,inclusive,vat,8.1
+CH,CHE,ChatGPT Pro 200,200.0,CHF,inclusive,vat,8.1
+CH,CHE,ChatGPT Pro 500,415.0,CHF,inclusive,vat,8.1
+CI,CIV,ChatGPT Go,5.0,USD,exclusive,other,
+CI,CIV,ChatGPT Plus,20.0,USD,exclusive,other,
+CI,CIV,ChatGPT Pro 100,100.0,USD,exclusive,other,
+CI,CIV,ChatGPT Pro 200,200.0,USD,exclusive,other,
+CI,CIV,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CL,CHL,ChatGPT Go,7990.0,CLP,inclusive,vat,19.0
+CL,CHL,ChatGPT Plus,19990.0,CLP,inclusive,vat,19.0
+CL,CHL,ChatGPT Pro 100,102990.0,CLP,inclusive,vat,19.0
+CL,CHL,ChatGPT Pro 200,199990.0,CLP,inclusive,vat,19.0
+CL,CHL,ChatGPT Pro 500,509990.0,CLP,inclusive,vat,19.0
+CM,CMR,ChatGPT Go,5.0,USD,exclusive,other,
+CM,CMR,ChatGPT Plus,20.0,USD,exclusive,other,
+CM,CMR,ChatGPT Pro 100,100.0,USD,exclusive,other,
+CM,CMR,ChatGPT Pro 200,200.0,USD,exclusive,other,
+CM,CMR,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CO,COL,ChatGPT Go,20900.0,COP,exclusive,vat,0.0
+CO,COL,ChatGPT Plus,99900.0,COP,exclusive,vat,0.0
+CO,COL,ChatGPT Pro 100,364900.0,COP,inclusive,vat,0.0
+CO,COL,ChatGPT Pro 200,999900.0,COP,exclusive,vat,0.0
+CO,COL,ChatGPT Pro 500,1819900.0,COP,exclusive,vat,0.0
+CR,CRI,ChatGPT Go,6.0,USD,exclusive,other,
+CR,CRI,ChatGPT Plus,20.0,USD,exclusive,other,
+CR,CRI,ChatGPT Pro 100,100.0,USD,exclusive,other,
+CR,CRI,ChatGPT Pro 200,200.0,USD,exclusive,other,
+CR,CRI,ChatGPT Pro 500,500.0,USD,exclusive,other,
+CY,CYP,ChatGPT Go,8.0,EUR,inclusive,vat,19.0
+CY,CYP,ChatGPT Plus,23.0,EUR,inclusive,vat,19.0
+CY,CYP,ChatGPT Pro 100,103.0,EUR,inclusive,vat,19.0
+CY,CYP,ChatGPT Pro 200,229.0,EUR,inclusive,vat,19.0
+CY,CYP,ChatGPT Pro 500,510.0,EUR,inclusive,vat,19.0
+CZ,CZE,ChatGPT Go,200.0,CZK,inclusive,vat,21.0
+CZ,CZE,ChatGPT Plus,499.0,CZK,inclusive,vat,21.0
+CZ,CZE,ChatGPT Pro 100,2490.0,CZK,inclusive,vat,21.0
+CZ,CZE,ChatGPT Pro 200,4990.0,CZK,inclusive,vat,21.0
+CZ,CZE,ChatGPT Pro 500,12390.0,CZK,inclusive,vat,21.0
+DE,DEU,ChatGPT Go,8.0,EUR,inclusive,vat,19.0
+DE,DEU,ChatGPT Plus,23.0,EUR,inclusive,vat,19.0
+DE,DEU,ChatGPT Pro 100,103.0,EUR,inclusive,vat,19.0
+DE,DEU,ChatGPT Pro 200,229.0,EUR,inclusive,vat,19.0
+DE,DEU,ChatGPT Pro 500,510.0,EUR,inclusive,vat,19.0
+DK,DNK,ChatGPT Go,64.0,DKK,inclusive,vat,25.0
+DK,DNK,ChatGPT Plus,179.0,DKK,inclusive,vat,25.0
+DK,DNK,ChatGPT Pro 100,789.0,DKK,inclusive,vat,25.0
+DK,DNK,ChatGPT Pro 200,1799.0,DKK,inclusive,vat,25.0
+DK,DNK,ChatGPT Pro 500,3899.0,DKK,inclusive,vat,25.0
+DO,DOM,ChatGPT Go,6.0,USD,exclusive,other,
+DO,DOM,ChatGPT Plus,20.0,USD,exclusive,other,
+DO,DOM,ChatGPT Pro 100,100.0,USD,exclusive,other,
+DO,DOM,ChatGPT Pro 200,200.0,USD,exclusive,other,
+DO,DOM,ChatGPT Pro 500,500.0,USD,exclusive,other,
+DZ,DZA,ChatGPT Go,5.0,USD,exclusive,other,
+DZ,DZA,ChatGPT Plus,20.0,USD,exclusive,other,
+DZ,DZA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+DZ,DZA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+DZ,DZA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+EC,ECU,ChatGPT Go,6.0,USD,exclusive,other,
+EC,ECU,ChatGPT Plus,20.0,USD,exclusive,other,
+EC,ECU,ChatGPT Pro 100,100.0,USD,exclusive,other,
+EC,ECU,ChatGPT Pro 200,200.0,USD,exclusive,other,
+EC,ECU,ChatGPT Pro 500,500.0,USD,exclusive,other,
+EE,EST,ChatGPT Go,8.0,EUR,inclusive,vat,24.0
+EE,EST,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0
+EE,EST,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0
+EE,EST,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0
+EE,EST,ChatGPT Pro 500,510.0,EUR,inclusive,vat,24.0
+EG,EGY,ChatGPT Go,220.0,EGP,inclusive,vat,14.0
+EG,EGY,ChatGPT Plus,999.99,EGP,inclusive,vat,14.0
+EG,EGY,ChatGPT Pro 100,5400.0,EGP,inclusive,vat,14.0
+EG,EGY,ChatGPT Pro 200,9999.99,EGP,inclusive,vat,14.0
+EG,EGY,ChatGPT Pro 500,27000.0,EGP,inclusive,vat,14.0
+ES,ESP,ChatGPT Go,8.0,EUR,inclusive,vat,21.0
+ES,ESP,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0
+ES,ESP,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0
+ES,ESP,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0
+ES,ESP,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0
+ET,ETH,ChatGPT Go,5.0,USD,exclusive,other,
+ET,ETH,ChatGPT Plus,20.0,USD,exclusive,other,
+ET,ETH,ChatGPT Pro 100,100.0,USD,exclusive,other,
+ET,ETH,ChatGPT Pro 200,200.0,USD,exclusive,other,
+ET,ETH,ChatGPT Pro 500,500.0,USD,exclusive,other,
+FI,FIN,ChatGPT Go,8.0,EUR,inclusive,vat,25.5
+FI,FIN,ChatGPT Plus,23.0,EUR,inclusive,vat,25.5
+FI,FIN,ChatGPT Pro 100,103.0,EUR,inclusive,vat,25.5
+FI,FIN,ChatGPT Pro 200,229.0,EUR,inclusive,vat,25.5
+FI,FIN,ChatGPT Pro 500,510.0,EUR,inclusive,vat,25.5
+FR,FRA,ChatGPT Go,8.0,EUR,inclusive,vat,20.0
+FR,FRA,ChatGPT Plus,23.0,EUR,inclusive,vat,20.0
+FR,FRA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,20.0
+FR,FRA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,20.0
+FR,FRA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,20.0
+GB,GBR,ChatGPT Go,7.0,GBP,inclusive,vat,20.0
+GB,GBR,ChatGPT Plus,20.0,GBP,inclusive,vat,20.0
+GB,GBR,ChatGPT Pro 100,89.0,GBP,inclusive,vat,20.0
+GB,GBR,ChatGPT Pro 200,200.0,GBP,inclusive,vat,20.0
+GB,GBR,ChatGPT Pro 500,445.0,GBP,inclusive,vat,20.0
+GE,GEO,ChatGPT Go,7.0,USD,inclusive,other,
+GE,GEO,ChatGPT Plus,20.0,USD,exclusive,other,
+GE,GEO,ChatGPT Pro 100,100.0,USD,exclusive,other,
+GE,GEO,ChatGPT Pro 200,200.0,USD,exclusive,other,
+GE,GEO,ChatGPT Pro 500,500.0,USD,exclusive,other,
+GH,GHA,ChatGPT Go,5.0,USD,exclusive,other,
+GH,GHA,ChatGPT Plus,20.0,USD,exclusive,other,
+GH,GHA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+GH,GHA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+GH,GHA,ChatGPT Pro 500,500.0,USD,inclusive,other,
+GN,GIN,ChatGPT Go,5.0,USD,exclusive,other,
+GN,GIN,ChatGPT Plus,20.0,USD,exclusive,other,
+GN,GIN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+GN,GIN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+GN,GIN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+GR,GRC,ChatGPT Go,8.0,EUR,inclusive,vat,24.0
+GR,GRC,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0
+GR,GRC,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0
+GR,GRC,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0
+GR,GRC,ChatGPT Pro 500,509.99,EUR,inclusive,vat,24.0
+GT,GTM,ChatGPT Go,6.0,USD,exclusive,other,
+GT,GTM,ChatGPT Plus,20.0,USD,exclusive,other,
+GT,GTM,ChatGPT Pro 100,100.0,USD,exclusive,other,
+GT,GTM,ChatGPT Pro 200,200.0,USD,exclusive,other,
+GT,GTM,ChatGPT Pro 500,500.0,USD,exclusive,other,
+HN,HND,ChatGPT Go,5.0,USD,exclusive,other,
+HN,HND,ChatGPT Plus,20.0,USD,exclusive,other,
+HN,HND,ChatGPT Pro 100,100.0,USD,exclusive,other,
+HN,HND,ChatGPT Pro 200,200.0,USD,exclusive,other,
+HN,HND,ChatGPT Pro 500,500.0,USD,exclusive,other,
+HR,HRV,ChatGPT Go,8.0,EUR,inclusive,vat,25.0
+HR,HRV,ChatGPT Plus,23.0,EUR,inclusive,vat,25.0
+HR,HRV,ChatGPT Pro 100,103.0,EUR,inclusive,vat,25.0
+HR,HRV,ChatGPT Pro 200,229.0,EUR,inclusive,vat,25.0
+HR,HRV,ChatGPT Pro 500,510.0,EUR,inclusive,vat,25.0
+HT,HTI,ChatGPT Go,5.0,USD,exclusive,other,
+HT,HTI,ChatGPT Plus,20.0,USD,exclusive,other,
+HT,HTI,ChatGPT Pro 100,100.0,USD,exclusive,other,
+HT,HTI,ChatGPT Pro 200,200.0,USD,exclusive,other,
+HT,HTI,ChatGPT Pro 500,500.0,USD,exclusive,other,
+HU,HUN,ChatGPT Go,2990.0,HUF,inclusive,vat,27.0
+HU,HUN,ChatGPT Plus,8990.0,HUF,inclusive,vat,27.0
+HU,HUN,ChatGPT Pro 100,40490.0,HUF,inclusive,vat,27.0
+HU,HUN,ChatGPT Pro 200,89990.0,HUF,inclusive,vat,27.0
+HU,HUN,ChatGPT Pro 500,199990.0,HUF,inclusive,vat,27.0
+ID,IDN,ChatGPT Go,75000.0,IDR,inclusive,vat,11.0
+ID,IDN,ChatGPT Plus,349000.0,IDR,inclusive,vat,11.0
+ID,IDN,ChatGPT Pro 100,1889000.0,IDR,inclusive,vat,11.0
+ID,IDN,ChatGPT Pro 200,3499000.0,IDR,inclusive,vat,11.0
+ID,IDN,ChatGPT Pro 500,9399000.0,IDR,inclusive,vat,11.0
+IE,IRL,ChatGPT Go,8.0,EUR,inclusive,vat,23.0
+IE,IRL,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0
+IE,IRL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0
+IE,IRL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0
+IE,IRL,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0
+IL,ISR,ChatGPT Go,25.0,ILS,inclusive,other,
+IL,ISR,ChatGPT Plus,70.0,ILS,inclusive,other,
+IL,ISR,ChatGPT Pro 100,310.0,ILS,inclusive,other,
+IL,ISR,ChatGPT Pro 200,700.0,ILS,inclusive,other,
+IL,ISR,ChatGPT Pro 500,1550.0,ILS,inclusive,other,
+IN,IND,ChatGPT Go,399.0,INR,inclusive,gst,18.0
+IN,IND,ChatGPT Plus,1999.0,INR,inclusive,gst,18.0
+IN,IND,ChatGPT Pro 100,10699.0,INR,inclusive,gst,18.0
+IN,IND,ChatGPT Pro 200,19900.0,INR,inclusive,gst,18.0
+IN,IND,ChatGPT Pro 500,52900.0,INR,inclusive,gst,18.0
+IQ,IRQ,ChatGPT Go,5.0,USD,inclusive,other,
+IQ,IRQ,ChatGPT Plus,20.0,USD,exclusive,other,
+IQ,IRQ,ChatGPT Pro 100,100.0,USD,exclusive,other,
+IQ,IRQ,ChatGPT Pro 200,200.0,USD,exclusive,other,
+IQ,IRQ,ChatGPT Pro 500,500.0,USD,exclusive,other,
+IS,ISL,ChatGPT Go,8.0,EUR,inclusive,vat,24.0
+IS,ISL,ChatGPT Plus,23.0,EUR,inclusive,vat,24.0
+IS,ISL,ChatGPT Pro 100,103.0,EUR,inclusive,vat,24.0
+IS,ISL,ChatGPT Pro 200,229.0,EUR,inclusive,vat,24.0
+IS,ISL,ChatGPT Pro 500,515.0,EUR,inclusive,vat,24.0
+IT,ITA,ChatGPT Go,8.0,EUR,inclusive,vat,22.0
+IT,ITA,ChatGPT Plus,23.0,EUR,inclusive,vat,22.0
+IT,ITA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,22.0
+IT,ITA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,22.0
+IT,ITA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,22.0
+JM,JAM,ChatGPT Go,6.0,USD,inclusive,other,
+JM,JAM,ChatGPT Plus,20.0,USD,exclusive,other,
+JM,JAM,ChatGPT Pro 100,100.0,USD,exclusive,other,
+JM,JAM,ChatGPT Pro 200,200.0,USD,exclusive,other,
+JM,JAM,ChatGPT Pro 500,500.0,USD,exclusive,other,
+JO,JOR,ChatGPT Go,5.0,USD,inclusive,other,
+JO,JOR,ChatGPT Plus,20.0,USD,exclusive,other,
+JO,JOR,ChatGPT Pro 100,100.0,USD,exclusive,other,
+JO,JOR,ChatGPT Pro 200,200.0,USD,exclusive,other,
+JO,JOR,ChatGPT Pro 500,500.0,USD,exclusive,other,
+JP,JPN,ChatGPT Go,1400.0,JPY,inclusive,jct,10.0
+JP,JPN,ChatGPT Plus,3000.0,JPY,inclusive,jct,10.0
+JP,JPN,ChatGPT Pro 100,16800.0,JPY,inclusive,jct,10.0
+JP,JPN,ChatGPT Pro 200,30000.0,JPY,inclusive,jct,10.0
+JP,JPN,ChatGPT Pro 500,84000.0,JPY,inclusive,jct,10.0
+KE,KEN,ChatGPT Go,5.0,USD,exclusive,other,
+KE,KEN,ChatGPT Plus,20.0,USD,exclusive,other,
+KE,KEN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+KE,KEN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+KE,KEN,ChatGPT Pro 500,500.0,USD,inclusive,other,
+KG,KGZ,ChatGPT Go,5.0,USD,exclusive,other,
+KG,KGZ,ChatGPT Plus,20.0,USD,exclusive,other,
+KG,KGZ,ChatGPT Pro 100,100.0,USD,exclusive,other,
+KG,KGZ,ChatGPT Pro 200,200.0,USD,exclusive,other,
+KG,KGZ,ChatGPT Pro 500,500.0,USD,inclusive,other,
+KH,KHM,ChatGPT Go,5.0,USD,exclusive,other,10.0
+KH,KHM,ChatGPT Plus,20.0,USD,exclusive,other,10.0
+KH,KHM,ChatGPT Pro 100,100.0,USD,exclusive,other,10.0
+KH,KHM,ChatGPT Pro 200,200.0,USD,exclusive,other,10.0
+KH,KHM,ChatGPT Pro 500,500.0,USD,inclusive,other,10.0
+KR,KOR,ChatGPT Go,13000.0,KRW,inclusive,vat,10.0
+KR,KOR,ChatGPT Plus,29000.0,KRW,inclusive,vat,10.0
+KR,KOR,ChatGPT Pro 100,159000.0,KRW,inclusive,vat,10.0
+KR,KOR,ChatGPT Pro 200,299000.0,KRW,inclusive,vat,10.0
+KR,KOR,ChatGPT Pro 500,790000.0,KRW,inclusive,vat,10.0
+KW,KWT,ChatGPT Go,8.0,USD,inclusive,other,
+KW,KWT,ChatGPT Plus,20.0,USD,exclusive,other,
+KW,KWT,ChatGPT Pro 100,100.0,USD,exclusive,other,
+KW,KWT,ChatGPT Pro 200,200.0,USD,exclusive,other,
+KW,KWT,ChatGPT Pro 500,500.0,USD,exclusive,other,
+KZ,KAZ,ChatGPT Go,3390.0,KZT,inclusive,vat,16.0
+KZ,KAZ,ChatGPT Plus,9990.0,KZT,inclusive,vat,16.0
+KZ,KAZ,ChatGPT Pro 100,54990.0,KZT,inclusive,vat,16.0
+KZ,KAZ,ChatGPT Pro 200,99990.0,KZT,inclusive,vat,16.0
+KZ,KAZ,ChatGPT Pro 500,274990.0,KZT,inclusive,vat,16.0
+LB,LBN,ChatGPT Go,6.0,USD,inclusive,other,
+LB,LBN,ChatGPT Plus,20.0,USD,exclusive,other,
+LB,LBN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+LB,LBN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+LB,LBN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+LK,LKA,ChatGPT Go,5.0,USD,exclusive,other,0.0
+LK,LKA,ChatGPT Plus,20.0,USD,exclusive,other,0.0
+LK,LKA,ChatGPT Pro 100,100.0,USD,exclusive,other,0.0
+LK,LKA,ChatGPT Pro 200,200.0,USD,exclusive,other,0.0
+LK,LKA,ChatGPT Pro 500,500.0,USD,exclusive,other,0.0
+LT,LTU,ChatGPT Go,8.0,EUR,inclusive,vat,21.0
+LT,LTU,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0
+LT,LTU,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0
+LT,LTU,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0
+LT,LTU,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0
+LU,LUX,ChatGPT Go,8.0,EUR,inclusive,vat,17.0
+LU,LUX,ChatGPT Plus,23.0,EUR,inclusive,vat,17.0
+LU,LUX,ChatGPT Pro 100,103.0,EUR,inclusive,vat,17.0
+LU,LUX,ChatGPT Pro 200,229.0,EUR,inclusive,vat,17.0
+LU,LUX,ChatGPT Pro 500,510.0,EUR,inclusive,vat,17.0
+LV,LVA,ChatGPT Go,8.0,EUR,inclusive,vat,21.0
+LV,LVA,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0
+LV,LVA,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0
+LV,LVA,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0
+LV,LVA,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0
+LY,LBY,ChatGPT Go,5.5,USD,exclusive,other,
+LY,LBY,ChatGPT Plus,20.0,USD,exclusive,other,
+LY,LBY,ChatGPT Pro 100,100.0,USD,exclusive,other,
+LY,LBY,ChatGPT Pro 200,200.0,USD,exclusive,other,
+LY,LBY,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MA,MAR,ChatGPT Go,5.5,USD,exclusive,other,
+MA,MAR,ChatGPT Plus,20.0,USD,exclusive,other,
+MA,MAR,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MA,MAR,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MA,MAR,ChatGPT Pro 500,500.0,USD,inclusive,other,
+MD,MDA,ChatGPT Go,7.0,USD,inclusive,other,
+MD,MDA,ChatGPT Plus,20.0,USD,exclusive,other,
+MD,MDA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MD,MDA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MD,MDA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+ME,MNE,ChatGPT Go,7.0,EUR,exclusive,other,
+ME,MNE,ChatGPT Plus,23.0,EUR,inclusive,other,
+ME,MNE,ChatGPT Pro 100,85.0,EUR,exclusive,other,
+ME,MNE,ChatGPT Pro 200,229.0,EUR,inclusive,other,
+ME,MNE,ChatGPT Pro 500,425.0,EUR,exclusive,other,
+MG,MDG,ChatGPT Go,5.0,USD,exclusive,other,
+MG,MDG,ChatGPT Plus,20.0,USD,exclusive,other,
+MG,MDG,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MG,MDG,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MG,MDG,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MK,MKD,ChatGPT Go,6.0,USD,inclusive,other,
+MK,MKD,ChatGPT Plus,20.0,USD,exclusive,other,
+MK,MKD,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MK,MKD,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MK,MKD,ChatGPT Pro 500,500.0,USD,exclusive,other,
+ML,MLI,ChatGPT Go,5.0,USD,exclusive,other,
+ML,MLI,ChatGPT Plus,20.0,USD,exclusive,other,
+ML,MLI,ChatGPT Pro 100,100.0,USD,exclusive,other,
+ML,MLI,ChatGPT Pro 200,200.0,USD,exclusive,other,
+ML,MLI,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MN,MNG,ChatGPT Go,5.0,USD,exclusive,other,
+MN,MNG,ChatGPT Plus,20.0,USD,exclusive,other,
+MN,MNG,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MN,MNG,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MN,MNG,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MT,MLT,ChatGPT Go,8.0,EUR,inclusive,vat,18.0
+MT,MLT,ChatGPT Plus,23.0,EUR,inclusive,vat,18.0
+MT,MLT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,18.0
+MT,MLT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,18.0
+MT,MLT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,18.0
+MU,MUS,ChatGPT Go,6.0,USD,exclusive,other,
+MU,MUS,ChatGPT Plus,20.0,USD,exclusive,other,
+MU,MUS,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MU,MUS,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MU,MUS,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MV,MDV,ChatGPT Go,6.0,USD,exclusive,other,0.0
+MV,MDV,ChatGPT Plus,20.0,USD,exclusive,other,0.0
+MV,MDV,ChatGPT Pro 100,100.0,USD,exclusive,other,0.0
+MV,MDV,ChatGPT Pro 200,200.0,USD,exclusive,other,0.0
+MV,MDV,ChatGPT Pro 500,500.0,USD,exclusive,other,0.0
+MW,MWI,ChatGPT Go,5.0,USD,exclusive,other,
+MW,MWI,ChatGPT Plus,20.0,USD,exclusive,other,
+MW,MWI,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MW,MWI,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MW,MWI,ChatGPT Pro 500,500.0,USD,exclusive,other,
+MX,MEX,ChatGPT Go,110.0,MXN,inclusive,vat,16.0
+MX,MEX,ChatGPT Plus,399.0,MXN,exclusive,vat,16.0
+MX,MEX,ChatGPT Pro 100,1700.0,MXN,exclusive,vat,16.0
+MX,MEX,ChatGPT Pro 200,3999.0,MXN,exclusive,vat,16.0
+MX,MEX,ChatGPT Pro 500,8500.0,MXN,exclusive,vat,16.0
+MY,MYS,ChatGPT Go,24.0,MYR,inclusive,vat,8.0
+MY,MYS,ChatGPT Plus,99.9,MYR,inclusive,vat,8.0
+MY,MYS,ChatGPT Pro 100,420.0,MYR,inclusive,vat,8.0
+MY,MYS,ChatGPT Pro 200,999.9,MYR,inclusive,vat,8.0
+MY,MYS,ChatGPT Pro 500,2100.0,MYR,inclusive,vat,8.0
+MZ,MOZ,ChatGPT Go,5.0,USD,exclusive,other,
+MZ,MOZ,ChatGPT Plus,20.0,USD,exclusive,other,
+MZ,MOZ,ChatGPT Pro 100,100.0,USD,exclusive,other,
+MZ,MOZ,ChatGPT Pro 200,200.0,USD,exclusive,other,
+MZ,MOZ,ChatGPT Pro 500,500.0,USD,exclusive,other,
+NA,NAM,ChatGPT Go,5.5,USD,exclusive,other,
+NA,NAM,ChatGPT Plus,20.0,USD,exclusive,other,
+NA,NAM,ChatGPT Pro 100,100.0,USD,exclusive,other,
+NA,NAM,ChatGPT Pro 200,200.0,USD,exclusive,other,
+NA,NAM,ChatGPT Pro 500,500.0,USD,exclusive,other,
+NE,NER,ChatGPT Go,5.0,USD,exclusive,other,
+NE,NER,ChatGPT Plus,20.0,USD,exclusive,other,
+NE,NER,ChatGPT Pro 100,100.0,USD,exclusive,other,
+NE,NER,ChatGPT Pro 200,200.0,USD,exclusive,other,
+NE,NER,ChatGPT Pro 500,500.0,USD,exclusive,other,
+NG,NGA,ChatGPT Go,7000.0,NGN,inclusive,vat,8.0
+NG,NGA,ChatGPT Plus,31500.0,NGN,inclusive,vat,8.0
+NG,NGA,ChatGPT Pro 100,144900.0,NGN,inclusive,vat,8.0
+NG,NGA,ChatGPT Pro 200,299900.0,NGN,inclusive,vat,8.0
+NG,NGA,ChatGPT Pro 500,699900.0,NGN,inclusive,vat,8.0
+NI,NIC,ChatGPT Go,5.0,USD,exclusive,other,
+NI,NIC,ChatGPT Plus,20.0,USD,exclusive,other,
+NI,NIC,ChatGPT Pro 100,100.0,USD,exclusive,other,
+NI,NIC,ChatGPT Pro 200,200.0,USD,exclusive,other,
+NI,NIC,ChatGPT Pro 500,500.0,USD,exclusive,other,
+NL,NLD,ChatGPT Go,8.0,EUR,inclusive,vat,21.0
+NL,NLD,ChatGPT Plus,23.0,EUR,inclusive,vat,21.0
+NL,NLD,ChatGPT Pro 100,103.0,EUR,inclusive,vat,21.0
+NL,NLD,ChatGPT Pro 200,229.0,EUR,inclusive,vat,21.0
+NL,NLD,ChatGPT Pro 500,510.0,EUR,inclusive,vat,21.0
+NO,NOR,ChatGPT Go,99.0,NOK,inclusive,vat,25.0
+NO,NOR,ChatGPT Plus,249.0,NOK,inclusive,vat,25.0
+NO,NOR,ChatGPT Pro 100,1190.0,NOK,inclusive,vat,25.0
+NO,NOR,ChatGPT Pro 200,2490.0,NOK,inclusive,vat,25.0
+NO,NOR,ChatGPT Pro 500,5899.0,NOK,inclusive,vat,25.0
+NP,NPL,ChatGPT Go,5.0,USD,exclusive,other,13.0
+NP,NPL,ChatGPT Plus,20.0,USD,exclusive,other,13.0
+NP,NPL,ChatGPT Pro 100,100.0,USD,exclusive,other,13.0
+NP,NPL,ChatGPT Pro 200,200.0,USD,exclusive,other,13.0
+NP,NPL,ChatGPT Pro 500,500.0,USD,exclusive,other,13.0
+NZ,NZL,ChatGPT Go,14.0,NZD,inclusive,gst,15.0
+NZ,NZL,ChatGPT Plus,40.0,NZD,inclusive,gst,15.0
+NZ,NZL,ChatGPT Pro 100,190.0,NZD,inclusive,gst,15.0
+NZ,NZL,ChatGPT Pro 200,400.0,NZD,inclusive,gst,15.0
+NZ,NZL,ChatGPT Pro 500,950.0,NZD,inclusive,gst,15.0
+OM,OMN,ChatGPT Go,8.0,USD,inclusive,other,
+OM,OMN,ChatGPT Plus,20.0,USD,exclusive,other,
+OM,OMN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+OM,OMN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+OM,OMN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+PA,PAN,ChatGPT Go,8.0,USD,exclusive,other,
+PA,PAN,ChatGPT Plus,20.0,USD,exclusive,other,
+PA,PAN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+PA,PAN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+PA,PAN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+PE,PER,ChatGPT Go,19.9,PEN,inclusive,vat,18.0
+PE,PER,ChatGPT Plus,79.9,PEN,inclusive,vat,18.0
+PE,PER,ChatGPT Pro 100,395.0,PEN,inclusive,vat,18.0
+PE,PER,ChatGPT Pro 200,799.9,PEN,inclusive,vat,18.0
+PE,PER,ChatGPT Pro 500,1969.9,PEN,inclusive,vat,18.0
+PH,PHL,ChatGPT Go,300.0,PHP,inclusive,vat,12.0
+PH,PHL,ChatGPT Plus,1100.0,PHP,inclusive,vat,12.0
+PH,PHL,ChatGPT Pro 100,6490.0,PHP,inclusive,vat,12.0
+PH,PHL,ChatGPT Pro 200,9990.0,PHP,inclusive,vat,12.0
+PH,PHL,ChatGPT Pro 500,32490.0,PHP,inclusive,vat,12.0
+PK,PAK,ChatGPT Go,1400.0,PKR,inclusive,vat,0.0
+PK,PAK,ChatGPT Plus,5700.0,PKR,exclusive,vat,0.0
+PK,PAK,ChatGPT Pro 100,27999.0,PKR,inclusive,vat,0.0
+PK,PAK,ChatGPT Pro 200,49900.0,PKR,exclusive,vat,0.0
+PK,PAK,ChatGPT Pro 500,139999.0,PKR,inclusive,vat,0.0
+PL,POL,ChatGPT Go,34.99,PLN,inclusive,vat,23.0
+PL,POL,ChatGPT Plus,99.99,PLN,inclusive,vat,23.0
+PL,POL,ChatGPT Pro 100,439.0,PLN,inclusive,vat,23.0
+PL,POL,ChatGPT Pro 200,999.99,PLN,inclusive,vat,23.0
+PL,POL,ChatGPT Pro 500,2199.0,PLN,inclusive,vat,23.0
+PR,PRI,ChatGPT Go,8.0,USD,exclusive,other,
+PR,PRI,ChatGPT Plus,20.0,USD,exclusive,other,
+PR,PRI,ChatGPT Pro 100,100.0,USD,exclusive,other,
+PR,PRI,ChatGPT Pro 200,200.0,USD,exclusive,other,
+PR,PRI,ChatGPT Pro 500,500.0,USD,exclusive,other,
+PT,PRT,ChatGPT Go,7.99,EUR,inclusive,vat,23.0
+PT,PRT,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0
+PT,PRT,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0
+PT,PRT,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0
+PT,PRT,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0
+PY,PRY,ChatGPT Go,6.0,USD,exclusive,other,
+PY,PRY,ChatGPT Plus,20.0,USD,exclusive,other,
+PY,PRY,ChatGPT Pro 100,100.0,USD,exclusive,other,
+PY,PRY,ChatGPT Pro 200,200.0,USD,exclusive,other,
+PY,PRY,ChatGPT Pro 500,500.0,USD,exclusive,other,
+QA,QAT,ChatGPT Go,29.0,QAR,exclusive,other,
+QA,QAT,ChatGPT Plus,70.0,QAR,exclusive,other,
+QA,QAT,ChatGPT Pro 100,365.0,QAR,inclusive,other,
+QA,QAT,ChatGPT Pro 200,700.0,QAR,exclusive,other,
+QA,QAT,ChatGPT Pro 500,1820.0,QAR,exclusive,other,
+RO,ROU,ChatGPT Go,29.99,RON,inclusive,vat,21.0
+RO,ROU,ChatGPT Plus,99.99,RON,inclusive,vat,21.0
+RO,ROU,ChatGPT Pro 100,520.0,RON,inclusive,vat,21.0
+RO,ROU,ChatGPT Pro 200,999.99,RON,inclusive,vat,21.0
+RO,ROU,ChatGPT Pro 500,2600.0,RON,inclusive,vat,21.0
+RS,SRB,ChatGPT Go,5.0,EUR,inclusive,vat,20.0
+RS,SRB,ChatGPT Plus,23.0,EUR,exclusive,vat,20.0
+RS,SRB,ChatGPT Pro 100,85.0,EUR,exclusive,vat,20.0
+RS,SRB,ChatGPT Pro 200,229.0,EUR,exclusive,vat,20.0
+RS,SRB,ChatGPT Pro 500,425.0,EUR,exclusive,vat,20.0
+RW,RWA,ChatGPT Go,5.0,USD,exclusive,other,
+RW,RWA,ChatGPT Plus,20.0,USD,exclusive,other,
+RW,RWA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+RW,RWA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+RW,RWA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+SA,SAU,ChatGPT Go,35.0,SAR,inclusive,vat,15.0
+SA,SAU,ChatGPT Plus,90.0,SAR,inclusive,vat,15.0
+SA,SAU,ChatGPT Pro 100,430.0,SAR,inclusive,vat,15.0
+SA,SAU,ChatGPT Pro 200,900.0,SAR,inclusive,vat,15.0
+SA,SAU,ChatGPT Pro 500,2150.0,SAR,inclusive,vat,15.0
+SE,SWE,ChatGPT Go,85.0,SEK,inclusive,vat,25.0
+SE,SWE,ChatGPT Plus,249.0,SEK,inclusive,vat,25.0
+SE,SWE,ChatGPT Pro 100,1120.0,SEK,inclusive,vat,25.0
+SE,SWE,ChatGPT Pro 200,2495.0,SEK,inclusive,vat,25.0
+SE,SWE,ChatGPT Pro 500,5599.0,SEK,inclusive,vat,25.0
+SG,SGP,ChatGPT Go,11.0,SGD,inclusive,gst,9.0
+SG,SGP,ChatGPT Plus,30.0,SGD,inclusive,gst,9.0
+SG,SGP,ChatGPT Pro 100,138.0,SGD,inclusive,gst,9.0
+SG,SGP,ChatGPT Pro 200,300.0,SGD,inclusive,gst,9.0
+SG,SGP,ChatGPT Pro 500,690.0,SGD,inclusive,gst,9.0
+SI,SVN,ChatGPT Go,8.0,EUR,inclusive,vat,22.0
+SI,SVN,ChatGPT Plus,23.0,EUR,inclusive,vat,22.0
+SI,SVN,ChatGPT Pro 100,103.0,EUR,inclusive,vat,22.0
+SI,SVN,ChatGPT Pro 200,229.0,EUR,inclusive,vat,22.0
+SI,SVN,ChatGPT Pro 500,510.0,EUR,inclusive,vat,22.0
+SK,SVK,ChatGPT Go,8.0,EUR,inclusive,vat,23.0
+SK,SVK,ChatGPT Plus,23.0,EUR,inclusive,vat,23.0
+SK,SVK,ChatGPT Pro 100,103.0,EUR,inclusive,vat,23.0
+SK,SVK,ChatGPT Pro 200,229.0,EUR,inclusive,vat,23.0
+SK,SVK,ChatGPT Pro 500,510.0,EUR,inclusive,vat,23.0
+SN,SEN,ChatGPT Go,5.0,USD,exclusive,other,
+SN,SEN,ChatGPT Plus,20.0,USD,exclusive,other,
+SN,SEN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+SN,SEN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+SN,SEN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+SV,SLV,ChatGPT Go,5.0,USD,exclusive,other,
+SV,SLV,ChatGPT Plus,20.0,USD,exclusive,other,
+SV,SLV,ChatGPT Pro 100,100.0,USD,exclusive,other,
+SV,SLV,ChatGPT Pro 200,200.0,USD,exclusive,other,
+SV,SLV,ChatGPT Pro 500,500.0,USD,exclusive,other,
+TG,TGO,ChatGPT Go,5.0,USD,exclusive,other,
+TG,TGO,ChatGPT Plus,20.0,USD,exclusive,other,
+TG,TGO,ChatGPT Pro 100,100.0,USD,exclusive,other,
+TG,TGO,ChatGPT Pro 200,200.0,USD,exclusive,other,
+TG,TGO,ChatGPT Pro 500,500.0,USD,exclusive,other,
+TH,THA,ChatGPT Go,259.0,THB,inclusive,vat,7.0
+TH,THA,ChatGPT Plus,699.0,THB,inclusive,vat,7.0
+TH,THA,ChatGPT Pro 100,3350.0,THB,inclusive,vat,7.0
+TH,THA,ChatGPT Pro 200,6999.0,THB,inclusive,vat,7.0
+TH,THA,ChatGPT Pro 500,16490.0,THB,inclusive,vat,7.0
+TN,TUN,ChatGPT Go,5.0,USD,exclusive,other,
+TN,TUN,ChatGPT Plus,20.0,USD,exclusive,other,
+TN,TUN,ChatGPT Pro 100,100.0,USD,exclusive,other,
+TN,TUN,ChatGPT Pro 200,200.0,USD,exclusive,other,
+TN,TUN,ChatGPT Pro 500,500.0,USD,exclusive,other,
+TR,TUR,ChatGPT Go,6.0,USD,inclusive,vat,20.0
+TR,TUR,ChatGPT Plus,20.0,USD,exclusive,vat,20.0
+TR,TUR,ChatGPT Pro 100,120.0,USD,inclusive,vat,20.0
+TR,TUR,ChatGPT Pro 200,200.0,USD,exclusive,vat,20.0
+TR,TUR,ChatGPT Pro 500,600.0,USD,inclusive,vat,20.0
+TT,TTO,ChatGPT Go,8.0,USD,inclusive,other,
+TT,TTO,ChatGPT Plus,20.0,USD,exclusive,other,
+TT,TTO,ChatGPT Pro 100,100.0,USD,exclusive,other,
+TT,TTO,ChatGPT Pro 200,200.0,USD,exclusive,other,
+TT,TTO,ChatGPT Pro 500,500.0,USD,exclusive,other,
+TW,TWN,ChatGPT Go,270.0,TWD,inclusive,vat,5.0
+TW,TWN,ChatGPT Plus,690.0,TWD,inclusive,vat,5.0
+TW,TWN,ChatGPT Pro 100,3300.0,TWD,inclusive,vat,5.0
+TW,TWN,ChatGPT Pro 200,6990.0,TWD,inclusive,vat,5.0
+TW,TWN,ChatGPT Pro 500,16500.0,TWD,inclusive,vat,5.0
+TZ,TZA,ChatGPT Go,14500.0,TZS,inclusive,vat,18.0
+TZ,TZA,ChatGPT Plus,49900.0,TZS,inclusive,vat,18.0
+TZ,TZA,ChatGPT Pro 100,304900.0,TZS,inclusive,vat,18.0
+TZ,TZA,ChatGPT Pro 200,599900.0,TZS,inclusive,vat,18.0
+TZ,TZA,ChatGPT Pro 500,1500000.0,TZS,inclusive,vat,18.0
+UA,UKR,ChatGPT Go,7.0,USD,inclusive,other,
+UA,UKR,ChatGPT Plus,20.0,USD,exclusive,other,
+UA,UKR,ChatGPT Pro 100,100.0,USD,exclusive,other,
+UA,UKR,ChatGPT Pro 200,200.0,USD,exclusive,other,
+UA,UKR,ChatGPT Pro 500,499.17,USD,exclusive,other,
+UG,UGA,ChatGPT Go,5.0,USD,exclusive,other,
+UG,UGA,ChatGPT Plus,20.0,USD,exclusive,other,
+UG,UGA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+UG,UGA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+UG,UGA,ChatGPT Pro 500,500.0,USD,inclusive,other,
+US,USA,ChatGPT Go,8.0,USD,exclusive,other,
+US,USA,ChatGPT Plus,20.0,USD,exclusive,other,
+US,USA,ChatGPT Pro 100,100.0,USD,exclusive,other,
+US,USA,ChatGPT Pro 200,200.0,USD,exclusive,other,
+US,USA,ChatGPT Pro 500,500.0,USD,exclusive,other,
+UY,URY,ChatGPT Go,7.5,USD,inclusive,vat,22.0
+UY,URY,ChatGPT Plus,20.0,USD,exclusive,vat,22.0
+UY,URY,ChatGPT Pro 100,100.0,USD,exclusive,vat,22.0
+UY,URY,ChatGPT Pro 200,200.0,USD,exclusive,vat,22.0
+UY,URY,ChatGPT Pro 500,500.0,USD,exclusive,vat,22.0
+UZ,UZB,ChatGPT Go,5.0,USD,exclusive,other,
+UZ,UZB,ChatGPT Plus,20.0,USD,exclusive,other,
+UZ,UZB,ChatGPT Pro 100,100.0,USD,exclusive,other,
+UZ,UZB,ChatGPT Pro 200,200.0,USD,exclusive,other,
+UZ,UZB,ChatGPT Pro 500,500.0,USD,inclusive,other,
+VN,VNM,ChatGPT Go,132000.0,VND,inclusive,vat,10.0
+VN,VNM,ChatGPT Plus,522500.0,VND,inclusive,vat,10.0
+VN,VNM,ChatGPT Pro 100,2849000.0,VND,inclusive,vat,10.0
+VN,VNM,ChatGPT Pro 200,5225000.0,VND,inclusive,vat,10.0
+VN,VNM,ChatGPT Pro 500,14199000.0,VND,inclusive,vat,10.0
+XK,KOS,ChatGPT Go,7.0,EUR,exclusive,other,
+XK,KOS,ChatGPT Plus,23.0,EUR,inclusive,other,
+XK,KOS,ChatGPT Pro 100,85.0,EUR,inclusive,other,
+XK,KOS,ChatGPT Pro 200,229.0,EUR,inclusive,other,
+XK,KOS,ChatGPT Pro 500,425.0,EUR,exclusive,other,
+ZA,ZAF,ChatGPT Go,149.0,ZAR,inclusive,vat,15.0
+ZA,ZAF,ChatGPT Plus,399.0,ZAR,inclusive,vat,15.0
+ZA,ZAF,ChatGPT Pro 100,1839.0,ZAR,inclusive,vat,15.0
+ZA,ZAF,ChatGPT Pro 200,3999.99,ZAR,inclusive,vat,15.0
+ZA,ZAF,ChatGPT Pro 500,9199.0,ZAR,inclusive,vat,15.0
+ZM,ZMB,ChatGPT Go,5.0,USD,exclusive,other,
+ZM,ZMB,ChatGPT Plus,20.0,USD,exclusive,other,
+ZM,ZMB,ChatGPT Pro 100,100.0,USD,exclusive,other,
+ZM,ZMB,ChatGPT Pro 200,200.0,USD,exclusive,other,
+ZM,ZMB,ChatGPT Pro 500,500.0,USD,exclusive,other,
+ZW,ZWE,ChatGPT Go,5.0,USD,exclusive,other,
+ZW,ZWE,ChatGPT Plus,20.0,USD,exclusive,other,
+ZW,ZWE,ChatGPT Pro 100,100.0,USD,exclusive,other,
+ZW,ZWE,ChatGPT Pro 200,200.0,USD,exclusive,other,
+ZW,ZWE,ChatGPT Pro 500,500.0,USD,exclusive,other,
