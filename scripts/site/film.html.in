@@ -1,5 +1,9 @@
 <section id="film" aria-labelledby="film-title">
-<h2 id="film-title">For whom? · 1:14</h2>
+<header class="film-bar">
+<h2 id="film-title"><i>For whom?</i></h2>
+<a class="film-close" href="#cover">Close <span aria-hidden="true">×</span></a>
+</header>
+<div class="film-stage">
 <a class="film-poster" href="{{MEDIA}}/for-whom-wide.mp4" data-phone="{{MEDIA}}/for-whom-phone.mp4" aria-label="Play For whom? (1 minute 14 seconds)">
 <picture>
 <source media="(max-width: 740px) and (orientation: portrait)" srcset="for-whom-phone.jpg" width="810" height="1440">
@@ -8,43 +12,76 @@
 <span aria-hidden="true"><i class="play-mark"></i> &nbsp; Play · 1:14</span>
 </a>
 <video hidden controls playsinline preload="none" aria-label="For whom?" aria-describedby="film-music"></video>
-<p class="film-error" role="status" hidden>Couldn’t play the film here. <a href="{{MEDIA}}/for-whom-wide.mp4">Open the video</a> or read the transcript below.</p>
+</div>
+<div class="film-status" role="status" aria-live="polite"></div>
 <div class="film-notes">
-<details>
+<details name="film-note">
 <summary>Read the transcript</summary>
 <div class="film-words">
-<p class="note">The words and figures appear on screen. The soundtrack is piano only.</p>
-<p><b>0:00</b> Bureau for Universal Intelligence</p>
+<p class="film-direction">The words and figures appear on screen. The soundtrack is piano only.</p>
+<div class="cue"><b>0:00</b><div>
+<h3>Bureau for Universal Intelligence</h3>
 <p>I’m Vinicius, a law student in Brazil. AI helped me build BUI’s site. How much would the same tools cost me if I lived elsewhere?</p>
-<p><b>0:13</b> One month of ChatGPT Pro</p>
-<p>Local list price in USD · Hours of pay</p>
-<ul>
-<li>United States · $200.00 · 2.8 h</li>
-<li>Brazil · $177.02 · 13.2 h</li>
-<li>Kenya · $200.00 · 26.9 h</li>
-<li>Nigeria · $214.87 · 118.2 h</li>
-</ul>
-<p>Hours at median gross developer pay<br><a href="wp001.html#s3-2">BUI Working Paper 001</a> · 23 countries</p>
-<p><b>0:31</b> What 1.6% of pay buys</p>
-<p>United States · ChatGPT Pro · 1.60%<br>Nigeria · ChatGPT Go · 1.59%<br>Share of median gross monthly developer pay</p>
-<p><b>0:36</b> I asked a small model on my laptop to find evidence for 18 claims about UK inflation.</p>
-<p>Qwen2.5-1.5B-Instruct</p>
-<p><b>0:42</b> I needed CPI for January and February.</p>
-<p>UK recreation and culture, annual change</p>
-<p>CPI · Jan 2024, 5.7% · Feb 2024, 5.4%<br>CPIH · Jan 2024, 6.0% · Feb 2024, 5.6%<br>UK Office for National Statistics · Tables 2 and 3</p>
-<p><b>0:48</b> The model picked February twice. It switched from CPI to CPIH.</p>
-<p><b>0:54</b> Did the rate rise by 4.6 percentage points?</p>
+</div></div>
+<div class="cue"><b>0:13</b><div>
+<h3>One month of ChatGPT Pro</h3>
+<table aria-label="One month of ChatGPT Pro">
+<thead><tr><th scope="col">Country</th><th scope="col">Local list price in USD</th><th scope="col">Hours of pay</th></tr></thead>
+<tbody>
+<tr><th scope="row">United States</th><td>$200.00</td><td>2.8 h</td></tr>
+<tr><th scope="row">Brazil</th><td>$177.02</td><td>13.2 h</td></tr>
+<tr><th scope="row">Kenya</th><td>$200.00</td><td>26.9 h</td></tr>
+<tr><th scope="row">Nigeria</th><td>$214.87</td><td>118.2 h</td></tr>
+</tbody></table>
+<p class="film-source">Hours at median gross developer pay<br><a href="wp001.html#s3-2">BUI Working Paper 001</a> · 23 countries</p>
+</div></div>
+<div class="cue"><b>0:31</b><div>
+<h3>What 1.6% of pay buys</h3>
+<p>United States · ChatGPT Pro · 1.60%<br>Nigeria · ChatGPT Go · 1.59%</p>
+<p class="film-source">Share of median gross monthly developer pay</p>
+</div></div>
+<div class="cue"><b>0:36</b><div>
+<p>I asked a small model on my laptop to find evidence for 18 claims about UK inflation.</p>
+<p class="film-source">Qwen2.5-1.5B-Instruct</p>
+</div></div>
+<div class="cue"><b>0:42</b><div>
+<p>I needed CPI for January and February.</p>
+<h3>UK recreation and culture, annual change</h3>
+<table aria-label="UK recreation and culture, annual change">
+<thead><tr><th scope="col">Index</th><th scope="col">Jan 2024</th><th scope="col">Feb 2024</th></tr></thead>
+<tbody>
+<tr><th scope="row">CPI</th><td>5.7%</td><td>5.4%</td></tr>
+<tr><th scope="row">CPIH</th><td>6.0%</td><td>5.6%</td></tr>
+</tbody></table>
+<p class="film-source">UK Office for National Statistics · Tables 2 and 3</p>
+</div></div>
+<div class="cue"><b>0:48</b><div>
+<p>The model picked February twice. It switched from CPI to CPIH.</p>
+</div></div>
+<div class="cue"><b>0:54</b><div>
+<h3>Did the rate rise by 4.6 percentage points?</h3>
 <p>CPI for both months · 5.4 − 5.7 = −0.3<br>With the model’s figures · 5.4 − 5.6 = −0.2</p>
 <p>Only the first uses January.</p>
-<p><b>1:00</b> 18 UK inflation claims<br>7 correct verdicts<br>0 with the right figures</p>
-<p><a href="note001.html">BUI Research Note 001</a> · Original run</p>
-<p><b>1:06</b> Bureau for Universal Intelligence<br><i>For whom?</i></p>
-<p>Paper, data and code<br><a href="index.html">vinicius-pi.github.io/bui-wp001/</a></p>
+</div></div>
+<div class="cue"><b>1:00</b><div>
+<h3>18 UK inflation claims</h3>
+<p>7 correct verdicts<br>0 with the right figures</p>
+<p class="film-source"><a href="note001.html">BUI Research Note 001</a> · Original run</p>
+</div></div>
+<div class="cue"><b>1:06</b><div>
+<h3>Bureau for Universal Intelligence</h3>
+<p><i>For whom?</i></p>
+<p class="film-source">Paper, data and code<br><a href="index.html">vinicius-pi.github.io/bui-wp001/</a></p>
+</div></div>
 </div>
 </details>
-<details class="film-credits">
-<summary>Music by Ernesto Nazareth</summary>
-<p class="note" id="film-music"><i>Odeon</i>, programmed from the c. 1909 E. Bevilacqua edition. Piano samples from Alexander Holm’s <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano V3</a>, trimmed, revoiced and mixed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+<details name="film-note" class="film-credits">
+<summary>Music credits</summary>
+<div class="film-words" id="film-music">
+<h3>Ernesto Nazareth, <i>Odeon</i></h3>
+<p>Programmed from the E. Bevilacqua edition, circa 1909.</p>
+<p class="film-source">Piano samples from Alexander Holm’s <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano V3</a>, trimmed, revoiced and mixed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+</div>
 </details>
 </div>
 </section>

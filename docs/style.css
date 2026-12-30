@@ -766,52 +766,117 @@ figure .narrow-plot, .column-choices { display: none; }
   .brief .arithmetic, .brief table { break-inside: avoid; }
 }
 
-/* Cover links and the film between Research Note 001 and About. */
+/* One way into the film, on the cover painting. */
 .lead .dek { text-wrap: balance; }
-.cover-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .45em 1.5cqw; }
-.cover-links .read span { display: inline-block; transform: rotate(-45deg); }
-.watch { font: max(14px, 1.52cqw)/1.2 var(--display); white-space: nowrap; }
-.play-mark { display: inline-block; border-block: .33em solid transparent; border-left: .53em solid; vertical-align: .04em; }
-#film { padding-top: 1.2cqw; border-top: 1px solid; }
-#film:target { outline: none; }
-#film-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.film-poster, #film video { display: block; margin-inline: auto; width: min(100%, 149svh); aspect-ratio: 16/9; }
+.lead .read span { display: inline-block; transform: rotate(-45deg); }
+.watch { position: relative; text-decoration: none; }
+.film-label {
+  position: absolute; left: 4%; bottom: 5%; display: flex; align-items: center; gap: .8em;
+  padding: .85em 1.1em; background: var(--ink); color: #FFFFFF;
+  font: bold clamp(16px,1.5cqw,23px)/1.1 var(--sans); letter-spacing: -.025em;
+}
+.play-mark { display: inline-block; border-block: .35em solid transparent; border-left: .56em solid; }
+.runtime { font-size: .8em; font-weight: normal; letter-spacing: .02em; padding-left: 1em; border-left: 1px solid var(--rule); }
+.watch:is(:hover,:focus-visible) .film-label { background: #FFFFFF; color: var(--ink); }
+#cover:target, #film:target { outline: none; }
+
+/* The same content is available at #film without JavaScript. */
+.cover + #film:not(:target), #film [hidden] { display: none; }
+html:has(.cinema[open]) { overflow: hidden; }
+.cinema {
+  --status-space: 0px;
+  width: min(94vw, 1400px, calc((100dvh - 154px - var(--status-space)) * 16 / 9));
+  max-width: 100%; max-height: 100dvh; margin: auto; padding: 0; border: 0;
+  background: var(--ink); color: #FFFFFF; overscroll-behavior: contain;
+}
+.cinema:has(.film-status:not(:empty)) { --status-space: 52px; }
+.cinema::backdrop { background: var(--ink); }
+.cinema a, .cinema .note { color: inherit; }
+.cinema :focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.film-bar, .film-notes { display: flex; align-items: center; justify-content: space-between; gap: 1em; }
+.film-bar { min-height: 66px; }
+.cinema .film-bar { position: sticky; top: 0; z-index: 1; background: var(--ink); }
+.film-bar h2 { font: normal clamp(28px,2.5vw,40px)/1 var(--display); letter-spacing: -.025em; margin: 0; }
+.cinema #film:not(:has(details[open])) .film-bar:has(+ .film-stage .film-poster:not([hidden])) h2 { opacity: 0; }
+.film-close { display: flex; align-items: center; gap: 9px; min-height: 44px; font: 16px var(--sans); text-decoration: none; }
+.film-close span { font-size: 28px; line-height: 1; }
+.film-close:hover { text-decoration: underline; text-underline-offset: 4px; }
+.film-stage { margin-inline: auto; }
+.film-poster, .film-poster img, #film video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; }
 .film-poster { position: relative; }
-.film-poster img { display: block; width: 100%; height: auto; }
-.film-poster span, #film [hidden] { display: none; }
+.film-poster span { display: none; }
+
 #film video { background: var(--ink); }
-#film video.portrait { width: min(100%, 46svh); aspect-ratio: 9/16; }
-.film-notes { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 0 1em; }
+#film video.portrait { aspect-ratio: 9/16; max-height: calc(100dvh - 130px); }
+.film-status:not(:empty) {
+  display: flex; gap: .6em 1.1em; flex-wrap: wrap; align-items: center; padding-block: .85em;
+  font: 15px/1.35 var(--sans); border-bottom: 1px solid var(--muted);
+}
+.film-status button {
+  color: inherit; background: none; padding: 0; cursor: pointer; border: 0;
+  text-decoration: underline; text-underline-offset: 2px; font: bold 1em var(--sans);
+}
+.film-notes { align-items: baseline; flex-wrap: wrap; gap: 0 1em; }
 #film details { margin: 0; border: none; }
-#film .film-credits summary { font-weight: normal; }
-.film-words { max-width: 36em; font: clamp(18px,1.55cqw,23px)/1.4 var(--display); }
-.film-words b { font: bold .75em var(--sans); margin-right: .55em; font-variant-numeric: tabular-nums; }
-#film-music { max-width: 26em; margin-bottom: 0; }
-@media (min-width: 741px) {
-  .cover-links .read { font-size: 2.45cqw; }
-}
-@media (min-width: 741px) and (max-width: 960px) {
-  .cover-links { column-gap: 1cqw; }
-  .cover-links .read { font-size: 2.3cqw; }
-  .watch { font-size: 1.8cqw; letter-spacing: -.025em; }
-}
+#film summary { display: block; cursor: pointer; font: 16px/1.35 var(--sans); padding: 1em 0; }
+#film summary::-webkit-details-marker { display: none; }
+#film summary::before { content: "+"; font-weight: bold; margin-right: .5em; }
+#film summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+#film details[open] { width: 100%; }
+#film details[open] summary::before { content: "−"; }
+.cinema #film:has(details[open]) :is(.film-stage,.film-status,details:not([open])) { display: none; }
+.cinema #film:has(details[open]) { max-width: 50rem; margin-inline: auto; }
+.cinema #film:has(details[open]) .film-bar { border-bottom: 1px solid var(--muted); }
+.cinema #film details[open] summary::before { content: "←"; }
+.film-words { padding: .45em 0 1em; font: clamp(18px,1.55vw,23px)/1.42 var(--display); }
+.film-words h3 { margin: 0 0 .45em; font: bold 1.18em/1.1 var(--display); letter-spacing: -.025em; text-wrap: balance; }
+.film-words p { margin-bottom: .6em; }
+.film-words :last-child { margin-bottom: 0; }
+.cue { display: grid; grid-template-columns: 3.4em 1fr; border-top: 1px solid var(--muted); padding-block: 1.1em; }
+.cue > b { font: normal .72em/1.7 var(--sans); font-variant-numeric: tabular-nums; }
+.film-words .film-source, .film-words .film-direction { font: .8em/1.5 var(--sans); }
+.film-words .film-direction { margin-bottom: 1.35em; }
+.cinema :is(.film-source,.film-direction,.cue > b) { color: var(--rule); }
+.film-words table { font: .93em/1.35 var(--display); margin-block: .6em; }
+.film-words :is(th,td) { padding-block: .36em; border-color: var(--muted); }
+.film-words tr > :not(:first-child) { text-align: right; }
+.film-words thead th { font: bold .73em/1.25 var(--sans); }
+.film-words tbody th { font: inherit; }
+.film-words td { white-space: nowrap; }
+#film-music { max-width: 30em; padding: 1.25em 0; }
 @media (max-width: 740px) {
-  .cover-links { gap: .45em 3.7cqw; margin-top: .95em; }
-  .cover-links .read { margin-top: 0; font-size: clamp(18px, 5.9cqw, 29px); }
-  .watch { font-size: clamp(14px, 4.55cqw, 22px); }
-  #film { padding-top: 14px; }
-  .film-notes { display: block; }
-  #film summary { padding-block: .65em; }
-  #film .film-credits { border-top: 1px solid var(--rule); }
-}
-@media (max-width: 355px) {
-  .cover-links { column-gap: 2.5cqw; }
-  .watch { letter-spacing: -.025em; }
+  .cue { grid-template-columns: 1fr; gap: .38em; }
+  .cue > b { font-size: 14px; }
+  .film-words table { font-size: 16px; }
+  .film-words th { text-wrap: balance; }
+  .film-words thead th { font-size: 12px; }
+  .film-words .film-source, .film-words .film-direction { font-size: 14px; }
+  .film-status:not(:empty) { font-size: 14px; gap: .45em .75em; justify-content: space-between; }
+  .film-words :is(th,td) { padding-right: 6px; }
+  .film-words tr > :last-child { padding-right: 0; }
+
+  .film-label { padding: .8em 1em; font-size: 15px; }
+  .cinema { width: 100%; padding: 0 4vw; }
+  .film-bar { min-height: 56px; }
+  #film summary { padding: 1em 0; font-size: 14px; }
 }
 @media (max-width: 740px) and (orientation: portrait) {
-  .film-poster { width: min(100%, 46svh); aspect-ratio: 9/16; }
+  .film-stage { width: min(100%, calc((100dvh - 124px - var(--status-space, 0px)) * 9 / 16)); }
+  .film-poster, .film-poster img { aspect-ratio: 9/16; }
   .film-poster span {
-    display: block; position: absolute; left: 7%; bottom: 6%;
+    display: block; position: absolute; left: 7%; bottom: 6%; color: var(--ink);
     background: #FFFFFF; padding: .6em .9em; font: bold 16px var(--sans);
   }
+}
+@media (max-width: 360px) {
+  .cinema:has(.film-status:not(:empty)) { --status-space: 78px; }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .cinema { width: min(96vw, calc((100dvh - 98px - var(--status-space)) * 16 / 9)); padding: 0; }
+  .film-bar { min-height: 44px; }
+  #film summary { padding: .65em 0; }
+}
+/* Keep the play control in view on compact screens. */
+@media (max-height: 730px) and (max-width: 740px), (max-height: 540px) and (orientation: landscape) {
+  .film-label { top: 5%; bottom: auto; }
 }

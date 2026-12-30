@@ -101,7 +101,11 @@ check("data.html: comparison matches checkout prices, pay and sample sizes",
       [r for i,r in enumerate(expected,1) if i>=len(summary) or r!=summary[i]]
       +([] if len(summary)==len(C) and re.findall(r'<tr data-code="([A-Z]+)">',H['data.html'])==
         [codes[e[0].rstrip("†")] for e in expected] else ["comparison shape or codes"]))
-t1={r[0]:r for r in next(t for t in T if any(r[0].startswith("Nigeria") for r in t) and "Pro 200" in t[0])}; X=G["index.html"].tables[0]
+t1={r[0]:r for r in next(t for t in T if any(r[0].startswith("Nigeria") for r in t) and "Pro 200" in t[0])}
+headline=[x for x in G["index.html"].tables if x[0][0]=="Country" and len(x[0])==5]
+check("one seven-country overview with all headline rows",
+      [] if len(headline)==1 and [r[0] for r in headline[0][1:]]==["United States","Brazil","India","Kenya","Egypt","Pakistan","Nigeria"] else ["overview missing or incomplete"])
+X=headline[0] if headline else []
 check("index.html: headline rows equal the paper's Table 1",[r for r in X[1:] if r[0] not in t1 or r!=[t1[r[0]][i] for i in (0,1,2,4,6)]])
 S={c["bibkey"]:c for c in json.loads(read("data","canon.json"))}; K=G["canon.html"].tables[0][1:]
 check("canon.html: every entry equals canon.json",[c["bibkey"] for c in S.values() if not any(r[0]==", ".join(c["authors"]) and r[1]==str(c["year"]) and r[2].startswith(c["title"]) and r[3]==c["gets_right"] and r[4]==c["misses"] for r in K)]+([] if len(K)==len(S) else ["count"]),f"({len(K)} works)")
@@ -138,8 +142,27 @@ with tempfile.TemporaryDirectory() as tmp:
     bad+=[x for x in ("for-whom-phone.jpg","for-whom.jpg","film.js") if x not in preview or not os.path.isfile(os.path.join(tmp,x))]
     bad+=[x for x in ('href="#film"','controls playsinline preload="none"', 'Read the transcript',
                        'Only the first uses January.', "0 with the right figures") if x not in preview]
-    if not 0 < preview.find('id="note001"') < preview.find('id="film"') < preview.find('id="about"'):
-        bad.append("film placement")
+    if not re.search(r'<div class="film-status" role="status" aria-live="polite"></div>',preview):
+        bad.append("playback status must be empty until playback is requested")
+    if "workspace-link.invalid" in preview or "Couldn’t play the film here" in preview:
+        bad.append("invalid preview link or static error text")
+    prices=[["Country","Local list price in USD","Hours of pay"]]
+    for code in ("USA","BRA","KEN","NGA"):
+        row=panel[code]
+        price=float(row["pro200_checkout_usd"])
+        hours=price*40*52/12/float(row["dev_wage_month_gross_nominal_usd"])
+        prices.append([row["country"],f"${price:.2f}",f"{hours:.1f} h"])
+    inflation=[["Index","Jan 2024","Feb 2024"],["CPI","5.7%","5.4%"],["CPIH","6.0%","5.6%"]]
+    if parsed.tables!=[prices,inflation,X] or preview.count('class="cue"')!=9:
+        bad.append("film transcript or price and inflation figures incomplete")
+    cover=preview.partition('<section class="cover"')[2].partition('</section>')[0]
+    if not (0 < preview.find('id="cover"') < preview.find('id="film"') < preview.find('class="spread"')
+            < preview.find('id="note001"') < preview.find('id="about"')):
+        bad.append("the film must open from the cover, before the research sections")
+    if (preview.count('href="#film"')!=1 or 'class="plate watch" href="#film"' not in cover
+            or 'cole-1836.jpg' not in cover or 'Introducing BUI' not in cover
+            or 'class="film-close" href="#cover"' not in preview):
+        bad.append("one film link on the painting and a route back to the cover required")
     if "autoplay" in preview or parsed.unclosed or parsed.stack or len(set(parsed.ids))!=len(parsed.ids):
         bad.append("autoplay or invalid preview markup")
     if not build_site.FILM_BASE and ('href="#film"' in home or ".mp4" in home):

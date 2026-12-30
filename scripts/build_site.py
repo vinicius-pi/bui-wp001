@@ -228,8 +228,11 @@ def comparisons():
 def index(film_base=FILM_BASE):
     watch=film=""
     if film_base:
-        watch='<a class="watch" href="#film">Watch <i>For whom?</i> · 1:14 <span class="play-mark" aria-hidden="true"></span></a>'
+        watch=('<span class="film-label"><span class="play-mark" aria-hidden="true"></span>'
+               'Introducing BUI<span class="runtime">1:14</span></span>')
         film=read("scripts","site","film.html.in").replace("{{MEDIA}}",escape(film_base.rstrip("/")))
+    cover_link=('class="plate watch" href="#film" aria-label="Introducing BUI · 1:14. Play For whom?"'
+                if film else 'class="plate" href="#art" aria-label="About The Oxbow by Thomas Cole"')
     head,rows=table1(); cls=lambda i: ' class="r"' if i else ""
     names={2:"Plus at checkout, US$",4:"Plus, % of pay",6:"Pro 200, % of pay"}
     th="".join(f"<th{cls(i)}>{escape(names.get(i,head[i]))}</th>" for i in HEADCOLS)
@@ -246,18 +249,18 @@ def index(film_base=FILM_BASE):
     if us["price"]!=ke["price"]: raise ValueError("Revisit the cover comparison after a price change")
     return page("index.html",BUREAU,"Working papers on who can afford advanced AI, released with their data, sources and replication audit.",f"""
 <div class="frame">
-<section class="cover">
+<section class="cover" id="cover">
 <div class="lead">
 <p class="edition">Working Paper 001 <span>/</span> {MONTH} {YEAR}</p>
 <h1>The Second <em>Wall</em></h1>
 <p class="dek">At {us["price"]} a month, ChatGPT Pro costs {us["hours"]} hours of median gross developer pay in the US and {ke["hours"]} hours in Kenya.</p>
-<div><div class="cover-links"><a class="read" href="wp001.html">Read the paper <span aria-hidden="true">→</span></a>{watch}</div>
+<div><a class="read" href="wp001.html">Read the paper <span aria-hidden="true">→</span></a>
 <p class="project">By <a href="#about">Vinicius, a law student in Brazil</a></p>
 <p class="project">Next study · <a href="#agenda">What would a better computer change?</a></p></div>
 </div>
-<a class="plate" href="#art" aria-label="About The Oxbow by Thomas Cole"><img src="cole-1836.jpg" width="2000" height="1366" alt="Storm clouds clear over a sunlit bend of the Connecticut River, seen from the wooded slopes of Mount Holyoke."></a>
+<a {cover_link}><img src="cole-1836.jpg" width="2000" height="1366" alt="Storm clouds clear over a sunlit bend of the Connecticut River, seen from the wooded slopes of Mount Holyoke.">{watch}</a>
 </section>
-<section class="spread">
+{film}<section class="spread">
 <div><h2>Hours of median gross developer pay</h2>
 <p>ChatGPT Pro · {us["price"]} a month</p>
 <a href="data.html">Compare {len(panel)} countries →</a></div>
@@ -295,7 +298,7 @@ def index(film_base=FILM_BASE):
 <div><p>A small model on my laptop picked the wrong cells in a UK inflation table. The calculation still rejected the false claim. That happened seven times in 18 checks.</p>
 <p class="resources"><a href="note001.html">Read the note</a> <a href="note001.html#reproduce">Reproduce the checks</a></p></div>
 </section>
-{film}<section id="about" class="notes">
+<section id="about" class="notes">
 <div><h2>About the Bureau</h2>
 <p>The Bureau for Universal Intelligence is an independent research project based in Brazil. It examines how local incomes and access to computing power shape the work people can do with AI.</p>
 <p class="resources"><a href="#agenda">Research agenda</a> <a href="#support">Support BUI</a> <a href="{REPO}">GitHub</a></p></div>
