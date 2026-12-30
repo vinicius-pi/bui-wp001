@@ -5,6 +5,8 @@ import csv, json, os, sys, math, collections
 import numpy as np
 from scipy import stats
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); RAW=os.path.join(ROOT,"data","raw")
+if __name__=="__main__" and not os.path.isfile(os.path.join(RAW,"survey_governance_keywords.csv")):
+    sys.exit("Paper requires survey_governance_keywords.csv. Run scripts/extract_survey_governance.py before rebuilding.")
 RNG=np.random.default_rng(20261225); H=40*52/12          # 173.3 paid hours a month, an assumption
 def rd(f):
     with open(os.path.join(RAW,f),encoding="utf-8") as h: return list(csv.DictReader(h))
@@ -119,7 +121,7 @@ D={d["iso3"]:d for d in panel}
 # ---------- sanity checks ----------
 def check(name,ok): 
     RES.setdefault("sanity",{})[name]=bool(ok)
-    if not ok: print("SANITY FAIL:",name)
+    if not ok: raise ValueError("SANITY FAIL: "+name)
 check("23 countries",len(panel)==23 and len(set(D))==23)
 check("US dev wage above every emerging-market wage",all(D["USA"]["dev_wage_year_gross_nominal_usd"]>d["dev_wage_year_gross_nominal_usd"] for d in panel if d["group"]!="benchmark"))
 check("Plus pre-tax list price within USD 12-35",all(12<d["plus_list_usd"]<35 for d in panel))
@@ -152,6 +154,7 @@ SO={"Czech Republic":"CZE","Republic of Korea":"KOR","Republic of Moldova":"MDA"
 nm={r["country"]:c for c,r in story.items()}; wage={}; dsw={}
 for r in rd("dev_all_countries.csv"):
     c=SO.get(r["country_so"]) or nm.get(r["country_so"])
+    if c in dsw: raise ValueError(f"Duplicate survey country {c}: pool individual responses in extract_so_survey.py first")
     if c and num(r["median_pay_usd_year_gross"]) and int(r["n_pay_2024_2026"])>=10: wage[c]=float(r["median_pay_usd_year_gross"])/12
     if c: dsw[c]=[int(r[k]) for k in ("n_vendor_2026","any_chinese_vendor","n_switch_2026","switched_for_cost")]
 allc=[c for c in story if W(c,"gdp_pc_usd") and price(c,"ChatGPT Plus")[1]]
@@ -303,9 +306,7 @@ if __name__=="__main__":
     print("sanity:",all(RES["sanity"].values()),"| panel rows",len(panel))
     for t in T: print({k:(round(v,4) if isinstance(v,float) else v) for k,v in t.items()})
     if 1:
-        import build_bib, figures, render
-        for k in ("fool2026margin","insider2026s1"): build_bib.ALIAS.pop(k,None)     # second-hand readings of the prospectus, replaced by the filing itself
-        build_bib.ALIAS.update(anthropic2026prospectus="canonB_s1_424b4",anthropic2026s1a="canonB_s1a2",openai2026impact="usage_oa_impact",openai2026wallet="usage_oa_wallet",techcrunch2026payers="usage_tc_100m",broadbandcommission2018target2="bbc_target2")
+        import figures, render
         render.run(ROOT,RES,D,P23); figures.draw(ROOT,D,P23,RES,story,W,price,allc,wage,dsw)
         print("figures written")
     if "--urls" in sys.argv:

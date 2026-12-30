@@ -11,7 +11,7 @@ def lines():
     d=zlib.decompressobj(-15); buf=b""
     while not d.eof:
         c=r.read(1<<20)
-        if not c: break
+        if not c: raise EOFError("Incomplete interview stream before deflate end")
         buf+=d.decompress(c); *full,buf=buf.split(b"\n")
         for l in full:
             if l.strip(): yield l

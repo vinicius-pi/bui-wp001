@@ -10,6 +10,8 @@ def read(*a):
 BUREAU="Bureau for Universal Intelligence"
 REPO="https://github.com/vinicius-pi/bui-wp001"
 EDITION=REPO+"/tree/main"
+# The offline builder substitutes its local media directory.
+FILM_BASE=REPO+"/releases/download/for-whom-v1"
 ART={
     "wp001.html": dict(file="lackawanna-valley.jpg", width=1600, height=1074,
         artist="George Inness", title="The Lackawanna Valley", date="c. 1856",
@@ -173,7 +175,7 @@ def paper():
     body=f"""<article id="paper" class="frame">
 <header id="start" class="opener">
 <div>{first.strip()}
-<p class="screen project">Led by Vinicius in Brazil · <a href="index.html#about">Authorship and AI assistance</a><br>Paper revised 27 December 2026 · <a href="canon.html#prior">Prior work</a></p></div>{artwork("wp001.html")}
+<p class="screen project">Led by Vinicius in Brazil · <a href="index.html#about">Authorship and AI assistance</a><br>Paper revised {escape(META["revised"])} · <a href="canon.html#prior">Prior work</a></p></div>{artwork("wp001.html")}
 </header>
 <div class="tools screen" id="print">
 <a href="#abstract">Read paper ↓</a><a href="#bibtex">Cite</a>
@@ -223,7 +225,11 @@ def comparisons():
                                n=f'{int(r["dev_wage_n_2024_2026"]):,}',thin=r["dev_wage_flag"]=="n<30")
                 for r in csv.DictReader(f)}
 
-def index():
+def index(film_base=FILM_BASE):
+    watch=film=""
+    if film_base:
+        watch='<a class="watch" href="#film">Watch <i>For whom?</i> · 1:14 <span class="play-mark" aria-hidden="true"></span></a>'
+        film=read("scripts","site","film.html.in").replace("{{MEDIA}}",escape(film_base.rstrip("/")))
     head,rows=table1(); cls=lambda i: ' class="r"' if i else ""
     names={2:"Plus at checkout, US$",4:"Plus, % of pay",6:"Pro 200, % of pay"}
     th="".join(f"<th{cls(i)}>{escape(names.get(i,head[i]))}</th>" for i in HEADCOLS)
@@ -245,7 +251,7 @@ def index():
 <p class="edition">Working Paper 001 <span>/</span> {MONTH} {YEAR}</p>
 <h1>The Second <em>Wall</em></h1>
 <p class="dek">At {us["price"]} a month, ChatGPT Pro costs {us["hours"]} hours of median gross developer pay in the US and {ke["hours"]} hours in Kenya.</p>
-<div><a class="read" href="wp001.html">Read the paper <span aria-hidden="true">↗</span></a>
+<div><div class="cover-links"><a class="read" href="wp001.html">Read the paper <span aria-hidden="true">→</span></a>{watch}</div>
 <p class="project">By <a href="#about">Vinicius, a law student in Brazil</a></p>
 <p class="project">Next study · <a href="#agenda">What would a better computer change?</a></p></div>
 </div>
@@ -289,7 +295,7 @@ def index():
 <div><p>A small model on my laptop picked the wrong cells in a UK inflation table. The calculation still rejected the false claim. That happened seven times in 18 checks.</p>
 <p class="resources"><a href="note001.html">Read the note</a> <a href="note001.html#reproduce">Reproduce the checks</a></p></div>
 </section>
-<section id="about" class="notes">
+{film}<section id="about" class="notes">
 <div><h2>About the Bureau</h2>
 <p>The Bureau for Universal Intelligence is an independent research project based in Brazil. It examines how local incomes and access to computing power shape the work people can do with AI.</p>
 <p class="resources"><a href="#agenda">Research agenda</a> <a href="#support">Support BUI</a> <a href="{REPO}">GitHub</a></p></div>
@@ -506,14 +512,17 @@ def research_note():
                 "A local model selected evidence for 18 claims about UK inflation. Seven verdicts were correct even though the cited cells were wrong. Data and offline checker included.",
                 read("scripts","site","note001.html.in").replace("{{MONTHS}}",urls))
 
-def build(out):
+def build(out,film_base=FILM_BASE):
     for d in ("","figures","data","paper"): os.makedirs(os.path.join(out,d),exist_ok=True)
-    for n,h in (("index.html",index()),("wp001.html",paper()),("data.html",data()),("canon.html",canon()),("audit.html",audit()),("note001.html",research_note()),(".nojekyll","")):
+    for n,h in (("index.html",index(film_base)),("wp001.html",paper()),("data.html",data()),("canon.html",canon()),("audit.html",audit()),("note001.html",research_note()),(".nojekyll","")):
         with open(os.path.join(out,n),"w",encoding="utf-8",newline="\n") as f: f.write(h)
     for f in sorted(os.listdir(P("figures"))):
         if f.endswith(".svg"): shutil.copyfile(P("figures",f),os.path.join(out,"figures",f))
     for f,_ in DOWNLOADS: shutil.copyfile(P(*f.split("/")),os.path.join(out,*f.split("/")))
     for f in ("style.css","table.js","compare.js","reader.js","pilot.json","score_pilot.py","note001.json","check_note001.py","cole-1836.jpg",*(a["file"] for a in ART.values())):
         shutil.copyfile(P("scripts","site",f),os.path.join(out,f))
+    if film_base:
+        for f in ("film.js","for-whom.jpg","for-whom-phone.jpg"):
+            shutil.copyfile(P("scripts","site",f),os.path.join(out,f))
 if __name__=="__main__":
     build(P("docs")); print("docs/ built:",sum(len(f) for _,_,f in os.walk(P("docs"))),"files")

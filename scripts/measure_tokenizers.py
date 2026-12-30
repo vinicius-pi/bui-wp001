@@ -1,6 +1,6 @@
 """Measure tokenizer penalties on parallel text (UDHR in Unicode, FLORES-200).
 
-Usage:  python -P -X utf8 measure_tokenizers.py --cache <new or existing dir> [--out C:/BUI/data/raw/tokenizer.csv]
+Usage:  python -P -X utf8 measure_tokenizers.py --cache <new or existing dir> [--out data/raw/tokenizer.csv]
 Needs tiktoken + stdlib. Downloads are cached in per-source subfolders of --cache (about 45 MB; delete afterwards).
 
 Method
@@ -206,7 +206,7 @@ class HFTokenizer:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", required=True, type=Path)
-    ap.add_argument("--out", type=Path, default=Path("C:/BUI/data/raw/tokenizer.csv"))
+    ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "data/raw/tokenizer.csv")
     args = ap.parse_args()
 
     corpora = []  # (source_id, iso, script, countries, text_source, text)

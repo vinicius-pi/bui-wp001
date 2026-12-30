@@ -14,10 +14,14 @@ for m in re.finditer(r'\{"code":"(\w\w)","people":\[([\d,]+)\],"name":"([^"]+)".
     p=[int(v) for v in m.group(2).split(",")]; c=m.group(1); n=int(m.group(4))
     if len(p)==7 and c in safe and abs(100*p[0]/n-float(safe[c][4]))<0.01: ppl.setdefault(c,p)
 iso=json.loads(re.search(r'"shapeOf":(\{[^}]+\})',s).group(1))
+if len(safe)!=132 or len(cost)!=104:
+    raise ValueError("Incomplete or changed survey story, refusing to replace the raw table")
+def country_name(name):
+    return re.sub(r"\\x([0-9a-fA-F]{2})",lambda m:chr(int(m[1],16)),name)
 with open(OUT,"w",newline="",encoding="utf-8") as f:
     w=csv.writer(f); w.writerow(["iso2","iso3","country","n_interviews","safer_people","access_people","gdp_pc_working_age_usd_as_published","cost_main_share_pct","source_id"])
     for c in sorted(set(safe)|set(cost)):
         q=safe.get(c) or cost[c]; n=int(q[3])
-        w.writerow([c,iso.get(c,"NA"),q[2],n,round(float(safe[c][4])*n/100) if c in safe else "NA",ppl[c][1] if c in ppl else "NA",
+        w.writerow([c,iso.get(c,"NA"),country_name(q[2]),n,round(float(safe[c][4])*n/100) if c in safe else "NA",ppl[c][1] if c in ppl else "NA",
                     "NA" if q[5]=="null" else q[5],cost[c][4] if c in cost else "NA","survey_rep2026data"])
 print(len(safe),"safety rows;",len(cost),"cost rows;",len(ppl),"with access counts")

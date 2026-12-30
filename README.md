@@ -36,6 +36,16 @@ python scripts/verify_site.py       # site equals the paper and data; leak and s
 
 `python scripts/run_analysis.py --urls` re-tests every source link. `python -I scripts/check_note8.py <saved-filing.html>` compares the paper's Anthropic figures with a copy of the S-1/A saved from sec.gov.
 
+The Stack Overflow extractor verifies all three CSVs against the Git LFS hashes at [the pinned survey revision](https://github.com/StackExchange/Survey/tree/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive). It pools individual responses under a common country name before taking medians. To use local files, pass `--local DIR` with `r24.csv`, `r25.csv` and `r26.csv`.
+
+Run `python -B -m unittest discover -s tests` to check survey pooling, the 54-country comparison, incomplete inputs and the bibliography offline.
+
+## Film
+
+[Watch *For whom?* with the transcript](https://vinicius-pi.github.io/bui-wp001/#film). The [two MP4 cuts](https://github.com/vinicius-pi/bui-wp001/releases/tag/for-whom-v1) are hosted separately from the site. The browser requests one cut when you press Play.
+
+For a local copy, run `python scripts/preview_site.py ../preview for-whom-wide.mp4 for-whom-phone.mp4` with the two files. Open the resulting `index.html`. Use a fresh directory outside this repository.
+
 ## Recurring snapshots
 
 `scripts/snapshot_prices.py` (standard library only) records OpenAI's public checkout prices and stated tax for every country in the panel, same-day exchange rates, and the text of eight public pricing pages. For each plan it computes the tax-inclusive price as a share of monthly GDP per head and counts countries above 2%. `.github/workflows/quarterly_snapshot.yml` runs it weekly on GitHub-hosted runners, with daily runs from 18 to 25 January and from 25 February to 15 March, and commits the results to `data/snapshots/`. The quarterly index is the last snapshot of each quarter.

@@ -507,7 +507,7 @@ figcaption { font: 600 14px/1.45 var(--ui); margin-top: 8px; }
   .toc:has([aria-expanded="false"]:not([hidden])) ol, .toc-head:has(button:not([hidden])) span { display: none; }
   .toc-head { padding: 0; align-items: center; }
   .toc-head button { text-align: left; padding: 16px 0; flex: 1; }
-  .toc-head button::after { content: " ＋"; }
+  .toc-head button::after { content: " +"; }
   .toc-head button[aria-expanded="true"]::after { content: " −"; }
   .toc-head a { padding: 14px 4px; }
   .text :is(h2,h3,.cap,li) { scroll-margin-top: 68px; }
@@ -764,4 +764,54 @@ figure .narrow-plot, .column-choices { display: none; }
   .brief h1 { font-size: 28pt; }
   .brief h2 { font-size: 16pt; margin-top: 16pt; }
   .brief .arithmetic, .brief table { break-inside: avoid; }
+}
+
+/* Cover links and the film between Research Note 001 and About. */
+.lead .dek { text-wrap: balance; }
+.cover-links { display: flex; align-items: baseline; flex-wrap: wrap; gap: .45em 1.5cqw; }
+.cover-links .read span { display: inline-block; transform: rotate(-45deg); }
+.watch { font: max(14px, 1.52cqw)/1.2 var(--display); white-space: nowrap; }
+.play-mark { display: inline-block; border-block: .33em solid transparent; border-left: .53em solid; vertical-align: .04em; }
+#film { padding-top: 1.2cqw; border-top: 1px solid; }
+#film:target { outline: none; }
+#film-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.film-poster, #film video { display: block; margin-inline: auto; width: min(100%, 149svh); aspect-ratio: 16/9; }
+.film-poster { position: relative; }
+.film-poster img { display: block; width: 100%; height: auto; }
+.film-poster span, #film [hidden] { display: none; }
+#film video { background: var(--ink); }
+#film video.portrait { width: min(100%, 46svh); aspect-ratio: 9/16; }
+.film-notes { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 0 1em; }
+#film details { margin: 0; border: none; }
+#film .film-credits summary { font-weight: normal; }
+.film-words { max-width: 36em; font: clamp(18px,1.55cqw,23px)/1.4 var(--display); }
+.film-words b { font: bold .75em var(--sans); margin-right: .55em; font-variant-numeric: tabular-nums; }
+#film-music { max-width: 26em; margin-bottom: 0; }
+@media (min-width: 741px) {
+  .cover-links .read { font-size: 2.45cqw; }
+}
+@media (min-width: 741px) and (max-width: 960px) {
+  .cover-links { column-gap: 1cqw; }
+  .cover-links .read { font-size: 2.3cqw; }
+  .watch { font-size: 1.8cqw; letter-spacing: -.025em; }
+}
+@media (max-width: 740px) {
+  .cover-links { gap: .45em 3.7cqw; margin-top: .95em; }
+  .cover-links .read { margin-top: 0; font-size: clamp(18px, 5.9cqw, 29px); }
+  .watch { font-size: clamp(14px, 4.55cqw, 22px); }
+  #film { padding-top: 14px; }
+  .film-notes { display: block; }
+  #film summary { padding-block: .65em; }
+  #film .film-credits { border-top: 1px solid var(--rule); }
+}
+@media (max-width: 355px) {
+  .cover-links { column-gap: 2.5cqw; }
+  .watch { letter-spacing: -.025em; }
+}
+@media (max-width: 740px) and (orientation: portrait) {
+  .film-poster { width: min(100%, 46svh); aspect-ratio: 9/16; }
+  .film-poster span {
+    display: block; position: absolute; left: 7%; bottom: 6%;
+    background: #FFFFFF; padding: .6em .9em; font: bold 16px var(--sans);
+  }
 }

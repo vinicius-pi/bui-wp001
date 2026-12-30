@@ -8,6 +8,8 @@ ALIAS=dict(stackoverflow2026="devpay_so2026",stackoverflow2025="devpay_so2025",s
  anthropic2026distill="canonB_distill",chinatalk2026tokens="canonB_chinatalk",fool2026margin="canonB_s1fool",fortune2025compute="canonB_fortunecm",cheapregions2026="canonB_asp",cnbc2026openrouter="canonB_cnbc",atom2026="canonB_atom",shadow2026="canonB_shadow",
  prism2024="canonB_prism",goqa2023="canonB_goqa",unsg2025financing="canonA_unsg2025",indiaai2026="canonA_india",brazil2025pbia="canonA_pbia",eurohpc2026="canonA_ehpc",openai2026ipage="canonA_oaipage",worldbank2025factsheet="canonA_wbfact",
  openai2026indiausers="oa_india_weekly",openai2026worldusers="oa_world_weekly",insider2026s1="usage_insider_s1",bitkom2026="usage_bitkom",statcounter2026="usage_sc_platform",anthropic2026plans="price_claude_pricing",msft2026capex="canonB_sec_msft",alphabet2026capex="canonB_sec_goog",meta2026capex="canonB_sec_meta")
+for k in ("fool2026margin","insider2026s1"): ALIAS.pop(k,None)     # second-hand readings of the prospectus, replaced by the filing itself
+ALIAS.update(anthropic2026prospectus="canonB_s1_424b4",anthropic2026s1a="canonB_s1a2",openai2026impact="usage_oa_impact",openai2026wallet="usage_oa_wallet",techcrunch2026payers="usage_tc_100m",broadbandcommission2018target2="bbc_target2")
 esc=lambda s: re.sub(r"([&%$#_])",r"\\\1",s)
 def run(ROOT):
     S={s["id"]:s for s in json.load(open(os.path.join(ROOT,"data","sources.json"),encoding="utf-8"))["sources"]}

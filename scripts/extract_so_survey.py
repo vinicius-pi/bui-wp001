@@ -1,10 +1,20 @@
 """Developer pay and AI-tool answers by country, Stack Overflow Developer Survey 2024-2026.
 Streams the official CSVs (3 years in parallel); no raw file is written to disk.
 Optional: --local DIR reads DIR/r24.csv etc. (identical files) instead of downloading."""
-import csv, io, os, sys, urllib.request, statistics
+import csv, os, sys, urllib.request, statistics, hashlib
+from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 csv.field_size_limit(10**8)
-ROOT="https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/"
+REVISION="9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7"
+ROOT=f"https://media.githubusercontent.com/media/StackExchange/Survey/{REVISION}/packages/archive/"
+# Git LFS object IDs from the exact source revision, including the local --local path.
+DIGESTS={
+    2024:"7f2c2dbf6989d00b80a7351de4bb3af4b52b21cc52d5c947891bbc4f4e5cbe49",
+    2025:"2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+    2026:"ad520b4d5d71f240141e63f0d6f81a3b1898cbdc69efe9ea985496533b15fc2c",
+}
+ALIASES={"Republic of Korea":"South Korea", "Republic of Moldova":"Moldova"}
+
 URL={2024:ROOT+"2024/results.csv",2025:ROOT+"2025/results.csv",2026:ROOT+"2026/survey_results_public.csv"}
 OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"data","raw")
 NAME={"United States of America":"USA","United Kingdom of Great Britain and Northern Ireland":"GBR","Germany":"DEU","Singapore":"SGP","India":"IND",
@@ -17,13 +27,26 @@ def prof(y,r):
     return r["CodeMain"]=="I create code as a primary part of my job" and r["Employment"]=="Employed"
 def year(a):
     y,local=a
-    f=open(os.path.join(local,"r%d.csv"%(y%100)),encoding="utf-8-sig",newline="",errors="replace") if local else \
-      io.TextIOWrapper(urllib.request.urlopen(urllib.request.Request(URL[y],headers={"User-Agent":"Mozilla/5.0"}),timeout=60),encoding="utf-8-sig",newline="",errors="replace")
+    source = (open(Path(local)/f"r{y%100}.csv","rb") if local else
+              urllib.request.urlopen(urllib.request.Request(URL[y],headers={"User-Agent":"Mozilla/5.0"}),timeout=90))
+    with source:
+        digest=hashlib.sha256()
+        def decoded():
+            for i,line in enumerate(source):
+                digest.update(line)
+                yield line.decode("utf-8-sig" if not i else "utf-8",errors="replace")
+        result=tabulate(y,decoded())
+        if digest.hexdigest()!=DIGESTS[y]:
+            raise ValueError(f"{y}: incomplete or changed Stack Overflow survey (SHA-256 mismatch)")
+        return result
+
+def tabulate(y,f):
     pay={}; ai={}; allc={}
     def add(c,m,hit):
         x=ai.setdefault((c,m),[0,0]); x[1]+=1; x[0]+=bool(hit)
     for r in csv.DictReader(f):
-        c=NAME.get(r["Country"]); p=prof(y,r); n0=r["Country"]
+        n0=ALIASES.get(r["Country"], r["Country"])
+        c=NAME.get(n0); p=prof(y,r)
         if n0 in ("","NA"): continue
         a=allc.setdefault(n0,[[],0,0,0,0])           # pay, vendor-n, any Chinese vendor, switch-n, switched for cost
         if p:

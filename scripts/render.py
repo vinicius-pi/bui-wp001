@@ -3,7 +3,15 @@ import os, re
 def run(ROOT,RES,D,P):
     src=os.path.join(ROOT,"scripts","paper_template.md")
     if not os.path.exists(src): return
+    if "E7_governance_keywords" not in RES:
+        raise ValueError("Cannot render WP001 without the E7 survey governance results")
     T={t["id"]:t for t in RES["prespecified"]}; root=dict(RES,D=D,T=T)
+    # Subtract the unrounded monthly checkout amounts and hours, not the displayed values.
+    root["upgrade"] = {
+        code: dict(usd=D[code]["pro200_checkout_usd"] - D[code]["plus_checkout_usd"],
+                   hours=D[code]["pro200_hours_of_dev_work"] - D[code]["plus_hours_of_dev_work"])
+        for code in ("BRA", "USA")
+    }
     import build_bib; ref=build_bib.run(ROOT); cf=RES["cannibalisation"]
     br=lambda c: cf[c]["go_net"]/(cf[c]["plus_net"]-cf[c]["go_net"])
     e=RES["E6_chinese_vendor"]; root.update(E6N=e["n_countries_high"],E6IND=e["india_answers"],E6TOT=e["n_high"])
@@ -32,7 +40,7 @@ def run(ROOT,RES,D,P):
     t4=["| Mentioned in English interviews | Asks for lower prices | Everyone else | Within-country difference, pp (SE) | GDP per capita under $13,000 | $13,000 and over |","|---|---:|---:|---:|---:|---:|"]
     for k,l in nm.items():
         if k in g: v=g[k]; t4.append(f'| {l} | {v["price_complainers"]["pct"]:.2f}% | {v["others"]["pct"]:.2f}% | {v["mh_rd_pp"]:+.2f} ({v["mh_se_pp"]:.2f}) | {v["gdp_below_13k"]["pct"]:.2f}% | {v["gdp_13k_plus"]["pct"]:.2f}% |')
-    t5=["| Country | Go net of tax, US$ | Plus net of tax, US$ | Break-even ratio of downgrades to new buyers | Serving budget at UK downgrade rate, US$/month | Uncached input that budget buys: GPT-6 Luna / Sonnet 5.6 / GPT-6.3 Astra (million tokens) |","|---|---:|---:|---:|---:|---:|"]
+    t5=["| Country | Go net of tax, US$ | Plus net of tax, US$ | Break-even ratio of downgrades to new buyers | Serving budget in the first scenario, US$/month | Uncached input that budget buys: GPT-6 Luna / Sonnet 5.6 / GPT-6.3 Astra (million tokens) |","|---|---:|---:|---:|---:|---:|"]
     for c,v in RES["cannibalisation"].items(): t5.append(f'| {D[c]["country"]} | {v["go_net"]:.2f} | {v["plus_net"]:.2f} | {v["go_net"]/(v["plus_net"]-v["go_net"]):.2f} | {v["max_serving_cost_usd"]:.2f} | {v["mtok_uncached_luna"]:.1f} / {v["mtok_uncached_sonnet"]:.2f} / {v["mtok_uncached_astra"]:.2f} |')
     tb=dict(TABLE1=t1,TABLE2=t2,TABLE3=t3,TABLE4=t4,TABLE5=t5)
     def sub(m):

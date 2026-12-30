@@ -12,7 +12,7 @@ def check(name,bad,info=""):
     bad=list(bad); print("FAIL" if bad else "PASS",name,info); [print("   ",b) for b in bad[:12]]
     if bad: FAILS.append(name)
 
-VOID={"meta","link","img","br","input","hr"}; INLINE={"a","strong","em","code","span"}
+VOID={"meta","link","img","br","input","hr","source"}; INLINE={"a","strong","em","code","span"}
 class Page(HTMLParser):
     """ids, links, tables as lists of cell strings, and the text of <article> without citations, contents list and screen-only notes"""
     def __init__(s,text):
@@ -20,7 +20,7 @@ class Page(HTMLParser):
     def handle_starttag(s,t,a):
         a=dict(a); s.tags.add(t)
         if "id" in a: s.ids.append(a["id"])
-        for k in ("href","src"):
+        for k in ("href","src","srcset","data-phone"):
             if k in a: s.links.append((t,a.get("rel",""),a[k]))
         if t not in VOID: s.stack.append((t,a))
         if t=="table": s.tables.append([])
@@ -117,6 +117,41 @@ check("figures in docs/ are the files written by run_analysis.py",[f for f in os
 # Independent checks for the first screen, linked evidence and offline pilot.
 home=H["index.html"]
 panel={r[0]:dict(zip(C[0],r)) for r in C[1:]}
+def extra(code):
+    r=panel[code]
+    price=float(r["pro200_checkout_usd"])-float(r["plus_checkout_usd"])
+    return ("$%.2f"%price).removesuffix(".00"), price*40*52/(12*float(r["dev_wage_month_gross_nominal_usd"]))
+br,br_hours=extra("BRA")
+us,us_hours=extra("USA")
+check("upgrade costs, illustrative scenarios and revision date",
+      [s for s in (f"{br} a month in Brazil and {us} in the US",
+                   f"{br_hours:.1f} hours of additional work here and {us_hours:.1f} there",
+                   "first of these two illustrative scenarios","Serving budget in the first scenario",
+                   "Paper revised "+build_site.META["revised"]) if s not in H["wp001.html"]])
+with tempfile.TemporaryDirectory() as tmp:
+    build_site.build(tmp,film_base="media")
+    preview=read(tmp,"index.html")
+    parsed=Page(preview)
+    cuts={"media/for-whom-wide.mp4","media/for-whom-phone.mp4"}
+    bad=[url for _,_,url in parsed.links if url.startswith("media/") and url not in cuts]
+    bad+=list(cuts-{url for _,_,url in parsed.links})
+    bad+=[x for x in ("for-whom-phone.jpg","for-whom.jpg","film.js") if x not in preview or not os.path.isfile(os.path.join(tmp,x))]
+    bad+=[x for x in ('href="#film"','controls playsinline preload="none"', 'Read the transcript',
+                       'Only the first uses January.', "0 with the right figures") if x not in preview]
+    if not 0 < preview.find('id="note001"') < preview.find('id="film"') < preview.find('id="about"'):
+        bad.append("film placement")
+    if "autoplay" in preview or parsed.unclosed or parsed.stack or len(set(parsed.ids))!=len(parsed.ids):
+        bad.append("autoplay or invalid preview markup")
+    if not build_site.FILM_BASE and ('href="#film"' in home or ".mp4" in home):
+        bad.append("unhosted film linked from public build")
+    if build_site.FILM_BASE:
+        urls={build_site.FILM_BASE+"/"+cut.split("/")[-1] for cut in cuts}
+        actual={url for _,_,url in G["index.html"].links if ".mp4" in url}
+        if not build_site.FILM_BASE.startswith("https://") or actual!=urls:
+            bad.append("incorrect public film URLs")
+        if home!=preview.replace('"media/','"'+build_site.FILM_BASE+'/'):
+            bad.append("public film page differs from the offline edition")
+    check("film preview has both cuts, poster images, controls and transcript",bad)
 def pay_share(code,plan):
     row=panel[code]
     return 100*float(row[plan+"_checkout_usd"])/float(row["dev_wage_month_gross_nominal_usd"])
@@ -226,7 +261,7 @@ check("repository under 20 MB, no filing inside",([] if fs and mb<20 else [f"{mb
 tracked=subprocess.run(["git","-C",ROOT,"-c","core.quotepath=off","ls-files"],capture_output=True,text=True,encoding="utf-8").stdout.splitlines()
 internal="REPLICATION"+"_AUDIT.md"
 check("public path: no strategy/ or internal audit tracked, none in docs/",[f for f in tracked if f.startswith("strategy/") or os.path.basename(f)==internal]+[f for f in os.listdir(DOCS) if f==internal or f=="strategy"],f"({len(tracked)} tracked files)")
-LEAK={"Windows path":r"(?i)\b[a-z]:\\+(?:users|bui|windows|program)|\\+(?:users|pictures|appdata)\\+|appdata",
+LEAK={"Windows path":r"(?i)\b[a-z]:[\\/]+(?:users|bui|windows|program)|\\+(?:users|pictures|appdata)\\+|appdata",
       "machine path":r"/home/[a-z]|/workspace/|/Users/[A-Za-z]",
       "internal note":r"(?i)stalled agent|subagent|ready for publication|\bstrategy[\\/]|"+internal.replace(".",r"\."),
       "filing copy":r"(?i)s-1_a|ipo prelim|pictures[\\/]+bui"}

@@ -103,7 +103,7 @@
 <circle cx="172.9" cy="552.0" r="4.8" fill="#a44326" stroke="white" stroke-width="1" fill-opacity=".92"><title>United States builders 7.1%</title></circle>
 <text x="410.0" y="22.0" text-anchor="start" font-size="22" fill="#29261f" font-family="Georgia, Times New Roman, serif" font-weight="bold">Use of Chinese models</text>
 <text x="410.0" y="47.0" text-anchor="start" font-size="14" fill="#625d51" >Share using at least one Chinese model vendor</text>
-<text x="410.0" y="68.0" text-anchor="start" font-size="14" fill="#625d51" >Developers in 53 countries, one dot per country.</text>
+<text x="410.0" y="68.0" text-anchor="start" font-size="14" fill="#625d51" >Developers in 54 countries, one dot per country.</text>
 <line x1="452.0" y1="538.0" x2="758.0" y2="538.0" stroke="#d8d2c4" stroke-width="1"/>
 <text x="443.0" y="542.0" text-anchor="end" font-size="13" fill="#625d51" >0%</text>
 <line x1="452.0" y1="412.9" x2="758.0" y2="412.9" stroke="#d8d2c4" stroke-width="1"/>
@@ -149,6 +149,7 @@
 <circle cx="576.9" cy="373.7" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Italy: 26% of 259</title></circle>
 <circle cx="542.1" cy="429.9" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Japan: 17% of 81</title></circle>
 <circle cx="634.1" cy="167.2" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Kenya: 59% of 27</title></circle>
+<circle cx="573.3" cy="376.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>South Korea: 26% of 31</title></circle>
 <circle cx="553.2" cy="468.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Lithuania: 11% of 36</title></circle>
 <circle cx="567.6" cy="468.5" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Latvia: 11% of 27</title></circle>
 <circle cx="595.3" cy="289.3" r="4.4" fill="#354f3e" stroke="white" stroke-width="1" fill-opacity=".92"><title>Mexico: 40% of 78</title></circle>
